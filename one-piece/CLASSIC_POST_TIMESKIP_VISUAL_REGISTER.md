@@ -24,3 +24,14 @@ Player approved reference policy, 2026-12-03: use classic post-timeskip anime id
 
 ## Rendering and transition
 These are URL references, not downloaded binaries or a completed twenty-image library. Some candidate images still need exact crop / original dimension / availability validation. Do not claim completion. If an exact approved image cannot be rendered, prefer previous approved reference or omit rather than substitute an incorrect image. Egghead assets activate only per character after actual outfit change. No scene advance, no change to character stats. Current checkpoint C083 08:40:24.
+
+## Egghead winter reference lock — 2026-12-04, C129
+Verified visually from returned episode 1089/1090 search thumbnails. Store source URLs rather than ephemeral chat image refs. These are reference links, not local copies. Keep selected image until wardrobe/form changes; no new random search for every dialogue. Do not represent group/partial crops as full body.
+- Luffy, individual close-up, red #56 winter parka: https://static.animecorner.me/2023/12/1703389786-32661-1024x576.jpg ; official Toei seated reference: https://pbs.twimg.com/media/GDV7qaVbUAESaIn.jpg .
+- Brook, individual winter coat white/blue: https://opwiki.org/images/Brook_Egghead1.jpg (partial body, suitable portrait source).
+- Nami, purple parka: https://pbs.twimg.com/media/GDV7ufobUAEfhfb.jpg (group; candidate only, do not use as individual without crop).
+- Sanji, blue #32 coat: https://blog-imgs-170.fc2.com/r/i/o/riondonuts/namiAni1089_41.jpg (partial body, Nami foreground; candidate only).
+- Jinbe and Luffy, rescue at sea: https://cdn1.naekranie.pl/media/cache/amp/2024/01/13_65ae599ced5b2.webp (scene reference only, not solo portrait).
+- Bonney child form current coat: https://s1.dmcdn.net/v/VZoI-1bcaz-Iu5-Jq/x1080 (action screenshot, not full-body or fixed avatar).
+- Other exact winter references pending. Do not claim complete library. Kael wears black sleeveless high collar top, dark tactical pants and boots (boots currently incorporated in Mizu partial form). Solar warmth ceased upon swapping to Mizu. Existing campaign wardrobe is not silently retconned by reference art.
+- Narrative: protect major canon milestones, warn player before resolving major divergence; NPCs act independently and simultaneously. Luffy remains protagonist. Dialogue never repeat player verbatim, inline italic stage directions between spoken phrases, selectively bold specific details, short paragraphs, SFX follows corresponding action. Technique panel with speech bubble when named ability activates.
