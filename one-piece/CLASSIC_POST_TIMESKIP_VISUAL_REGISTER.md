@@ -54,3 +54,7 @@ This table supersedes previous generic selection instructions. Save exact extern
 | Bonney (child) | previous C129 action reference remains candidate only; newly inspected Lemon8 signed thumbnail expires, not reliable fixed URL | pending actual child form full body; no adult-form substitution |
 | Kael | no approved art | schematic only |
 Use gallery candidates with honest fallback labeling; no claim that 22 slots are finished. Keep native overhead + custom storyboard SVG for EVERY camera; never replace with a found anime screenshot. All NPC speeches including cutaways retain full dialogue card. Current C141 unchanged. 
+
+
+## Bonney child portrait — C144
+Fixed color anime portrait, child form, pink hair, brown jacket, no hat, visually inspected thumbnail: https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/1200x675/photo/2025/07/06/743860864.jpg . Use this source for dialogue and facial reference until form/outfit changes or player rejects it. Reference expression is not actual scene expression. Full-body still pending; do not substitute adult form. No narrative advance.
