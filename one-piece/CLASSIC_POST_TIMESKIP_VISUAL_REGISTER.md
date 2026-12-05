@@ -35,3 +35,22 @@ Verified visually from returned episode 1089/1090 search thumbnails. Store sourc
 - Bonney child form current coat: https://s1.dmcdn.net/v/VZoI-1bcaz-Iu5-Jq/x1080 (action screenshot, not full-body or fixed avatar).
 - Other exact winter references pending. Do not claim complete library. Kael wears black sleeveless high collar top, dark tactical pants and boots (boots currently incorporated in Mizu partial form). Solar warmth ceased upon swapping to Mizu. Existing campaign wardrobe is not silently retconned by reference art.
 - Narrative: protect major canon milestones, warn player before resolving major divergence; NPCs act independently and simultaneously. Luffy remains protagonist. Dialogue never repeat player verbatim, inline italic stage directions between spoken phrases, selectively bold specific details, short paragraphs, SFX follows corresponding action. Technique panel with speech bubble when named ability activates.
+
+
+## Fixed provisional gallery — C141, 2026-12-05
+This table supersedes previous generic selection instructions. Save exact external source URLs; reuse the same asset for each role, not a search phrase. The current session's search thumbnails were visually inspected; original crops not all independently verified. Winter portraits first, then older vetted candidate fallback. Do not use a later outfit before changing clothes. Do not use group, manga, toy, 3D, or unrelated art. No binaries copied.
+| Character | Fixed speech candidate | Full-body candidate / status |
+|---|---|---|
+| Luffy | https://api.duniagames.co.id/api/content/upload/file/10987938841704794264.jpg — red 56 parka, individual | https://www.pngkit.com/png/detail/781-7817949_luffy-anime-post-timeskip-infobox-monkey-d-luffy.png — classic 676x1438 source reported, preview cropped; earlier full-body URL retained |
+| Nami | https://i.pinimg.com/originals/0e/e3/ae/0ee3aeea2cd67ac51cc8988bb7be480c.jpg — purple winter coat, solo | prior Renote classic candidate retained; complete standing winter image pending |
+| Sanji | https://pbs.twimg.com/media/GDNT3WVbUAAVVQr.jpg — blue 32 coat, solo | https://i.pinimg.com/originals/1b/ae/ed/1baeedab41002edb39925d6df72488b2.png — classic 2D suit, thumbnail cuts legs; not final until feet verified |
+| Brook | https://opwiki.org/images/Brook_Egghead1.jpg — white coat blue trim, 525x709, solo | same image partial only, not full body; pending |
+| Robin | V6.4 saved classic portrait candidate (winter original not recovered); no random substitutes | prior classic pending; OPwiki clothing source https://opwiki.org/wiki/Nico_Robins_Kleidung confirms dark winter coat, not purple Heart of Gold outfit |
+| Zoro | V6.4 saved classic portrait candidate; reject later Egghead coat as current outfit | https://www.kindpng.com/picc/m/37-375510_one-piece-zoro-png-photos-roronoa-zoro-transparent.png — green robe 2D, feet not verified in preview; prior official candidate retained |
+| Usopp | https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/bd2135df8cb1bbf5d5aca6572e1d6a6a.jpe — clear classic solo portrait, alternate outfit fallback | pending 2D head-to-toe |
+| Chopper | V6.4 saved candidate or crop of below only if actual recrop validated | https://images.ciatr.jp/2022/05/w_828/ZQJvwHdfYH7o3FS23Ei0DNliXxlx8bTz2QP99fTX.jpg — classic Brain Point, near full-body visible; inspect exact bottom before definitive use |
+| Franky | V6.4 portrait pending; do not substitute random | https://i.postimg.cc/Y9C7N9r1/Franky-Anime-Post-Timeskip-Infobox.png — full body visibly head-to-toe, 2D classic, floral shirt, feet present |
+| Jinbe | V6.4 Wano candidate retained, not current helmeted portrait | https://static.zerochan.net/Jinbei.full.3595602.jpg — 2D orange kimono with red cape, thumbnail cropped; verify original full feet before use |
+| Bonney (child) | previous C129 action reference remains candidate only; newly inspected Lemon8 signed thumbnail expires, not reliable fixed URL | pending actual child form full body; no adult-form substitution |
+| Kael | no approved art | schematic only |
+Use gallery candidates with honest fallback labeling; no claim that 22 slots are finished. Keep native overhead + custom storyboard SVG for EVERY camera; never replace with a found anime screenshot. All NPC speeches including cutaways retain full dialogue card. Current C141 unchanged. 
