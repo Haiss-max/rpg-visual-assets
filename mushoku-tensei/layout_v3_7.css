@@ -1,0 +1,101 @@
+:root{color-scheme:dark;--bg:#191919;--ink:#e9e9e9;--muted:#b8b8b8;--navy:#132330;--blue:#253747;--purple:#29273e;--lilac:#d7b6e9;--gold:#d9c28d;--neutral:#303030;--line:#424242}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 system-ui,-apple-system,'Segoe UI',sans-serif}
+main{width:min(100% - 28px,736px);margin:24px auto 45px}
+h1,h2,h3,p{margin:0}
+h2{font-size:20px;line-height:1.3}
+h3{font-size:15px;font-weight:700;margin:24px 0 10px}
+p{margin:9px 0}
+small,.muted{font-size:12px;color:var(--muted)}
+.preview{font-size:12px;color:#bcbcbc;margin-bottom:15px}
+.header{background:var(--navy);border-radius:13px;padding:13px;color:#e8edf1}
+.series{color:var(--gold);font-size:13px;font-weight:700}
+.meta{font-size:11px;color:#c6d1d9;margin:10px 0}
+.subtitle{color:#c6d1d9;font-style:italic;font-size:14px}
+hr{border:0;border-top:1px solid var(--line);margin:17px 0}
+.header hr,.wiki hr{border-color:#40505e}
+.loc{display:flex;gap:10px;align-items:center;font-size:13px}
+.scene{margin:9px 0;font-weight:700;font-size:13px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.cell{background:var(--blue);padding:8px 10px;border-radius:8px;font-size:12px;line-height:1.45}
+.cell b{display:block;font-size:16px;color:#f0f4f6;margin-top:2px}
+.weather{font-size:12px;margin-top:11px}
+.foot{font-size:11px;color:#c0cbd3}
+.camera-meta{font-size:12px;color:#bcbcbc;margin-bottom:10px}
+.diagram{border:1px solid #303030;border-radius:10px;padding:8px;min-width:0}
+.diagram b{display:block;font-size:13px;margin-bottom:6px}
+.diagram svg{display:block;width:100%;border-radius:7px}
+.caption{font-size:11.5px;color:#b9b9b9;line-height:1.45;margin:6px 0 0}
+.direction{background:#111;padding:12px;border-radius:9px;margin:13px 0 16px}
+.direction small{display:block}
+.direction p{margin:7px 0;font-size:15px}
+.action{margin:12px 0;font-size:15px;line-height:1.7}
+.sfx{font-size:13px;font-weight:700;margin:13px 0}
+.speech{background:var(--purple);border-radius:12px;padding:12px;margin:15px 0}
+.speechhead{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px;align-items:start}
+.portrait{width:88px;height:88px;object-fit:cover;object-position:center 22%;border-radius:11px;background:#3a354b;display:block}
+.voice{width:88px;height:88px;background:#3a354b;border-radius:10px;display:grid;place-content:center;text-align:center;color:var(--lilac);font-size:24px;line-height:1.35}
+.voice small{font-size:11px}
+.name{color:var(--lilac);font-size:18px;font-weight:700;line-height:1.3}
+.duration{font-size:11px;color:#cdc5d8;margin:3px 0}
+.tone{font-size:14px;color:#c9bfd9;font-style:italic;line-height:1.5}
+.dialogue{font-size:15px;font-weight:700;line-height:1.65;margin:10px 0 0}
+.dialogue em{font-weight:400;color:#b5a9c8}
+.panel{background:var(--neutral);border:1px solid #424242;border-radius:12px;padding:13px;margin:10px 0}
+.panel-title{font-size:14px;font-weight:700}
+.tabs{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0 12px}
+button,select{font:inherit;color:inherit;cursor:pointer}
+button{background:transparent;border:1px solid #535353;border-radius:20px;font-size:12px;padding:6px 11px;min-height:36px}
+button[aria-pressed="true"]{background:#242424;color:white;border-color:#666}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #d7b6e9;outline-offset:3px}
+select{background:#252525;border:1px solid #555;border-radius:7px;padding:8px;width:100%;font-size:14px}
+label{font-size:12px;color:#ddd}
+input{accent-color:#d7b6e9}
+.visual{display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);gap:14px}
+.visual img{width:100%;max-height:470px;object-fit:contain;border-radius:9px;background:#252525}
+.visual h2{color:var(--lilac);font-size:18px}
+.visual p{font-size:13px;line-height:1.55;margin:7px 0 12px}
+.visual .chip{display:inline-block;background:#414141;padding:4px 7px;border-radius:5px;font-size:11px;margin:2px 2px 2px 0}
+.visual .detail b{font-size:13px}
+.comparison{border:1px solid #333;border-radius:11px;padding:12px}
+.comparison svg{width:100%;display:block}
+.map{width:100%;display:block;background:#274452;border-radius:11px;margin:8px 0}
+.map-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:10px}
+.map-metrics div{background:#252525;padding:8px;border-radius:7px;font-size:12px}
+.map-metrics b{display:block;font-size:17px}
+.map-metrics small{font-size:11px}
+.wiki{background:var(--navy);padding:13px;border-radius:11px}
+.wiki .tabs button{border-color:#354957;font-size:11px;min-height:33px}
+.wiki .tabs button[aria-pressed=true]{background:#263b49;color:#f1dec0}
+.bar{margin:11px 0 15px}
+.bar small{font-size:11px}
+.bar .numbers{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;margin:3px 0}
+.bar .numbers span{font-weight:400;color:#bacbd2;font-size:11px}
+.track{height:7px;background:#354657;border-radius:8px;overflow:hidden}
+.track i{display:block;height:100%;width:100%;border-radius:8px}
+.wiki .cell b{font-size:14px}
+.cog-person{display:flex;align-items:center;gap:10px;margin:10px 0}
+.cog-person .portrait,.hook .portrait,.hook .voice{width:72px;height:72px}
+.hook{display:flex;align-items:flex-start;gap:11px;background:var(--purple);border-radius:9px;padding:11px;margin:9px 0;font-size:13px}
+.hook .name{font-size:14px}
+.hook p{margin:5px 0}
+.hook em{color:#d9cfe2}
+.spread{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.broken{display:none;font-size:12px;color:#c5bfd0;text-align:center;padding:12px;background:#383343;border-radius:7px}
+.portrait+ .broken{width:88px;height:88px}
+.imagewrap:has(img[data-failed]) .broken{display:grid;place-items:center}
+.imagewrap img[data-failed]{display:none}
+[hidden]{display:none!important}
+.note{color:#bdbdbd;font-size:12px;line-height:1.5;margin-top:9px}
+@media(max-width:420px){main{width:calc(100% - 20px)}
+.diagram{padding:5px}
+.caption{font-size:10px}
+.visual{gap:9px}
+.speechhead{grid-template-columns:72px minmax(0,1fr)}
+.speech .portrait,.speech .voice{width:72px;height:72px}
+.name{font-size:17px}
+.map-metrics b{font-size:14px}
+.visual p{font-size:12px}
+.two{gap:6px}
+}
+
