@@ -1,0 +1,16 @@
+{
+  "character": "Eleanor von Astrea",
+  "campaign": "Mushoku Tensei — Canon Expanded",
+  "reference_version": 2,
+  "ELEANOR_FACE": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/eleanor_face_ref.jpg",
+  "ELEANOR_BODY": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/eleanor_look_current.jpg",
+  "usage": {
+    "ELEANOR_FACE": "Retrato quadrado para cartões de fala e cognição",
+    "ELEANOR_BODY": "Visual Curto de corpo inteiro"
+  },
+  "dimensions": {
+    "face": "320x320",
+    "body": "512x768"
+  },
+  "notes": "Referências originais da campanha, convertidas para JPG otimizado; não regenerar para cada cena."
+}
