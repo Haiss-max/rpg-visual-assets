@@ -1,8 +1,8 @@
 {
   "series": "Mushoku Tensei III",
   "arc": "Chaos Breaker / Rudeus jovem adulto",
-  "status": "source_links_only; face and body crops not yet downloaded or verified",
-  "policy": "Use official season-appropriate references. Do not substitute arbitrary fanart. Preserve actual mask and clothing state. Do not present character sheet thumbnails as isolated crops.",
+  "status": "partial: individual anime reference candidates identified; binary image download failed; isolated head/full-body pairs not complete",
+  "policy": "Only use visually verified individual head or full body images in scene UI. Character sheets are design reference only. Do not substitute arbitrary images or describe older art as season 3.",
   "characters": [
     {
       "name": "Sylvaril",
@@ -11,7 +11,14 @@
       "sheet_page": "https://times.abema.tv/articles/photo/10266442?pn=4",
       "sheet_url": "https://cimg.kgl-systems.io/camion/files/dengeki/84095/aadfcef073083299eae80e355a2260c12.jpg?x=1280",
       "face": "masked frontal head on sheet; unmasked reference unverified",
-      "body": "full body on original sheet; crop pending"
+      "body": "full body on original sheet; crop pending",
+      "anime_frame": {
+        "episode": "S3E8",
+        "url": "https://wherever-i-look.com/wp-content/uploads/2026/08/Sylvaril-Ayumi-Tsunematsu-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-154-scaled.jpg",
+        "source": "https://wherever-i-look.com/tv-shows/anime/mushoku-tensei-jobless-reincarnation-season-3-episode-8-recap-and-review",
+        "framing": "individual upper body; face crop pending",
+        "visual_correction": "braids pinned behind head, loose front locks, long white beak mask, black wings, white and black robe"
+      }
     },
     {
       "name": "Rudeus Greyrat",
@@ -19,7 +26,12 @@
       "sheet_page": "https://x.com/mushokutensei_A/status/2059212951387779533",
       "sheet_url": "https://pbs.twimg.com/media/HJO_NXgaYAA2gMG.jpg",
       "face": "frontal head on sheet; crop pending",
-      "body": "full body on original sheet; crop pending"
+      "body": "full body on original sheet; crop pending",
+      "face_candidate": {
+        "url": "https://folio.otonity.com/uploads/large/feeaccc201f7ec377ce14437006378bb.png",
+        "source": "https://folio.otonity.com/read/3066/mushoku-tensei-season-3-episode-9-spoilers-rudeuss-emergency-mission-to-return-to-the-demon-continent/1",
+        "framing": "close-up from same arc, exact episode not independently verified"
+      }
     },
     {
       "name": "Nanahoshi Shizuka",
@@ -27,7 +39,15 @@
       "sheet_page": "https://x.com/mushokutensei_A/status/2075166824258277598",
       "sheet_url": "https://pbs.twimg.com/media/HMxFOwTboAAtLCM.jpg",
       "face": "unmasked head on sheet; masked current-scene reference pending",
-      "body": "full body on original sheet; crop pending"
+      "body": "full body on original sheet; crop pending",
+      "fallback_face": {
+        "url": "https://cdn.myanimelist.net/images/characters/9/492101.jpg?s=c3ca55b6ccd5e83219f91f29de0c62e6",
+        "season": "2 or unverified; masked"
+      },
+      "fallback_body": {
+        "url": "https://moegirl.uk/images/d/d5/%E6%97%A0%E8%81%8C%E8%BD%AC%E7%94%9F%E4%BA%BA%E7%89%A9-%E4%B8%83%E6%98%9F%E9%9D%99%E9%A6%992.png",
+        "season": "2 (2023); individual design, not verified S3"
+      }
     }
   ]
 }
