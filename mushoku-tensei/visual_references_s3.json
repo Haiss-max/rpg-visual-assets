@@ -33,16 +33,22 @@
       "validation": "partial body",
       "face": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/sylvaril_face.webp",
-        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/sylvaril_face.webp",
-        "width": 470,
-        "height": 470,
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/83eb8fb86b92a35305542cca09dfe5764b61d46a/mushoku-tensei/s3_ep08/sylvaril_face.webp",
+        "width": 688,
+        "height": 800,
         "source": "https://wherever-i-look.com/wp-content/uploads/2026/08/Sylvaril-Ayumi-Tsunematsu-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-154-scaled.jpg",
         "season": 3,
         "episode": 8,
         "kind": "anime still",
         "github_verified": true,
         "pinned_raw_verified": true,
-        "main_raw": "verified"
+        "main_raw": "verified",
+        "crop_xywh": [
+          509,
+          23,
+          688,
+          800
+        ]
       },
       "body": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/sylvaril_body.webp",
@@ -56,7 +62,21 @@
         "github_verified": true,
         "pinned_raw_verified": true,
         "main_raw": "older version cached"
-      }
+      },
+      "previous_face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/sylvaril_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/sylvaril_face.webp",
+        "width": 470,
+        "height": 470,
+        "source": "https://wherever-i-look.com/wp-content/uploads/2026/08/Sylvaril-Ayumi-Tsunematsu-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-154-scaled.jpg",
+        "season": 3,
+        "episode": 8,
+        "kind": "anime still",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "face_validation": "Inspected isolated anime portrait, no upscaling"
     },
     {
       "name": "Rudeus Greyrat",
@@ -101,16 +121,22 @@
       "validation": "S3 design inspected, scene match pending",
       "face": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/rudeus_face.webp",
-        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/rudeus_face.webp",
-        "width": 552,
-        "height": 552,
-        "source": "https://pbs.twimg.com/media/HJO_NXgaYAA2gMG?format=jpg&name=orig",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/83eb8fb86b92a35305542cca09dfe5764b61d46a/mushoku-tensei/s3_ep08/rudeus_face.webp",
+        "width": 704,
+        "height": 852,
+        "source": "https://times-abema.ismcdn.jp/mwimgs/9/2/1920w/img_9263f41e4ac2fbc50b29a18549b1b7fc74271.jpg",
         "season": 3,
-        "episode": null,
-        "kind": "design",
+        "episode": 8,
+        "kind": "anime still",
         "github_verified": true,
         "pinned_raw_verified": true,
-        "main_raw": "verified"
+        "main_raw": "verified",
+        "crop_xywh": [
+          602,
+          0,
+          704,
+          852
+        ]
       },
       "body": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/rudeus_body.webp",
@@ -124,7 +150,21 @@
         "github_verified": true,
         "pinned_raw_verified": true,
         "main_raw": "verified"
-      }
+      },
+      "previous_face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/rudeus_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/rudeus_face.webp",
+        "width": 552,
+        "height": 552,
+        "source": "https://pbs.twimg.com/media/HJO_NXgaYAA2gMG?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "face_validation": "Inspected isolated anime portrait, no upscaling"
     },
     {
       "name": "Nanahoshi Shizuka",
@@ -230,16 +270,22 @@
       "validation": "S3 design inspected, scene match pending",
       "face": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/sylphiette_face.webp",
-        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/sylphiette_face.webp",
-        "width": 560,
-        "height": 560,
-        "source": "https://pbs.twimg.com/media/HJO_oftasAAJqZY?format=jpg&name=orig",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/83eb8fb86b92a35305542cca09dfe5764b61d46a/mushoku-tensei/s3_ep08/sylphiette_face.webp",
+        "width": 600,
+        "height": 725,
+        "source": "https://static.animecorner.me/2026/07/1785320300-bc7b5767b46c34fa58e575fd7df001c9.png",
         "season": 3,
-        "episode": null,
-        "kind": "design",
+        "episode": 6,
+        "kind": "anime still",
         "github_verified": true,
         "pinned_raw_verified": true,
-        "main_raw": "verified"
+        "main_raw": "verified",
+        "crop_xywh": [
+          1310,
+          242,
+          600,
+          725
+        ]
       },
       "body": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/sylphiette_body.webp",
@@ -253,7 +299,21 @@
         "github_verified": true,
         "pinned_raw_verified": true,
         "main_raw": "verified"
-      }
+      },
+      "previous_face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/sylphiette_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/sylphiette_face.webp",
+        "width": 560,
+        "height": 560,
+        "source": "https://pbs.twimg.com/media/HJO_oftasAAJqZY?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "face_validation": "Inspected isolated anime portrait, no upscaling"
     },
     {
       "name": "Roxy Migurdia Greyrat",
@@ -287,16 +347,22 @@
       "validation": "S3 design inspected, scene match pending",
       "face": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/roxy_face.webp",
-        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/roxy_face.webp",
-        "width": 245,
-        "height": 245,
-        "source": "https://truth.bahamut.com.tw/s01/202605/forum/46004/80deaca4c323d44370768fbab4476193.JPG",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/83eb8fb86b92a35305542cca09dfe5764b61d46a/mushoku-tensei/s3_ep08/roxy_face.webp",
+        "width": 462,
+        "height": 590,
+        "source": "https://static.animecorner.me/2026/07/1785320300-17bde101ba766e750202e45030928ed3.png",
         "season": 3,
-        "episode": null,
-        "kind": "design",
+        "episode": 6,
+        "kind": "anime still",
         "github_verified": true,
         "pinned_raw_verified": true,
-        "main_raw": "verified"
+        "main_raw": "verified",
+        "crop_xywh": [
+          721,
+          0,
+          462,
+          590
+        ]
       },
       "body": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/roxy_body.webp",
@@ -310,7 +376,21 @@
         "github_verified": true,
         "pinned_raw_verified": true,
         "main_raw": "verified"
-      }
+      },
+      "previous_face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/roxy_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/roxy_face.webp",
+        "width": 245,
+        "height": 245,
+        "source": "https://truth.bahamut.com.tw/s01/202605/forum/46004/80deaca4c323d44370768fbab4476193.JPG",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "face_validation": "Inspected isolated anime portrait, no upscaling"
     },
     {
       "name": "Elinalise Dragonroad",
@@ -347,16 +427,22 @@
       "validation": "S3 design inspected, scene match pending",
       "face": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/elinalise_face.webp",
-        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/elinalise_face.webp",
-        "width": 168,
-        "height": 168,
-        "source": "https://pbs.twimg.com/media/HMxE_shacAA_NY5?format=jpg&name=orig",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/83eb8fb86b92a35305542cca09dfe5764b61d46a/mushoku-tensei/s3_ep08/elinalise_face.webp",
+        "width": 1190,
+        "height": 1080,
+        "source": "https://wherever-i-look.com/wp-content/uploads/2026/08/Elinalise-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-72-scaled.jpg",
         "season": 3,
-        "episode": null,
-        "kind": "design",
+        "episode": 8,
+        "kind": "anime still",
         "github_verified": true,
         "pinned_raw_verified": true,
-        "main_raw": "verified"
+        "main_raw": "verified",
+        "crop_xywh": [
+          20,
+          0,
+          1190,
+          1080
+        ]
       },
       "body": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/elinalise_body.webp",
@@ -370,7 +456,21 @@
         "github_verified": true,
         "pinned_raw_verified": true,
         "main_raw": "verified"
-      }
+      },
+      "previous_face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/elinalise_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/elinalise_face.webp",
+        "width": 168,
+        "height": 168,
+        "source": "https://pbs.twimg.com/media/HMxE_shacAA_NY5?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "face_validation": "Inspected isolated anime portrait, no upscaling"
     },
     {
       "name": "Cliff Grimoire",
@@ -397,16 +497,22 @@
       "validation": "S2 body fallback",
       "face": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/cliff_face.webp",
-        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/cliff_face.webp",
-        "width": 512,
-        "height": 512,
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/83eb8fb86b92a35305542cca09dfe5764b61d46a/mushoku-tensei/s3_ep08/cliff_face.webp",
+        "width": 628,
+        "height": 700,
         "source": "https://static.animecorner.me/2026/07/1783506512-3a8baaca3a98c65804d18603cca89fc9.png",
         "season": 3,
         "episode": 3,
         "kind": "anime still",
         "github_verified": true,
         "pinned_raw_verified": true,
-        "main_raw": "verified"
+        "main_raw": "verified",
+        "crop_xywh": [
+          742,
+          12,
+          628,
+          700
+        ]
       },
       "body": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/cliff_body.webp",
@@ -420,7 +526,21 @@
         "github_verified": true,
         "pinned_raw_verified": true,
         "main_raw": "verified"
-      }
+      },
+      "previous_face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/cliff_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/cliff_face.webp",
+        "width": 512,
+        "height": 512,
+        "source": "https://static.animecorner.me/2026/07/1783506512-3a8baaca3a98c65804d18603cca89fc9.png",
+        "season": 3,
+        "episode": 3,
+        "kind": "anime still",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "face_validation": "Inspected isolated anime portrait, no upscaling"
     },
     {
       "name": "Zanoba Shirone",
@@ -454,16 +574,22 @@
       "validation": "S3 design inspected, scene match pending",
       "face": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/zanoba_face.webp",
-        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/zanoba_face.webp",
-        "width": 552,
-        "height": 552,
-        "source": "https://pbs.twimg.com/media/HMxEqiIbYAAjNhj?format=jpg&name=orig",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/83eb8fb86b92a35305542cca09dfe5764b61d46a/mushoku-tensei/s3_ep08/zanoba_face.webp",
+        "width": 480,
+        "height": 557,
+        "source": "https://tricast.org/wp-content/uploads/2026/08/05-1.webp",
         "season": 3,
-        "episode": null,
-        "kind": "design",
+        "episode": 8,
+        "kind": "anime still",
         "github_verified": true,
         "pinned_raw_verified": true,
-        "main_raw": "verified"
+        "main_raw": "verified",
+        "crop_xywh": [
+          307,
+          0,
+          480,
+          557
+        ]
       },
       "body": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/zanoba_body.webp",
@@ -477,7 +603,21 @@
         "github_verified": true,
         "pinned_raw_verified": true,
         "main_raw": "verified"
-      }
+      },
+      "previous_face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/zanoba_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/zanoba_face.webp",
+        "width": 552,
+        "height": 552,
+        "source": "https://pbs.twimg.com/media/HMxEqiIbYAAjNhj?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "face_validation": "Inspected isolated anime portrait, no upscaling"
     },
     {
       "name": "Ariel Anemoi Asura",
@@ -505,16 +645,22 @@
       "validation": "S3 design inspected, scene match pending",
       "face": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/ariel_face.webp",
-        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/ariel_face.webp",
-        "width": 552,
-        "height": 552,
-        "source": "https://pbs.twimg.com/media/HMxFGgpbgAA9Ibs?format=jpg&name=orig",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/83eb8fb86b92a35305542cca09dfe5764b61d46a/mushoku-tensei/s3_ep08/ariel_face.webp",
+        "width": 570,
+        "height": 718,
+        "source": "https://static.animecorner.me/2026/07/1785320300-bc7b5767b46c34fa58e575fd7df001c9.png",
         "season": 3,
-        "episode": null,
-        "kind": "design",
+        "episode": 6,
+        "kind": "anime still",
         "github_verified": true,
         "pinned_raw_verified": true,
-        "main_raw": "verified"
+        "main_raw": "verified",
+        "crop_xywh": [
+          663,
+          250,
+          570,
+          718
+        ]
       },
       "body": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/ariel_body.webp",
@@ -528,7 +674,21 @@
         "github_verified": true,
         "pinned_raw_verified": true,
         "main_raw": "verified"
-      }
+      },
+      "previous_face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/ariel_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/ariel_face.webp",
+        "width": 552,
+        "height": 552,
+        "source": "https://pbs.twimg.com/media/HMxFGgpbgAA9Ibs?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "face_validation": "Inspected isolated anime portrait, no upscaling"
     },
     {
       "name": "Luke Notos Greyrat",
@@ -555,16 +715,22 @@
       "validation": "S3 design inspected, scene match pending",
       "face": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/luke_face.webp",
-        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/luke_face.webp",
-        "width": 552,
-        "height": 552,
-        "source": "https://pbs.twimg.com/media/HMxFH85aEAA51O9?format=jpg&name=orig",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/83eb8fb86b92a35305542cca09dfe5764b61d46a/mushoku-tensei/s3_ep08/luke_face.webp",
+        "width": 585,
+        "height": 700,
+        "source": "https://static.animecorner.me/2026/07/1785320300-bc7b5767b46c34fa58e575fd7df001c9.png",
         "season": 3,
-        "episode": null,
-        "kind": "design",
+        "episode": 6,
+        "kind": "anime still",
         "github_verified": true,
         "pinned_raw_verified": true,
-        "main_raw": "verified"
+        "main_raw": "verified",
+        "crop_xywh": [
+          32,
+          115,
+          585,
+          700
+        ]
       },
       "body": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/luke_body.webp",
@@ -578,7 +744,21 @@
         "github_verified": true,
         "pinned_raw_verified": true,
         "main_raw": "verified"
-      }
+      },
+      "previous_face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/luke_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/luke_face.webp",
+        "width": 552,
+        "height": 552,
+        "source": "https://pbs.twimg.com/media/HMxFH85aEAA51O9?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "face_validation": "Inspected isolated anime portrait, no upscaling"
     },
     {
       "name": "Arumanfi (Almanfi)",
@@ -601,16 +781,22 @@
       "validation": "S3 design inspected, scene match pending",
       "face": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/arumanfi_face.webp",
-        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/arumanfi_face.webp",
-        "width": 284,
-        "height": 284,
-        "source": "https://times-abema.ismcdn.jp/mwimgs/c/0/1920w/img_c0e06650a78c18a486ac1342dd3b3e67102175.jpg",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/83eb8fb86b92a35305542cca09dfe5764b61d46a/mushoku-tensei/s3_ep08/arumanfi_face.webp",
+        "width": 210,
+        "height": 246,
+        "source": "https://tricast.org/wp-content/uploads/2026/08/01-1.webp",
         "season": 3,
-        "episode": null,
-        "kind": "design",
+        "episode": 8,
+        "kind": "anime still",
         "github_verified": true,
         "pinned_raw_verified": true,
-        "main_raw": "verified"
+        "main_raw": "verified",
+        "crop_xywh": [
+          656,
+          41,
+          210,
+          246
+        ]
       },
       "body": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/arumanfi_body.webp",
@@ -624,7 +810,21 @@
         "github_verified": true,
         "pinned_raw_verified": true,
         "main_raw": "older version cached"
-      }
+      },
+      "previous_face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/arumanfi_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/arumanfi_face.webp",
+        "width": 284,
+        "height": 284,
+        "source": "https://times-abema.ismcdn.jp/mwimgs/c/0/1920w/img_c0e06650a78c18a486ac1342dd3b3e67102175.jpg",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "face_validation": "Inspected isolated anime portrait, no upscaling; low detail from wide shot"
     },
     {
       "name": "Perugius Dola",
@@ -653,16 +853,22 @@
       "validation": "S3 design inspected, scene match pending",
       "face": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/perugius_face.webp",
-        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/perugius_face.webp",
-        "width": 284,
-        "height": 284,
-        "source": "https://times-abema.ismcdn.jp/mwimgs/8/7/1920w/img_87e8e498d9d3f639b31392912a29e6b8116663.jpg",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/83eb8fb86b92a35305542cca09dfe5764b61d46a/mushoku-tensei/s3_ep08/perugius_face.webp",
+        "width": 432,
+        "height": 490,
+        "source": "https://wherever-i-look.com/wp-content/uploads/2026/08/Perugius-Rikiya-Koyama-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-76-scaled.jpg",
         "season": 3,
-        "episode": null,
-        "kind": "design",
+        "episode": 8,
+        "kind": "anime still",
         "github_verified": true,
         "pinned_raw_verified": true,
-        "main_raw": "verified"
+        "main_raw": "verified",
+        "crop_xywh": [
+          744,
+          116,
+          432,
+          490
+        ]
       },
       "body": {
         "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/perugius_body.webp",
@@ -676,7 +882,21 @@
         "github_verified": true,
         "pinned_raw_verified": true,
         "main_raw": "older version cached"
-      }
+      },
+      "previous_face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/perugius_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/perugius_face.webp",
+        "width": 284,
+        "height": 284,
+        "source": "https://times-abema.ismcdn.jp/mwimgs/8/7/1920w/img_87e8e498d9d3f639b31392912a29e6b8116663.jpg",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "face_validation": "Inspected isolated anime portrait, no upscaling"
     }
   ],
   "episode": {
@@ -700,10 +920,11 @@
     "confirmed_files": 24,
     "rule": "Never mark ready until both isolated image files are committed, opened, checked against current episode costume, and independently renderable. Missing assets use text-only labels, not random search images.",
     "official_directory": "https://mushokutensei.jp/character/?series=3rd_02",
-    "note": "All 25 binaries verified at pinned revision. Sylvaril body partial. Cliff body S2. previous_research is historical only.",
+    "note": "11 updated anime portraits verified on main and pinned revision. Other files retain prior revision. Sylvaril body partial. Cliff body S2.",
     "extra_files": 1,
     "scene_verified_pairs": 0,
-    "revision": "b3cc39721aebcd70a0b5ae597c3fe04ee7612903"
+    "revision": "b3cc39721aebcd70a0b5ae597c3fe04ee7612903",
+    "portrait_revision": "83eb8fb86b92a35305542cca09dfe5764b61d46a"
   },
   "additional_reference": {
     "source": "https://animecorner.me/rudy-roxy-and-sylphie-return-to-everyday-life-in-mushoku-tensei-season-3-episode-3-preview/",
