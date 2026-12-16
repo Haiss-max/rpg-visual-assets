@@ -1,8 +1,8 @@
 {
   "series": "Mushoku Tensei III",
   "arc": "Chaos Breaker / Rudeus jovem adulto",
-  "status": "partial: individual anime reference candidates identified; binary image download failed; isolated head/full-body pairs not complete",
-  "policy": "Only use visually verified individual head or full body images in scene UI. Character sheets are design reference only. Do not substitute arbitrary images or describe older art as season 3.",
+  "status": "source catalog only; no image binaries or isolated crops downloaded in this update (network DNS blocked)",
+  "policy": "Use verified individual face/full-body references of the current arc only. Multi-pose sheets are design sources, not dialogue portraits. Do not label older/uncertain images as S3. Preserve exact scene outfit when evidenced; use placeholder if unavailable.",
   "characters": [
     {
       "name": "Sylvaril",
@@ -17,7 +17,8 @@
         "url": "https://wherever-i-look.com/wp-content/uploads/2026/08/Sylvaril-Ayumi-Tsunematsu-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-154-scaled.jpg",
         "source": "https://wherever-i-look.com/tv-shows/anime/mushoku-tensei-jobless-reincarnation-season-3-episode-8-recap-and-review",
         "framing": "individual upper body; face crop pending",
-        "visual_correction": "braids pinned behind head, loose front locks, long white beak mask, black wings, white and black robe"
+        "visual_correction": "braids pinned behind head, loose front locks, long white beak mask, black wings, white and black robe",
+        "status": "visually inspected in current research; source image not locally downloaded"
       }
     },
     {
@@ -31,13 +32,17 @@
         "url": "https://folio.otonity.com/uploads/large/feeaccc201f7ec377ce14437006378bb.png",
         "source": "https://folio.otonity.com/read/3066/mushoku-tensei-season-3-episode-9-spoilers-rudeuss-emergency-mission-to-return-to-the-demon-continent/1",
         "framing": "close-up from same arc, exact episode not independently verified"
-      }
+      },
+      "july_visual_source": "https://animecorner.me/mushoku-tensei-season-3-new-rudeus-roxy-sylphiette-greyrat-character-visual/",
+      "visual_candidate": {
+        "url": "https://truth.bahamut.com.tw/artwork/202607/ca4bb0f5beb0486490b104c55ba72cdf.JPG",
+        "status": "visually inspected promotional image, not confirmed full body"
+      },
+      "note": "Current young Rudeus; check left prosthetic hand and gloves. Older face references not validated."
     },
     {
       "name": "Nanahoshi Shizuka",
       "official_announcement": "https://mushokutensei.jp/news/260709_1/",
-      "sheet_page": "https://x.com/mushokutensei_A/status/2075166824258277598",
-      "sheet_url": "https://pbs.twimg.com/media/HMxFOwTboAAtLCM.jpg",
       "face": "unmasked head on sheet; masked current-scene reference pending",
       "body": "full body on original sheet; crop pending",
       "fallback_face": {
@@ -47,7 +52,96 @@
       "fallback_body": {
         "url": "https://moegirl.uk/images/d/d5/%E6%97%A0%E8%81%8C%E8%BD%AC%E7%94%9F%E4%BA%BA%E7%89%A9-%E4%B8%83%E6%98%9F%E9%9D%99%E9%A6%992.png",
         "season": "2 (2023); individual design, not verified S3"
-      }
+      },
+      "note": "Previous X status belongs to Ariel; removed mismatched attribution. Candidate S3E8 image unavailable for inspection.",
+      "episode_candidate": "https://wherever-i-look.com/wp-content/uploads/2026/08/Nanahoshi-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-5-scaled.jpg"
+    },
+    {
+      "name": "Sylphiette Greyrat",
+      "official_announcement": "https://mushokutensei.jp/news/260526_1/",
+      "july_visual_source": "https://animecorner.me/mushoku-tensei-season-3-new-rudeus-roxy-sylphiette-greyrat-character-visual/",
+      "face": "pending",
+      "body": "pending",
+      "older_design_only": "https://pbs.twimg.com/media/GGr4ylgb0AA14GA.jpg"
+    },
+    {
+      "name": "Roxy Migurdia Greyrat",
+      "official_announcement": "https://mushokutensei.jp/news/260526_1/",
+      "july_visual_source": "https://animecorner.me/mushoku-tensei-season-3-new-rudeus-roxy-sylphiette-greyrat-character-visual/",
+      "design_candidate": "https://truth.bahamut.com.tw/s01/202605/forum/46004/80deaca4c323d44370768fbab4476193.JPG",
+      "face": "pending",
+      "body": "pending"
+    },
+    {
+      "name": "Elinalise Dragonroad",
+      "official_announcement": "https://mushokutensei.jp/news/260709_1/",
+      "anime_face": {
+        "url": "https://wherever-i-look.com/wp-content/uploads/2026/08/Elinalise-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-72-scaled.jpg",
+        "source": "https://wherever-i-look.com/tv-shows/anime/mushoku-tensei-jobless-reincarnation-season-3-episode-8-recap-and-review",
+        "episode": "S3E8",
+        "status": "visually inspected solo head and shoulders; crop not downloaded"
+      },
+      "body": "pending"
+    },
+    {
+      "name": "Cliff Grimoire",
+      "official_announcement": "https://mushokutensei.jp/news/260709_1/",
+      "face": "pending",
+      "body": "pending",
+      "older_design_only": "https://natalie.mu/comic/gallery/news/535345/2115283"
+    },
+    {
+      "name": "Zanoba Shirone",
+      "official_announcement": "https://mushokutensei.jp/news/260709_1/",
+      "sheet_page": "https://x.com/mushokutensei_A/status/2075165567690969481",
+      "sheet_url": "https://pbs.twimg.com/media/HMxEqiIbYAAjNhj.jpg",
+      "face": "sheet inspected, glasses and bowl cut; crop pending",
+      "body": "pending"
+    },
+    {
+      "name": "Ariel Anemoi Asura",
+      "official_announcement": "https://mushokutensei.jp/news/260709_1/",
+      "sheet_page": "https://x.com/mushokutensei_A/status/2075166824258277598",
+      "sheet_url": "https://pbs.twimg.com/media/HMxFGgpbgAA9Ibs.jpg",
+      "face": "sheet inspected, crop pending",
+      "body": "pending"
+    },
+    {
+      "name": "Luke Notos Greyrat",
+      "official_announcement": "https://mushokutensei.jp/news/260709_1/",
+      "sheet_url": "https://pbs.twimg.com/media/HMxFH85aEAA51O9.jpg",
+      "face": "sheet inspected, crop pending",
+      "body": "pending"
+    },
+    {
+      "name": "Arumanfi (Almanfi)",
+      "official_announcement": "https://mushokutensei.jp/news/260810_3/",
+      "design_candidate": "https://anibase.net/files/b9f022981933f1d2fa9ddc04011de624",
+      "source": "https://anibase.net/en/character/4dZ2P/Almanfi-of-the-Bright",
+      "note": "Visually inspected candidate: white fox mask, red and black markings; white uniform black and gold trim; season not independently confirmed. Correct earlier yellow mask description.",
+      "face": "pending",
+      "body": "pending"
+    },
+    {
+      "name": "Perugius Dola",
+      "official_announcement": "https://mushokutensei.jp/news/260810_3/",
+      "anime_frame": {
+        "url": "https://wherever-i-look.com/wp-content/uploads/2026/08/Perugius-Rikiya-Koyama-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-76-scaled.jpg",
+        "source": "https://wherever-i-look.com/tv-shows/anime/mushoku-tensei-jobless-reincarnation-season-3-episode-8-recap-and-review",
+        "status": "visually inspected, seated upper-body anime frame, not full body"
+      },
+      "face": "crop pending",
+      "body": "pending"
     }
-  ]
+  ],
+  "episode": {
+    "season": 3,
+    "episode": 8,
+    "title": "The Flying Fortress",
+    "official": "https://www.crunchyroll.com/watch/GE00374460JAJP/the-flying-fortress",
+    "release": "2026-08-16",
+    "campaign_anchor": "09:00:30,0, C147 pending; arrivals and introductions at rendezvous; no advancement",
+    "direction": "Original dialogue and scenes interleaved with broad canon events; no fixed expansion duration; Apollo co-protagonist, Rudeus canon protagonist. No forced actions, no verbatim episode reproduction."
+  },
+  "official_character_directory": "https://mushokutensei.jp/character/?series=3rd_02"
 }
