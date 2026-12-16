@@ -1,7 +1,7 @@
 {
   "series": "Mushoku Tensei III",
   "arc": "Chaos Breaker / Rudeus jovem adulto",
-  "status": "Perugius provisional face/body pair saved; remaining canonical binary files pending.",
+  "status": "Three provisional canonical pairs stored; nine pending.",
   "policy": "Use verified individual face/full-body references of the current arc only. Multi-pose sheets are design sources, not dialogue portraits. Do not label older/uncertain images as S3. Preserve exact scene outfit when evidenced; use placeholder if unavailable.",
   "characters": [
     {
@@ -23,7 +23,7 @@
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/sylvaril_face.webp",
         "body": "mushoku-tensei/s3_ep08/sylvaril_body.webp",
-        "state": "missing; expected paths only, not valid image URLs"
+        "state": "provisional low resolution crops from supplied sheet"
       }
     },
     {
@@ -258,7 +258,7 @@
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/arumanfi_face.webp",
         "body": "mushoku-tensei/s3_ep08/arumanfi_body.webp",
-        "state": "missing; expected paths only, not valid image URLs"
+        "state": "provisional low resolution crops from supplied sheet"
       }
     },
     {
@@ -295,9 +295,9 @@
   "asset_validation": {
     "ready": false,
     "required_pairs": 12,
-    "confirmed_pairs": 1,
+    "confirmed_pairs": 3,
     "required_files": 24,
-    "confirmed_files": 2,
+    "confirmed_files": 6,
     "rule": "Never mark ready until both isolated image files are committed, opened, checked against current episode costume, and independently renderable. Missing assets use text-only labels, not random search images.",
     "official_directory": "https://mushokutensei.jp/character/?series=3rd_02",
     "note": "One provisional pair actually stored; final quality validation pending. Other 11 pairs missing."
