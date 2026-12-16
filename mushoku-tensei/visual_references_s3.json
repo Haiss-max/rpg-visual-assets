@@ -1,0 +1,33 @@
+{
+  "series": "Mushoku Tensei III",
+  "arc": "Chaos Breaker / Rudeus jovem adulto",
+  "status": "source_links_only; face and body crops not yet downloaded or verified",
+  "policy": "Use official season-appropriate references. Do not substitute arbitrary fanart. Preserve actual mask and clothing state. Do not present character sheet thumbnails as isolated crops.",
+  "characters": [
+    {
+      "name": "Sylvaril",
+      "release": "2026-08-10",
+      "official_announcement": "https://mushokutensei.jp/news/260810_3/",
+      "sheet_page": "https://times.abema.tv/articles/photo/10266442?pn=4",
+      "sheet_url": "https://cimg.kgl-systems.io/camion/files/dengeki/84095/aadfcef073083299eae80e355a2260c12.jpg?x=1280",
+      "face": "masked frontal head on sheet; unmasked reference unverified",
+      "body": "full body on original sheet; crop pending"
+    },
+    {
+      "name": "Rudeus Greyrat",
+      "official_announcement": "https://mushokutensei.jp/news/260526_1/",
+      "sheet_page": "https://x.com/mushokutensei_A/status/2059212951387779533",
+      "sheet_url": "https://pbs.twimg.com/media/HJO_NXgaYAA2gMG.jpg",
+      "face": "frontal head on sheet; crop pending",
+      "body": "full body on original sheet; crop pending"
+    },
+    {
+      "name": "Nanahoshi Shizuka",
+      "official_announcement": "https://mushokutensei.jp/news/260709_1/",
+      "sheet_page": "https://x.com/mushokutensei_A/status/2075166824258277598",
+      "sheet_url": "https://pbs.twimg.com/media/HMxFOwTboAAtLCM.jpg",
+      "face": "unmasked head on sheet; masked current-scene reference pending",
+      "body": "full body on original sheet; crop pending"
+    }
+  ]
+}
