@@ -1,7 +1,7 @@
 {
   "series": "Mushoku Tensei III",
   "arc": "Chaos Breaker / Rudeus jovem adulto",
-  "status": "Incomplete. New design previews checked on 2026-12-16; direct download retried and failed (DNS and download error). No new binary files saved.",
+  "status": "Perugius provisional face/body pair saved; remaining canonical binary files pending.",
   "policy": "Use verified individual face/full-body references of the current arc only. Multi-pose sheets are design sources, not dialogue portraits. Do not label older/uncertain images as S3. Preserve exact scene outfit when evidenced; use placeholder if unavailable.",
   "characters": [
     {
@@ -274,7 +274,11 @@
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/perugius_face.webp",
         "body": "mushoku-tensei/s3_ep08/perugius_body.webp",
-        "state": "missing; expected paths only, not valid image URLs"
+        "state": "saved provisional crops from user-supplied 632x429 image; low resolution; high quality replacements pending"
+      },
+      "local_crop_dimensions": {
+        "face": "50x49",
+        "body": "76x142"
       }
     }
   ],
@@ -291,11 +295,12 @@
   "asset_validation": {
     "ready": false,
     "required_pairs": 12,
-    "confirmed_pairs": 0,
+    "confirmed_pairs": 1,
     "required_files": 24,
-    "confirmed_files": 0,
+    "confirmed_files": 2,
     "rule": "Never mark ready until both isolated image files are committed, opened, checked against current episode costume, and independently renderable. Missing assets use text-only labels, not random search images.",
-    "official_directory": "https://mushokutensei.jp/character/?series=3rd_02"
+    "official_directory": "https://mushokutensei.jp/character/?series=3rd_02",
+    "note": "One provisional pair actually stored; final quality validation pending. Other 11 pairs missing."
   },
   "additional_reference": {
     "source": "https://animecorner.me/rudy-roxy-and-sylphie-return-to-everyday-life-in-mushoku-tensei-season-3-episode-3-preview/",
