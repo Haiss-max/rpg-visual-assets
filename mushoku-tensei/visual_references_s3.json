@@ -54,6 +54,12 @@
         "source": "https://forum.gamer.com.tw/C.php?bsn=46004&snA=1789",
         "note": "S3 design preview; head and torso visible, full uncropped file not retrieved",
         "status": "visually inspected web preview only; binary not saved"
+      },
+      "wiki_body_candidate": {
+        "filename": "MT-AN-S3P1-Rudeus-FullBody.png",
+        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+        "season": "S3 part 1 per catalog",
+        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
       }
     },
     {
@@ -81,6 +87,12 @@
         "source": "https://x.com/mushokutensei_A/status/2075166824258277598",
         "note": "Image itself inspected: Japanese heading names Nanahoshi; two unmasked head portraits visible. Corrects earlier mistaken rejection. Still requires masked portrait for masked scenes.",
         "status": "visually inspected web preview only; binary not saved"
+      },
+      "wiki_body_candidate": {
+        "filename": "MT-AN-S2-Nanahoshi-Uniform-FullBody.png",
+        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+        "season": "S2 only; not approved for current scene",
+        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
       }
     },
     {
@@ -94,6 +106,12 @@
         "face": "mushoku-tensei/s3_ep08/sylphiette_face.webp",
         "body": "mushoku-tensei/s3_ep08/sylphiette_body.webp",
         "state": "missing; expected paths only, not valid image URLs"
+      },
+      "wiki_body_candidate": {
+        "filename": "MT-AN-S3P1-Sylphiette-FullBody.png",
+        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+        "season": "S3 part 1 per catalog",
+        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
       }
     },
     {
@@ -113,6 +131,12 @@
         "source": "https://forum.gamer.com.tw/C.php?bsn=46004&snA=1789",
         "note": "S3 design preview, hat and new white coat; full uncropped file not retrieved",
         "status": "visually inspected web preview only; binary not saved"
+      },
+      "wiki_body_candidate": {
+        "filename": "MT-AN-S3P1-Roxy-FullBody.png",
+        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+        "season": "S3 part 1 per catalog",
+        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
       }
     },
     {
@@ -135,6 +159,12 @@
         "source": "https://x.com/mushokutensei_A/status/2075165567690969481",
         "note": "Official S3 design sheet preview with two face portraits; full image not retrieved",
         "status": "visually inspected web preview only; binary not saved"
+      },
+      "wiki_body_candidate": {
+        "filename": "MT-AN-S2-Elinalise-FullBody.png",
+        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+        "season": "S2 only; not approved for current scene",
+        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
       }
     },
     {
@@ -147,6 +177,12 @@
         "face": "mushoku-tensei/s3_ep08/cliff_face.webp",
         "body": "mushoku-tensei/s3_ep08/cliff_body.webp",
         "state": "missing; expected paths only, not valid image URLs"
+      },
+      "wiki_body_candidate": {
+        "filename": "MT-AN-S2-Cliff-FullBody.png",
+        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+        "season": "S2 only; not approved for current scene",
+        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
       }
     },
     {
@@ -166,6 +202,12 @@
         "source": "https://x.com/mushokutensei_A/status/2075165567690969481",
         "note": "Official S3 design sheet preview with front/profile portraits and glasses",
         "status": "visually inspected web preview only; binary not saved"
+      },
+      "wiki_body_candidate": {
+        "filename": "MT-AN-S2-Zanoba-FullBody.png",
+        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+        "season": "S2 only; not approved for current scene",
+        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
       }
     },
     {
@@ -179,6 +221,12 @@
         "face": "mushoku-tensei/s3_ep08/ariel_face.webp",
         "body": "mushoku-tensei/s3_ep08/ariel_body.webp",
         "state": "missing; expected paths only, not valid image URLs"
+      },
+      "wiki_body_candidate": {
+        "filename": "MT-AN-S2-Ariel-FullBody.png",
+        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+        "season": "S2 only; not approved for current scene",
+        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
       }
     },
     {
@@ -191,6 +239,12 @@
         "face": "mushoku-tensei/s3_ep08/luke_face.webp",
         "body": "mushoku-tensei/s3_ep08/luke_body.webp",
         "state": "missing; expected paths only, not valid image URLs"
+      },
+      "wiki_body_candidate": {
+        "filename": "MT-AN-S2-Luke-FullBody.png",
+        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+        "season": "S2 only; not approved for current scene",
+        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
       }
     },
     {
@@ -252,5 +306,15 @@
     "url": "https://img2.animatetimes.com/2026/08/2966c64d2e6d8099affba2ac2fa016796a79ae43bbbf50_59512461_370dfb59e6c465c68234e163258910fc8c6eede0.jpg",
     "source": "https://www.animatetimes.com/news/details.php?id=1786357264",
     "note": "S3 design montage for Perugius, Sylvaril, Atofe and Arumanfi; web preview is cropped; not an individual portrait"
+  },
+  "last_attempt": {
+    "date": "2026-12-16",
+    "official_sources_reopened": [
+      "https://mushokutensei.jp/news/260526_1/",
+      "https://mushokutensei.jp/news/260709_1/",
+      "https://mushokutensei.jp/news/260810_3/"
+    ],
+    "download": "curl official site: Could not resolve host; direct image download also failed",
+    "new_binary_files": 0
   }
 }
