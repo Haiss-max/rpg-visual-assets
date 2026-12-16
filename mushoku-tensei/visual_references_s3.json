@@ -1,7 +1,7 @@
 {
   "series": "Mushoku Tensei III",
   "arc": "Chaos Breaker / Rudeus jovem adulto",
-  "status": "INCOMPLETE: official reference sources checked; binary downloads fail with DNS resolution error. No face/body files for these twelve characters exist in repository as of this check.",
+  "status": "Incomplete. New design previews checked on 2026-12-16; direct download retried and failed (DNS and download error). No new binary files saved.",
   "policy": "Use verified individual face/full-body references of the current arc only. Multi-pose sheets are design sources, not dialogue portraits. Do not label older/uncertain images as S3. Preserve exact scene outfit when evidenced; use placeholder if unavailable.",
   "characters": [
     {
@@ -48,6 +48,12 @@
         "face": "mushoku-tensei/s3_ep08/rudeus_face.webp",
         "body": "mushoku-tensei/s3_ep08/rudeus_body.webp",
         "state": "missing; expected paths only, not valid image URLs"
+      },
+      "inspected_preview": {
+        "url": "https://truth.bahamut.com.tw/s01/202605/forum/46004/71b4cadd3461a0d13582e15ccc99985c.JPG",
+        "source": "https://forum.gamer.com.tw/C.php?bsn=46004&snA=1789",
+        "note": "S3 design preview; head and torso visible, full uncropped file not retrieved",
+        "status": "visually inspected web preview only; binary not saved"
       }
     },
     {
@@ -63,12 +69,18 @@
         "url": "https://moegirl.uk/images/d/d5/%E6%97%A0%E8%81%8C%E8%BD%AC%E7%94%9F%E4%BA%BA%E7%89%A9-%E4%B8%83%E6%98%9F%E9%9D%99%E9%A6%992.png",
         "season": "2 (2023); individual design, not verified S3"
       },
-      "note": "Previous X status belongs to Ariel; removed mismatched attribution. Candidate S3E8 image unavailable for inspection.",
+      "note": "The exact HMxFOwTboAAtLCM.jpg preview has been visually checked and does depict Nanahoshi. X post can contain multiple characters; do not infer identity from post URL alone.",
       "episode_candidate": "https://wherever-i-look.com/wp-content/uploads/2026/08/Nanahoshi-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-5-scaled.jpg",
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/nanahoshi_face.webp",
         "body": "mushoku-tensei/s3_ep08/nanahoshi_body.webp",
         "state": "missing; expected paths only, not valid image URLs"
+      },
+      "inspected_preview": {
+        "url": "https://pbs.twimg.com/media/HMxFOwTboAAtLCM.jpg",
+        "source": "https://x.com/mushokutensei_A/status/2075166824258277598",
+        "note": "Image itself inspected: Japanese heading names Nanahoshi; two unmasked head portraits visible. Corrects earlier mistaken rejection. Still requires masked portrait for masked scenes.",
+        "status": "visually inspected web preview only; binary not saved"
       }
     },
     {
@@ -95,6 +107,12 @@
         "face": "mushoku-tensei/s3_ep08/roxy_face.webp",
         "body": "mushoku-tensei/s3_ep08/roxy_body.webp",
         "state": "missing; expected paths only, not valid image URLs"
+      },
+      "inspected_preview": {
+        "url": "https://truth.bahamut.com.tw/s01/202605/forum/46004/80deaca4c323d44370768fbab4476193.JPG",
+        "source": "https://forum.gamer.com.tw/C.php?bsn=46004&snA=1789",
+        "note": "S3 design preview, hat and new white coat; full uncropped file not retrieved",
+        "status": "visually inspected web preview only; binary not saved"
       }
     },
     {
@@ -111,6 +129,12 @@
         "face": "mushoku-tensei/s3_ep08/elinalise_face.webp",
         "body": "mushoku-tensei/s3_ep08/elinalise_body.webp",
         "state": "missing; expected paths only, not valid image URLs"
+      },
+      "inspected_preview": {
+        "url": "https://pbs.twimg.com/media/HMxE_shacAA_NY5.jpg",
+        "source": "https://x.com/mushokutensei_A/status/2075165567690969481",
+        "note": "Official S3 design sheet preview with two face portraits; full image not retrieved",
+        "status": "visually inspected web preview only; binary not saved"
       }
     },
     {
@@ -136,6 +160,12 @@
         "face": "mushoku-tensei/s3_ep08/zanoba_face.webp",
         "body": "mushoku-tensei/s3_ep08/zanoba_body.webp",
         "state": "missing; expected paths only, not valid image URLs"
+      },
+      "inspected_preview": {
+        "url": "https://pbs.twimg.com/media/HMxEqiIbYAAjNhj.jpg",
+        "source": "https://x.com/mushokutensei_A/status/2075165567690969481",
+        "note": "Official S3 design sheet preview with front/profile portraits and glasses",
+        "status": "visually inspected web preview only; binary not saved"
       }
     },
     {
@@ -217,5 +247,10 @@
     "source": "https://animecorner.me/rudy-roxy-and-sylphie-return-to-everyday-life-in-mushoku-tensei-season-3-episode-3-preview/",
     "url": "https://static.animecorner.me/2026/07/1783506513-48544fe6a8cc891e2b0a8be43864cfb7-1024x576.png",
     "note": "S3E3 group costume reference only; not isolated portraits or proof of E8 outfit"
+  },
+  "chaos_breaker_sheet_source": {
+    "url": "https://img2.animatetimes.com/2026/08/2966c64d2e6d8099affba2ac2fa016796a79ae43bbbf50_59512461_370dfb59e6c465c68234e163258910fc8c6eede0.jpg",
+    "source": "https://www.animatetimes.com/news/details.php?id=1786357264",
+    "note": "S3 design montage for Perugius, Sylvaril, Atofe and Arumanfi; web preview is cropped; not an individual portrait"
   }
 }
