@@ -1,284 +1,681 @@
 {
   "series": "Mushoku Tensei III",
   "arc": "Chaos Breaker / Rudeus jovem adulto",
-  "status": "Three provisional canonical pairs stored; nine pending.",
+  "status": "24 required WebPs stored plus 1 mask variant. Exact rendezvous outfits pending.",
   "policy": "Use verified individual face/full-body references of the current arc only. Multi-pose sheets are design sources, not dialogue portraits. Do not label older/uncertain images as S3. Preserve exact scene outfit when evidenced; use placeholder if unavailable.",
   "characters": [
     {
       "name": "Sylvaril",
       "release": "2026-08-10",
       "official_announcement": "https://mushokutensei.jp/news/260810_3/",
-      "sheet_page": "https://times.abema.tv/articles/photo/10266442?pn=4",
-      "sheet_url": "https://cimg.kgl-systems.io/camion/files/dengeki/84095/aadfcef073083299eae80e355a2260c12.jpg?x=1280",
-      "face": "masked frontal head on sheet; unmasked reference unverified",
-      "body": "full body on original sheet; crop pending",
-      "anime_frame": {
-        "episode": "S3E8",
-        "url": "https://wherever-i-look.com/wp-content/uploads/2026/08/Sylvaril-Ayumi-Tsunematsu-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-154-scaled.jpg",
-        "source": "https://wherever-i-look.com/tv-shows/anime/mushoku-tensei-jobless-reincarnation-season-3-episode-8-recap-and-review",
-        "framing": "individual upper body; face crop pending",
-        "visual_correction": "braids pinned behind head, loose front locks, long white beak mask, black wings, white and black robe",
-        "status": "visually inspected in current research; source image not locally downloaded"
-      },
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/sylvaril_face.webp",
         "body": "mushoku-tensei/s3_ep08/sylvaril_body.webp",
-        "state": "provisional low resolution crops from supplied sheet"
+        "state": "partial body"
+      },
+      "previous_research": {
+        "sheet_page": "https://times.abema.tv/articles/photo/10266442?pn=4",
+        "sheet_url": "https://cimg.kgl-systems.io/camion/files/dengeki/84095/aadfcef073083299eae80e355a2260c12.jpg?x=1280",
+        "face": "masked frontal head on sheet; unmasked reference unverified",
+        "body": "full body on original sheet; crop pending",
+        "anime_frame": {
+          "episode": "S3E8",
+          "url": "https://wherever-i-look.com/wp-content/uploads/2026/08/Sylvaril-Ayumi-Tsunematsu-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-154-scaled.jpg",
+          "source": "https://wherever-i-look.com/tv-shows/anime/mushoku-tensei-jobless-reincarnation-season-3-episode-8-recap-and-review",
+          "framing": "individual upper body; face crop pending",
+          "visual_correction": "braids pinned behind head, loose front locks, long white beak mask, black wings, white and black robe",
+          "status": "visually inspected in current research; source image not locally downloaded"
+        }
+      },
+      "outfit": "Máscara de bico, asas negras e túnica branca e preta. A ficha corta a extremidade da asa e parte da mão à direita.",
+      "target": "S3E8",
+      "scene_outfit_verified": false,
+      "validation": "partial body",
+      "face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/sylvaril_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/sylvaril_face.webp",
+        "width": 470,
+        "height": 470,
+        "source": "https://wherever-i-look.com/wp-content/uploads/2026/08/Sylvaril-Ayumi-Tsunematsu-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-154-scaled.jpg",
+        "season": 3,
+        "episode": 8,
+        "kind": "anime still",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "body": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/sylvaril_body.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/sylvaril_body.webp",
+        "width": 530,
+        "height": 905,
+        "source": "https://times-abema.ismcdn.jp/mwimgs/7/c/1920w/img_7c232c39683147b3e4200274dde86456113367.jpg",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "older version cached"
       }
     },
     {
       "name": "Rudeus Greyrat",
       "official_announcement": "https://mushokutensei.jp/news/260526_1/",
-      "sheet_page": "https://x.com/mushokutensei_A/status/2059212951387779533",
-      "sheet_url": "https://pbs.twimg.com/media/HJO_NXgaYAA2gMG.jpg",
-      "face": "frontal head on sheet; crop pending",
-      "body": "full body on original sheet; crop pending",
-      "face_candidate": {
-        "url": "https://folio.otonity.com/uploads/large/feeaccc201f7ec377ce14437006378bb.png",
-        "source": "https://folio.otonity.com/read/3066/mushoku-tensei-season-3-episode-9-spoilers-rudeuss-emergency-mission-to-return-to-the-demon-continent/1",
-        "framing": "close-up from same arc, exact episode not independently verified"
-      },
-      "july_visual_source": "https://animecorner.me/mushoku-tensei-season-3-new-rudeus-roxy-sylphiette-greyrat-character-visual/",
-      "visual_candidate": {
-        "url": "https://truth.bahamut.com.tw/artwork/202607/ca4bb0f5beb0486490b104c55ba72cdf.JPG",
-        "status": "visually inspected promotional image, not confirmed full body"
-      },
-      "note": "Current young Rudeus; check left prosthetic hand and gloves. Older face references not validated.",
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/rudeus_face.webp",
         "body": "mushoku-tensei/s3_ep08/rudeus_body.webp",
-        "state": "missing; expected paths only, not valid image URLs"
+        "state": "S3 design inspected, scene match pending"
       },
-      "inspected_preview": {
-        "url": "https://truth.bahamut.com.tw/s01/202605/forum/46004/71b4cadd3461a0d13582e15ccc99985c.JPG",
-        "source": "https://forum.gamer.com.tw/C.php?bsn=46004&snA=1789",
-        "note": "S3 design preview; head and torso visible, full uncropped file not retrieved",
-        "status": "visually inspected web preview only; binary not saved"
+      "previous_research": {
+        "sheet_page": "https://x.com/mushokutensei_A/status/2059212951387779533",
+        "sheet_url": "https://pbs.twimg.com/media/HJO_NXgaYAA2gMG.jpg",
+        "face": "frontal head on sheet; crop pending",
+        "body": "full body on original sheet; crop pending",
+        "face_candidate": {
+          "url": "https://folio.otonity.com/uploads/large/feeaccc201f7ec377ce14437006378bb.png",
+          "source": "https://folio.otonity.com/read/3066/mushoku-tensei-season-3-episode-9-spoilers-rudeuss-emergency-mission-to-return-to-the-demon-continent/1",
+          "framing": "close-up from same arc, exact episode not independently verified"
+        },
+        "july_visual_source": "https://animecorner.me/mushoku-tensei-season-3-new-rudeus-roxy-sylphiette-greyrat-character-visual/",
+        "visual_candidate": {
+          "url": "https://truth.bahamut.com.tw/artwork/202607/ca4bb0f5beb0486490b104c55ba72cdf.JPG",
+          "status": "visually inspected promotional image, not confirmed full body"
+        },
+        "note": "Current young Rudeus; check left prosthetic hand and gloves. Older face references not validated.",
+        "inspected_preview": {
+          "url": "https://truth.bahamut.com.tw/s01/202605/forum/46004/71b4cadd3461a0d13582e15ccc99985c.JPG",
+          "source": "https://forum.gamer.com.tw/C.php?bsn=46004&snA=1789",
+          "note": "S3 design preview; head and torso visible, full uncropped file not retrieved",
+          "status": "visually inspected web preview only; binary not saved"
+        },
+        "wiki_body_candidate": {
+          "filename": "MT-AN-S3P1-Rudeus-FullBody.png",
+          "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+          "season": "S3 part 1 per catalog",
+          "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+        }
       },
-      "wiki_body_candidate": {
-        "filename": "MT-AN-S3P1-Rudeus-FullBody.png",
-        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
-        "season": "S3 part 1 per catalog",
-        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+      "outfit": "Manto cinza e luva na mão esquerda. A prótese fica coberta.",
+      "target": "S3E8",
+      "scene_outfit_verified": false,
+      "validation": "S3 design inspected, scene match pending",
+      "face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/rudeus_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/rudeus_face.webp",
+        "width": 552,
+        "height": 552,
+        "source": "https://pbs.twimg.com/media/HJO_NXgaYAA2gMG?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "body": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/rudeus_body.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/rudeus_body.webp",
+        "width": 899,
+        "height": 2080,
+        "source": "https://pbs.twimg.com/media/HJO_NXgaYAA2gMG?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
       }
     },
     {
       "name": "Nanahoshi Shizuka",
       "official_announcement": "https://mushokutensei.jp/news/260709_1/",
-      "face": "unmasked head on sheet; masked current-scene reference pending",
-      "body": "full body on original sheet; crop pending",
-      "fallback_face": {
-        "url": "https://cdn.myanimelist.net/images/characters/9/492101.jpg?s=c3ca55b6ccd5e83219f91f29de0c62e6",
-        "season": "2 or unverified; masked"
-      },
-      "fallback_body": {
-        "url": "https://moegirl.uk/images/d/d5/%E6%97%A0%E8%81%8C%E8%BD%AC%E7%94%9F%E4%BA%BA%E7%89%A9-%E4%B8%83%E6%98%9F%E9%9D%99%E9%A6%992.png",
-        "season": "2 (2023); individual design, not verified S3"
-      },
-      "note": "The exact HMxFOwTboAAtLCM.jpg preview has been visually checked and does depict Nanahoshi. X post can contain multiple characters; do not infer identity from post URL alone.",
-      "episode_candidate": "https://wherever-i-look.com/wp-content/uploads/2026/08/Nanahoshi-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-5-scaled.jpg",
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/nanahoshi_face.webp",
         "body": "mushoku-tensei/s3_ep08/nanahoshi_body.webp",
-        "state": "missing; expected paths only, not valid image URLs"
+        "state": "S3 design inspected, scene match pending"
       },
-      "inspected_preview": {
-        "url": "https://pbs.twimg.com/media/HMxFOwTboAAtLCM.jpg",
-        "source": "https://x.com/mushokutensei_A/status/2075166824258277598",
-        "note": "Image itself inspected: Japanese heading names Nanahoshi; two unmasked head portraits visible. Corrects earlier mistaken rejection. Still requires masked portrait for masked scenes.",
-        "status": "visually inspected web preview only; binary not saved"
+      "previous_research": {
+        "face": "unmasked head on sheet; masked current-scene reference pending",
+        "body": "full body on original sheet; crop pending",
+        "fallback_face": {
+          "url": "https://cdn.myanimelist.net/images/characters/9/492101.jpg?s=c3ca55b6ccd5e83219f91f29de0c62e6",
+          "season": "2 or unverified; masked"
+        },
+        "fallback_body": {
+          "url": "https://moegirl.uk/images/d/d5/%E6%97%A0%E8%81%8C%E8%BD%AC%E7%94%9F%E4%BA%BA%E7%89%A9-%E4%B8%83%E6%98%9F%E9%9D%99%E9%A6%992.png",
+          "season": "2 (2023); individual design, not verified S3"
+        },
+        "note": "The exact HMxFOwTboAAtLCM.jpg preview has been visually checked and does depict Nanahoshi. X post can contain multiple characters; do not infer identity from post URL alone.",
+        "episode_candidate": "https://wherever-i-look.com/wp-content/uploads/2026/08/Nanahoshi-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-5-scaled.jpg",
+        "inspected_preview": {
+          "url": "https://pbs.twimg.com/media/HMxFOwTboAAtLCM.jpg",
+          "source": "https://x.com/mushokutensei_A/status/2075166824258277598",
+          "note": "Image itself inspected: Japanese heading names Nanahoshi; two unmasked head portraits visible. Corrects earlier mistaken rejection. Still requires masked portrait for masked scenes.",
+          "status": "visually inspected web preview only; binary not saved"
+        },
+        "wiki_body_candidate": {
+          "filename": "MT-AN-S2-Nanahoshi-Uniform-FullBody.png",
+          "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+          "season": "S2 only; not approved for current scene",
+          "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+        }
       },
-      "wiki_body_candidate": {
-        "filename": "MT-AN-S2-Nanahoshi-Uniform-FullBody.png",
-        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
-        "season": "S2 only; not approved for current scene",
-        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+      "outfit": "Uniforme branco e vermelho, sem máscara. Uso da máscara no encontro não confirmado.",
+      "target": "S3E8",
+      "scene_outfit_verified": false,
+      "validation": "S3 design inspected, scene match pending",
+      "face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/nanahoshi_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/nanahoshi_face.webp",
+        "width": 560,
+        "height": 560,
+        "source": "https://pbs.twimg.com/media/HMxFOwTboAAtLCM?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "body": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/nanahoshi_body.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/nanahoshi_body.webp",
+        "width": 832,
+        "height": 1920,
+        "source": "https://pbs.twimg.com/media/HMxFOwTboAAtLCM?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "mask_s2": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/nanahoshi_face_mask_s2.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/nanahoshi_face_mask_s2.webp",
+        "width": 460,
+        "height": 460,
+        "source": "https://static.animecorner.me/2023/08/1693387085-36451.jpg",
+        "season": 2,
+        "episode": 9,
+        "kind": "anime still",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
       }
     },
     {
       "name": "Sylphiette Greyrat",
       "official_announcement": "https://mushokutensei.jp/news/260526_1/",
-      "july_visual_source": "https://animecorner.me/mushoku-tensei-season-3-new-rudeus-roxy-sylphiette-greyrat-character-visual/",
-      "face": "pending",
-      "body": "pending",
-      "older_design_only": "https://pbs.twimg.com/media/GGr4ylgb0AA14GA.jpg",
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/sylphiette_face.webp",
         "body": "mushoku-tensei/s3_ep08/sylphiette_body.webp",
-        "state": "missing; expected paths only, not valid image URLs"
+        "state": "S3 design inspected, scene match pending"
       },
-      "wiki_body_candidate": {
-        "filename": "MT-AN-S3P1-Sylphiette-FullBody.png",
-        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
-        "season": "S3 part 1 per catalog",
-        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+      "previous_research": {
+        "july_visual_source": "https://animecorner.me/mushoku-tensei-season-3-new-rudeus-roxy-sylphiette-greyrat-character-visual/",
+        "face": "pending",
+        "body": "pending",
+        "older_design_only": "https://pbs.twimg.com/media/GGr4ylgb0AA14GA.jpg",
+        "wiki_body_candidate": {
+          "filename": "MT-AN-S3P1-Sylphiette-FullBody.png",
+          "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+          "season": "S3 part 1 per catalog",
+          "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+        }
+      },
+      "outfit": "Cabelo branco, capa verde, vestido claro e botas.",
+      "target": "S3E8",
+      "scene_outfit_verified": false,
+      "validation": "S3 design inspected, scene match pending",
+      "face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/sylphiette_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/sylphiette_face.webp",
+        "width": 560,
+        "height": 560,
+        "source": "https://pbs.twimg.com/media/HJO_oftasAAJqZY?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "body": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/sylphiette_body.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/sylphiette_body.webp",
+        "width": 840,
+        "height": 1940,
+        "source": "https://pbs.twimg.com/media/HJO_oftasAAJqZY?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
       }
     },
     {
       "name": "Roxy Migurdia Greyrat",
       "official_announcement": "https://mushokutensei.jp/news/260526_1/",
-      "july_visual_source": "https://animecorner.me/mushoku-tensei-season-3-new-rudeus-roxy-sylphiette-greyrat-character-visual/",
-      "design_candidate": "https://truth.bahamut.com.tw/s01/202605/forum/46004/80deaca4c323d44370768fbab4476193.JPG",
-      "face": "pending",
-      "body": "pending",
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/roxy_face.webp",
         "body": "mushoku-tensei/s3_ep08/roxy_body.webp",
-        "state": "missing; expected paths only, not valid image URLs"
+        "state": "S3 design inspected, scene match pending"
       },
-      "inspected_preview": {
-        "url": "https://truth.bahamut.com.tw/s01/202605/forum/46004/80deaca4c323d44370768fbab4476193.JPG",
-        "source": "https://forum.gamer.com.tw/C.php?bsn=46004&snA=1789",
-        "note": "S3 design preview, hat and new white coat; full uncropped file not retrieved",
-        "status": "visually inspected web preview only; binary not saved"
+      "previous_research": {
+        "july_visual_source": "https://animecorner.me/mushoku-tensei-season-3-new-rudeus-roxy-sylphiette-greyrat-character-visual/",
+        "design_candidate": "https://truth.bahamut.com.tw/s01/202605/forum/46004/80deaca4c323d44370768fbab4476193.JPG",
+        "face": "pending",
+        "body": "pending",
+        "inspected_preview": {
+          "url": "https://truth.bahamut.com.tw/s01/202605/forum/46004/80deaca4c323d44370768fbab4476193.JPG",
+          "source": "https://forum.gamer.com.tw/C.php?bsn=46004&snA=1789",
+          "note": "S3 design preview, hat and new white coat; full uncropped file not retrieved",
+          "status": "visually inspected web preview only; binary not saved"
+        },
+        "wiki_body_candidate": {
+          "filename": "MT-AN-S3P1-Roxy-FullBody.png",
+          "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+          "season": "S3 part 1 per catalog",
+          "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+        }
       },
-      "wiki_body_candidate": {
-        "filename": "MT-AN-S3P1-Roxy-FullBody.png",
-        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
-        "season": "S3 part 1 per catalog",
-        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+      "outfit": "Chapéu preto, tranças azuis e casaco branco. Reprodução da ficha sem texto.",
+      "target": "S3E8",
+      "scene_outfit_verified": false,
+      "validation": "S3 design inspected, scene match pending",
+      "face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/roxy_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/roxy_face.webp",
+        "width": 245,
+        "height": 245,
+        "source": "https://truth.bahamut.com.tw/s01/202605/forum/46004/80deaca4c323d44370768fbab4476193.JPG",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "body": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/roxy_body.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/roxy_body.webp",
+        "width": 794,
+        "height": 1343,
+        "source": "https://truth.bahamut.com.tw/s01/202605/forum/46004/80deaca4c323d44370768fbab4476193.JPG",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
       }
     },
     {
       "name": "Elinalise Dragonroad",
       "official_announcement": "https://mushokutensei.jp/news/260709_1/",
-      "anime_face": {
-        "url": "https://wherever-i-look.com/wp-content/uploads/2026/08/Elinalise-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-72-scaled.jpg",
-        "source": "https://wherever-i-look.com/tv-shows/anime/mushoku-tensei-jobless-reincarnation-season-3-episode-8-recap-and-review",
-        "episode": "S3E8",
-        "status": "visually inspected solo head and shoulders; crop not downloaded"
-      },
-      "body": "pending",
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/elinalise_face.webp",
         "body": "mushoku-tensei/s3_ep08/elinalise_body.webp",
-        "state": "missing; expected paths only, not valid image URLs"
+        "state": "S3 design inspected, scene match pending"
       },
-      "inspected_preview": {
-        "url": "https://pbs.twimg.com/media/HMxE_shacAA_NY5.jpg",
-        "source": "https://x.com/mushokutensei_A/status/2075165567690969481",
-        "note": "Official S3 design sheet preview with two face portraits; full image not retrieved",
-        "status": "visually inspected web preview only; binary not saved"
+      "previous_research": {
+        "anime_face": {
+          "url": "https://wherever-i-look.com/wp-content/uploads/2026/08/Elinalise-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-72-scaled.jpg",
+          "source": "https://wherever-i-look.com/tv-shows/anime/mushoku-tensei-jobless-reincarnation-season-3-episode-8-recap-and-review",
+          "episode": "S3E8",
+          "status": "visually inspected solo head and shoulders; crop not downloaded"
+        },
+        "body": "pending",
+        "inspected_preview": {
+          "url": "https://pbs.twimg.com/media/HMxE_shacAA_NY5.jpg",
+          "source": "https://x.com/mushokutensei_A/status/2075165567690969481",
+          "note": "Official S3 design sheet preview with two face portraits; full image not retrieved",
+          "status": "visually inspected web preview only; binary not saved"
+        },
+        "wiki_body_candidate": {
+          "filename": "MT-AN-S2-Elinalise-FullBody.png",
+          "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+          "season": "S2 only; not approved for current scene",
+          "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+        }
       },
-      "wiki_body_candidate": {
-        "filename": "MT-AN-S2-Elinalise-FullBody.png",
-        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
-        "season": "S2 only; not approved for current scene",
-        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+      "outfit": "Orelhas élficas, cabelos loiros, top vermelho, saia clara e botas. Baixa resolução.",
+      "target": "S3E8",
+      "scene_outfit_verified": false,
+      "validation": "S3 design inspected, scene match pending",
+      "face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/elinalise_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/elinalise_face.webp",
+        "width": 168,
+        "height": 168,
+        "source": "https://pbs.twimg.com/media/HMxE_shacAA_NY5?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "body": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/elinalise_body.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/elinalise_body.webp",
+        "width": 290,
+        "height": 614,
+        "source": "https://pbs.twimg.com/media/HMxE_shacAA_NY5?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
       }
     },
     {
       "name": "Cliff Grimoire",
       "official_announcement": "https://mushokutensei.jp/news/260709_1/",
-      "face": "pending",
-      "body": "pending",
-      "older_design_only": "https://natalie.mu/comic/gallery/news/535345/2115283",
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/cliff_face.webp",
         "body": "mushoku-tensei/s3_ep08/cliff_body.webp",
-        "state": "missing; expected paths only, not valid image URLs"
+        "state": "S2 body fallback"
       },
-      "wiki_body_candidate": {
-        "filename": "MT-AN-S2-Cliff-FullBody.png",
-        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
-        "season": "S2 only; not approved for current scene",
-        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+      "previous_research": {
+        "face": "pending",
+        "body": "pending",
+        "older_design_only": "https://natalie.mu/comic/gallery/news/535345/2115283",
+        "wiki_body_candidate": {
+          "filename": "MT-AN-S2-Cliff-FullBody.png",
+          "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+          "season": "S2 only; not approved for current scene",
+          "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+        }
+      },
+      "outfit": "Uniforme branco com gola vermelha. Corpo com capa escura da T2, ausente no retrato da T3.",
+      "target": "S3E8",
+      "scene_outfit_verified": false,
+      "validation": "S2 body fallback",
+      "face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/cliff_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/cliff_face.webp",
+        "width": 512,
+        "height": 512,
+        "source": "https://static.animecorner.me/2026/07/1783506512-3a8baaca3a98c65804d18603cca89fc9.png",
+        "season": 3,
+        "episode": 3,
+        "kind": "anime still",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "body": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/cliff_body.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/cliff_body.webp",
+        "width": 825,
+        "height": 1835,
+        "source": "https://pbs.twimg.com/media/F2gZxRXbQAAB7MZ?format=jpg&name=orig",
+        "season": 2,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
       }
     },
     {
       "name": "Zanoba Shirone",
       "official_announcement": "https://mushokutensei.jp/news/260709_1/",
-      "sheet_page": "https://x.com/mushokutensei_A/status/2075165567690969481",
-      "sheet_url": "https://pbs.twimg.com/media/HMxEqiIbYAAjNhj.jpg",
-      "face": "sheet inspected, glasses and bowl cut; crop pending",
-      "body": "pending",
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/zanoba_face.webp",
         "body": "mushoku-tensei/s3_ep08/zanoba_body.webp",
-        "state": "missing; expected paths only, not valid image URLs"
+        "state": "S3 design inspected, scene match pending"
       },
-      "inspected_preview": {
-        "url": "https://pbs.twimg.com/media/HMxEqiIbYAAjNhj.jpg",
-        "source": "https://x.com/mushokutensei_A/status/2075165567690969481",
-        "note": "Official S3 design sheet preview with front/profile portraits and glasses",
-        "status": "visually inspected web preview only; binary not saved"
+      "previous_research": {
+        "sheet_page": "https://x.com/mushokutensei_A/status/2075165567690969481",
+        "sheet_url": "https://pbs.twimg.com/media/HMxEqiIbYAAjNhj.jpg",
+        "face": "sheet inspected, glasses and bowl cut; crop pending",
+        "body": "pending",
+        "inspected_preview": {
+          "url": "https://pbs.twimg.com/media/HMxEqiIbYAAjNhj.jpg",
+          "source": "https://x.com/mushokutensei_A/status/2075165567690969481",
+          "note": "Official S3 design sheet preview with front/profile portraits and glasses",
+          "status": "visually inspected web preview only; binary not saved"
+        },
+        "wiki_body_candidate": {
+          "filename": "MT-AN-S2-Zanoba-FullBody.png",
+          "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+          "season": "S2 only; not approved for current scene",
+          "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+        }
       },
-      "wiki_body_candidate": {
-        "filename": "MT-AN-S2-Zanoba-FullBody.png",
-        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
-        "season": "S2 only; not approved for current scene",
-        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+      "outfit": "Óculos redondos e uniforme branco de gola vermelha.",
+      "target": "S3E8",
+      "scene_outfit_verified": false,
+      "validation": "S3 design inspected, scene match pending",
+      "face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/zanoba_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/zanoba_face.webp",
+        "width": 552,
+        "height": 552,
+        "source": "https://pbs.twimg.com/media/HMxEqiIbYAAjNhj?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "body": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/zanoba_body.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/zanoba_body.webp",
+        "width": 899,
+        "height": 2080,
+        "source": "https://pbs.twimg.com/media/HMxEqiIbYAAjNhj?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
       }
     },
     {
       "name": "Ariel Anemoi Asura",
       "official_announcement": "https://mushokutensei.jp/news/260709_1/",
-      "sheet_page": "https://x.com/mushokutensei_A/status/2075166824258277598",
-      "sheet_url": "https://pbs.twimg.com/media/HMxFGgpbgAA9Ibs.jpg",
-      "face": "sheet inspected, crop pending",
-      "body": "pending",
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/ariel_face.webp",
         "body": "mushoku-tensei/s3_ep08/ariel_body.webp",
-        "state": "missing; expected paths only, not valid image URLs"
+        "state": "S3 design inspected, scene match pending"
       },
-      "wiki_body_candidate": {
-        "filename": "MT-AN-S2-Ariel-FullBody.png",
-        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
-        "season": "S2 only; not approved for current scene",
-        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+      "previous_research": {
+        "sheet_page": "https://x.com/mushokutensei_A/status/2075166824258277598",
+        "sheet_url": "https://pbs.twimg.com/media/HMxFGgpbgAA9Ibs.jpg",
+        "face": "sheet inspected, crop pending",
+        "body": "pending",
+        "wiki_body_candidate": {
+          "filename": "MT-AN-S2-Ariel-FullBody.png",
+          "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+          "season": "S2 only; not approved for current scene",
+          "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+        }
+      },
+      "outfit": "Uniforme branco e vermelho, laços pretos e botas.",
+      "target": "S3E8",
+      "scene_outfit_verified": false,
+      "validation": "S3 design inspected, scene match pending",
+      "face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/ariel_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/ariel_face.webp",
+        "width": 552,
+        "height": 552,
+        "source": "https://pbs.twimg.com/media/HMxFGgpbgAA9Ibs?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "body": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/ariel_body.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/ariel_body.webp",
+        "width": 999,
+        "height": 2080,
+        "source": "https://pbs.twimg.com/media/HMxFGgpbgAA9Ibs?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
       }
     },
     {
       "name": "Luke Notos Greyrat",
       "official_announcement": "https://mushokutensei.jp/news/260709_1/",
-      "sheet_url": "https://pbs.twimg.com/media/HMxFH85aEAA51O9.jpg",
-      "face": "sheet inspected, crop pending",
-      "body": "pending",
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/luke_face.webp",
         "body": "mushoku-tensei/s3_ep08/luke_body.webp",
-        "state": "missing; expected paths only, not valid image URLs"
+        "state": "S3 design inspected, scene match pending"
       },
-      "wiki_body_candidate": {
-        "filename": "MT-AN-S2-Luke-FullBody.png",
-        "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
-        "season": "S2 only; not approved for current scene",
-        "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+      "previous_research": {
+        "sheet_url": "https://pbs.twimg.com/media/HMxFH85aEAA51O9.jpg",
+        "face": "sheet inspected, crop pending",
+        "body": "pending",
+        "wiki_body_candidate": {
+          "filename": "MT-AN-S2-Luke-FullBody.png",
+          "catalog": "https://mushokutensei.fandom.com/wiki/Category:Character_Images",
+          "season": "S2 only; not approved for current scene",
+          "status": "filename found in indexed catalog; binary and exact E8 costume not verified"
+        }
+      },
+      "outfit": "Uniforme branco, botas e espada.",
+      "target": "S3E8",
+      "scene_outfit_verified": false,
+      "validation": "S3 design inspected, scene match pending",
+      "face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/luke_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/luke_face.webp",
+        "width": 552,
+        "height": 552,
+        "source": "https://pbs.twimg.com/media/HMxFH85aEAA51O9?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "body": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/luke_body.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/luke_body.webp",
+        "width": 899,
+        "height": 2080,
+        "source": "https://pbs.twimg.com/media/HMxFH85aEAA51O9?format=jpg&name=orig",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
       }
     },
     {
       "name": "Arumanfi (Almanfi)",
       "official_announcement": "https://mushokutensei.jp/news/260810_3/",
-      "design_candidate": "https://anibase.net/files/b9f022981933f1d2fa9ddc04011de624",
-      "source": "https://anibase.net/en/character/4dZ2P/Almanfi-of-the-Bright",
-      "note": "Visually inspected candidate: white fox mask, red and black markings; white uniform black and gold trim; season not independently confirmed. Correct earlier yellow mask description.",
-      "face": "pending",
-      "body": "pending",
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/arumanfi_face.webp",
         "body": "mushoku-tensei/s3_ep08/arumanfi_body.webp",
-        "state": "provisional low resolution crops from supplied sheet"
+        "state": "S3 design inspected, scene match pending"
+      },
+      "previous_research": {
+        "design_candidate": "https://anibase.net/files/b9f022981933f1d2fa9ddc04011de624",
+        "source": "https://anibase.net/en/character/4dZ2P/Almanfi-of-the-Bright",
+        "note": "Visually inspected candidate: white fox mask, red and black markings; white uniform black and gold trim; season not independently confirmed. Correct earlier yellow mask description.",
+        "face": "pending",
+        "body": "pending"
+      },
+      "outfit": "Máscara branca de raposa e uniforme branco com detalhes pretos e dourados.",
+      "target": "S3E8",
+      "scene_outfit_verified": false,
+      "validation": "S3 design inspected, scene match pending",
+      "face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/arumanfi_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/arumanfi_face.webp",
+        "width": 284,
+        "height": 284,
+        "source": "https://times-abema.ismcdn.jp/mwimgs/c/0/1920w/img_c0e06650a78c18a486ac1342dd3b3e67102175.jpg",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "body": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/arumanfi_body.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/arumanfi_body.webp",
+        "width": 450,
+        "height": 947,
+        "source": "https://times-abema.ismcdn.jp/mwimgs/c/0/1920w/img_c0e06650a78c18a486ac1342dd3b3e67102175.jpg",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "older version cached"
       }
     },
     {
       "name": "Perugius Dola",
       "official_announcement": "https://mushokutensei.jp/news/260810_3/",
-      "anime_frame": {
-        "url": "https://wherever-i-look.com/wp-content/uploads/2026/08/Perugius-Rikiya-Koyama-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-76-scaled.jpg",
-        "source": "https://wherever-i-look.com/tv-shows/anime/mushoku-tensei-jobless-reincarnation-season-3-episode-8-recap-and-review",
-        "status": "visually inspected, seated upper-body anime frame, not full body"
-      },
-      "face": "crop pending",
-      "body": "pending",
       "required_assets": {
         "face": "mushoku-tensei/s3_ep08/perugius_face.webp",
         "body": "mushoku-tensei/s3_ep08/perugius_body.webp",
-        "state": "saved provisional crops from user-supplied 632x429 image; low resolution; high quality replacements pending"
+        "state": "S3 design inspected, scene match pending"
       },
-      "local_crop_dimensions": {
-        "face": "50x49",
-        "body": "76x142"
+      "previous_research": {
+        "anime_frame": {
+          "url": "https://wherever-i-look.com/wp-content/uploads/2026/08/Perugius-Rikiya-Koyama-in-Mushoku-Tensei-Jobless-Reincarnation-Season-3-Episode-8-76-scaled.jpg",
+          "source": "https://wherever-i-look.com/tv-shows/anime/mushoku-tensei-jobless-reincarnation-season-3-episode-8-recap-and-review",
+          "status": "visually inspected, seated upper-body anime frame, not full body"
+        },
+        "face": "crop pending",
+        "body": "pending",
+        "local_crop_dimensions": {
+          "face": "50x49",
+          "body": "76x142"
+        }
+      },
+      "outfit": "Armadura prateada e capa escura.",
+      "target": "S3E8",
+      "scene_outfit_verified": false,
+      "validation": "S3 design inspected, scene match pending",
+      "face": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/perugius_face.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/perugius_face.webp",
+        "width": 284,
+        "height": 284,
+        "source": "https://times-abema.ismcdn.jp/mwimgs/8/7/1920w/img_87e8e498d9d3f639b31392912a29e6b8116663.jpg",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "verified"
+      },
+      "body": {
+        "url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/main/mushoku-tensei/s3_ep08/perugius_body.webp",
+        "permalink": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/b3cc39721aebcd70a0b5ae597c3fe04ee7612903/mushoku-tensei/s3_ep08/perugius_body.webp",
+        "width": 502,
+        "height": 964,
+        "source": "https://times-abema.ismcdn.jp/mwimgs/8/7/1920w/img_87e8e498d9d3f639b31392912a29e6b8116663.jpg",
+        "season": 3,
+        "episode": null,
+        "kind": "design",
+        "github_verified": true,
+        "pinned_raw_verified": true,
+        "main_raw": "older version cached"
       }
     }
   ],
@@ -289,18 +686,24 @@
     "official": "https://www.crunchyroll.com/watch/GE00374460JAJP/the-flying-fortress",
     "release": "2026-08-16",
     "campaign_anchor": "09:00:30,0, C147 pending; arrivals and introductions at rendezvous; no advancement",
-    "direction": "Original dialogue and scenes interleaved with broad canon events; no fixed expansion duration; Apollo co-protagonist, Rudeus canon protagonist. No forced actions, no verbatim episode reproduction."
+    "direction": "Original dialogue and scenes interleaved with broad canon events; no fixed expansion duration; Apollo co-protagonist, Rudeus canon protagonist. No forced actions, no verbatim episode reproduction.",
+    "jp": "https://mushokutensei.jp/news/260812_1/",
+    "volume_14": "https://www.kadokawa.co.jp/product/321612000768/",
+    "campaign_context": "Chapter 1 and overall number 56 supplied by campaign, not independently verified."
   },
   "official_character_directory": "https://mushokutensei.jp/character/?series=3rd_02",
   "asset_validation": {
     "ready": false,
     "required_pairs": 12,
-    "confirmed_pairs": 3,
+    "confirmed_pairs": 12,
     "required_files": 24,
-    "confirmed_files": 6,
+    "confirmed_files": 24,
     "rule": "Never mark ready until both isolated image files are committed, opened, checked against current episode costume, and independently renderable. Missing assets use text-only labels, not random search images.",
     "official_directory": "https://mushokutensei.jp/character/?series=3rd_02",
-    "note": "One provisional pair actually stored; final quality validation pending. Other 11 pairs missing."
+    "note": "All 25 binaries verified at pinned revision. Sylvaril body partial. Cliff body S2. previous_research is historical only.",
+    "extra_files": 1,
+    "scene_verified_pairs": 0,
+    "revision": "b3cc39721aebcd70a0b5ae597c3fe04ee7612903"
   },
   "additional_reference": {
     "source": "https://animecorner.me/rudy-roxy-and-sylphie-return-to-everyday-life-in-mushoku-tensei-season-3-episode-3-preview/",
@@ -313,6 +716,12 @@
     "note": "S3 design montage for Perugius, Sylvaril, Atofe and Arumanfi; web preview is cropped; not an individual portrait"
   },
   "last_attempt": {
+    "date": "2026-12-16",
+    "added": 19,
+    "replaced": 6,
+    "verified_pinned": 25
+  },
+  "previous_attempt": {
     "date": "2026-12-16",
     "official_sources_reopened": [
       "https://mushokutensei.jp/news/260526_1/",
