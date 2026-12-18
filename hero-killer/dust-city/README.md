@@ -2,11 +2,15 @@
 
 Referências visuais para o primeiro arco. [Obra de Kkulbeol e Beolkkul no WEBTOON](https://www.webtoons.com/en/action/hero-killer/list?title_no=2745). Imagens encontradas em republicações. Episódios de origem, edições e figurinos exatos não verificados. As roupas podem variar entre imagens.
 
-Ihwa e Engen compartilham o quadro de ação de corpo inteiro em perspectiva. Yushin aparece sentado. Hekate aparece de perfil com Victoria.
+Ihwa e Engen compartilham o quadro de ação de corpo inteiro em perspectiva. Yushin aparece sentado.
 
 ## Victoria
 
 [Figurino do recital · capítulo 15](Victoria/capitulo-15/README.md) · [Corpo inteiro](Victoria/capitulo-15/corpo-inteiro.jpg) · [Peito para cima](Victoria/capitulo-15/peito-para-cima.jpg)
+
+## Hekate
+
+[Figurino do recital · capítulo 15](Hekate/capitulo-15/README.md)
 
 ## Ihwa
 
