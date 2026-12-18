@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "universe": "Hero Killer",
+  "scope": "Dust City — capítulo 15",
+  "source_revision": "1d0753f07b64e8d7198760e46ab745800b4248b2",
+  "characters": [
+    {
+      "id": "victoria_ch15",
+      "name": "Victoria",
+      "universe": "Hero Killer",
+      "period": "Capítulo 15 / temporada I da campanha",
+      "outfit": "Vestido longo vinho-magenta ombro a ombro, fenda esquerda, joias estelares douradas e sapato vinho",
+      "face": {
+        "raw_url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/1d0753f07b64e8d7198760e46ab745800b4248b2/hero-killer/dust-city/Victoria/capitulo-15/peito-para-cima.jpg",
+        "blob_sha": "37ac3646a5d2b1ff7bea8537619f3c974446cafc",
+        "width": 740,
+        "height": 750,
+        "format": "JPEG"
+      },
+      "body": {
+        "raw_url": "https://raw.githubusercontent.com/Haiss-max/rpg-visual-assets/1d0753f07b64e8d7198760e46ab745800b4248b2/hero-killer/dust-city/Victoria/capitulo-15/corpo-inteiro.jpg",
+        "blob_sha": "0f47e1d4950b7438489e9d9606affc1494fe6109",
+        "width": 535,
+        "height": 1170,
+        "format": "JPEG"
+      },
+      "validation": {
+        "repository_file": "confirmed",
+        "visual_identity_and_outfit": "confirmed via decoded connector image",
+        "raw_http": "not verified: runtime DNS unavailable",
+        "chat_render": "pending"
+      }
+    },
+    {
+      "id": "hekate_ch15",
+      "name": "Hekate",
+      "universe": "Hero Killer",
+      "period": "Capítulo 15 / temporada I da campanha",
+      "outfit": "Provisório; figurino exato não confirmado",
+      "face": null,
+      "body": null,
+      "validation": {
+        "repository_file": "no independent image found",
+        "visual_identity_and_outfit": "pending",
+        "raw_http": "not tested",
+        "chat_render": "pending"
+      },
+      "alternatives": [],
+      "notes": "O arquivo Victoria/com-Hekate.jpg não foi aprovado como referência de Hekate: a figura de cabelo longo escuro e olhos vermelhos não corresponde à aparência atual descrita em fontes secundárias. Não utilizar como retrato dela sem confirmação."
+    }
+  ]
+}
