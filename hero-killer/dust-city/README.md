@@ -6,13 +6,7 @@ Ihwa e Engen compartilham o quadro de ação de corpo inteiro em perspectiva. Yu
 
 ## Victoria
 
-<a href="Victoria/retrato.jpg"><img src="Victoria/retrato.jpg" height="210" alt="retrato"></a> <a href="Victoria/corpo-uniforme.jpg"><img src="Victoria/corpo-uniforme.jpg" height="210" alt="corpo-uniforme"></a> <a href="Victoria/corpo-casual.jpg"><img src="Victoria/corpo-casual.jpg" height="210" alt="corpo-casual"></a> <a href="Victoria/close.jpg"><img src="Victoria/close.jpg" height="210" alt="close"></a> <a href="Victoria/com-Hekate.jpg"><img src="Victoria/com-Hekate.jpg" height="210" alt="com-Hekate"></a> 
-
-- [retrato](https://i.pinimg.com/originals/c0/a1/1b/c0a11bc74da009a3ee91535bd2c67929.jpg)
-- [corpo-uniforme](https://i.pinimg.com/564x/f6/05/fe/f605fedb57a3a64da6db339bd778436b.jpg)
-- [corpo-casual](https://i.pinimg.com/736x/e6/a7/32/e6a732e140cba426c41e9eb57d1bd76b.jpg)
-- [close](https://i.pinimg.com/originals/0b/2f/3a/0b2f3afa5896cd3249cd513b8bc0326a.jpg)
-- [com-Hekate](https://i.pinimg.com/originals/e3/b7/3e/e3b73e83d01f8ade08af876e71f730c3.jpg)
+[Figurino do recital · capítulo 15](Victoria/capitulo-15/README.md) · [Corpo inteiro](Victoria/capitulo-15/corpo-inteiro.jpg) · [Peito para cima](Victoria/capitulo-15/peito-para-cima.jpg)
 
 ## Ihwa
 
