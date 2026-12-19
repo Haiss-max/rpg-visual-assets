@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "CI",
-  "scene": 101,
-  "last_camera": 202,
-  "next_camera": 203,
-  "time": "23:00:26,0",
+  "part": "CII",
+  "scene": 102,
+  "last_camera": 204,
+  "next_camera": 205,
+  "time": "23:00:50,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -106,23 +106,23 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada, garrafa na direita junto à perna, mão esquerda aberta na direção de Rayan",
+      "pose": "sentada, garrafa na direita junto à perna, esquerda indicando Hekate, sorriso competitivo",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "aguardar escolha da rodada 4"
+      "initiative": "observar a eventual imitação de Rayan"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada, mãos sobre os joelhos, expressão tranquila",
+      "pose": "sentada, mãos sobre os joelhos, expressão deliberadamente séria",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "acompanhar próxima rodada"
+      "initiative": "julgar o desafio se Rayan aceitar e executá-lo"
     }
   },
-  "last_event": "Cena 101 C201–202 · 23:00:06–23:00:26 · Victoria admite que a força de Apollo a atraía, e que sentiria falta de lutar de igual para igual, mas afirma que ama Apollo e não apenas seu Gift. Hekate aceita a resposta. Victoria escolhe Rayan para rodada 4 e pergunta verdade ou desafio. Garrafa com Victoria, 590 ml, sem novo consumo, deslocamento entre assentos ou EST. Nenhum novo acontecimento histórico.",
+  "last_event": "Cena 102 C203–204 · 23:00:26–23:00:50 · Rayan escolhe desafio e comenta a atração de Victoria por sua antiga força. Victoria distingue o desejo inicial de derrotá-lo do amor posterior, admite que gostava de sua força e aparência, e propõe que ele imite a antiga capitã diante de Hekate, sem Gift, para fazê-la rir; Hekate será a juíza. Desafio ainda não realizado. Nenhum novo gole, deslocamento de assento ou EST. Nenhum fato histórico adicional confirmado além das versões pessoais expressas.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
@@ -135,10 +135,10 @@
     "round": 4,
     "asker": "Victoria",
     "player": "Rayan",
-    "choice": null,
+    "choice": "desafio",
     "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho.",
-    "question": null,
+    "question": "Imite Victoria na época em que era capitã, sem Gift, e faça Hekate rir. Hekate julga.",
     "answer": null,
-    "status": "escolha de Rayan pendente; rodada 3 respondida"
+    "status": "desafio proposto; execução pendente"
   }
 }
