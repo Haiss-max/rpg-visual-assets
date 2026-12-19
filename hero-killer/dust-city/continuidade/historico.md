@@ -1,5 +1,5 @@
 # HERO KILLER — THE FORGOTTEN ONE
-## Histórico consolidado da campanha · T1 E001 · C001–C224
+## Histórico consolidado da campanha · T1 E001 · C001–C226
 Registro de ficção, não biografia de pessoas reais e não cânone oficial do manhwa. Compilação dos turnos e resumos disponíveis, não transcrição integral. Lacunas de texto original permanecem lacunas. O jogador controla exclusivamente Rayan/Apollo. Não repetir nem atribuir novas ações ao protagonista.
 Âncora: episódio 15, Fissure, no WEBTOON. Restaurante, reencontro, residência e passado de Apollo são expansão da campanha. Ano 1000 p.A. é calendário interno.
 
@@ -80,6 +80,8 @@ Rayan é o corpo recriado, adulto de 19 anos, 182 cm e 70 kg, sem Seis Olhos, co
 - Cena 111 C221–222 · 23:04:00–23:04:12 · Rayan aproxima-se e se agacha parcialmente diante de Hekate (posição estimada 212,133), tentando alcançar as coxas dela. Hekate interpõe os antebraços antes do contato com as coxas e questiona o movimento. Victoria esclarece que não conta como tentativa de tocar o ombro. Hekate mantém o assento e esclarece que uma disputa de força seria outro desafio. Nenhuma tentativa válida, três disponíveis, nenhum Gift, golpe, lesão ou novo gole. Garrafa na mesa (243,140), 590 ml.
 
 - Cena 112 C223–224 · 23:04:12–23:04:20 · REEDIÇÃO validada pelo jogador: a intenção de Rayan é testar força física. D100 declarado 66; força 350 vs 810, oposição qualitativa sem fórmula definida. Hekate mantém os antebraços firmes diante das pernas, sem lesão ou deslocamento; avanço impedido. Hekate pergunta se Rayan está medindo sua força e propõe queda de braço como teste específico, mantendo o desafio original do ombro disponível. Victoria reage com humor. Três tentativas válidas restantes, escolha de modalidade pendente. Nenhum gasto de EST ou consumo novo; garrafa na mesa, 590 ml. Esta reedição substitui a reação e diálogo anteriores da cena 112; não avança o relógio.
+
+- Cena 113 C225–226 · 23:04:20–23:04:38 · Rayan mantém brevemente a oposição física, sem superar Hekate, desiste e retorna ao assento original (200,143). Hekate relaxa os braços e reconhece força física decente, mas inferior à sua. Victoria esclarece que não havia punição combinada para derrota; Hekate propõe que quem desistir conte uma verdade escolhida pelo desafiante, sujeita à concordância de todos. Proposta pendente, não aplicada retroativamente. Rodada 7 encerrada por desistência, nenhuma tentativa válida contra ombro, nenhum novo dado, Gift, lesão ou gole. Garrafa na mesa (243,140), 590 ml.
 
 ## Segredos e pendências
 Hekate conhece nome Apollo, relação antiga, corpo atual de 19 anos, antigas viagens, morte e relatos pessoais da capitã. Não conhece automaticamente mecanismo do retorno, identidade dos assassinos, estatísticas, Sistema, Shard ausente, detalhes íntimos privados ou todas as lembranças. Victoria conhece retorno e passado compartilhado, não necessariamente detalhes mecânicos. Promessa de família, investigação, destino de Dálios, responsáveis pela morte e Shard permanecem abertos. Não impor eventos futuros do manhwa nem revelar spoilers.

@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "CXII",
-  "scene": 112,
-  "last_camera": 224,
-  "next_camera": 225,
-  "time": "23:04:20,0",
+  "part": "CXIII",
+  "scene": 113,
+  "last_camera": 226,
+  "next_camera": 227,
+  "time": "23:04:38,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -19,8 +19,8 @@
     "proposed_area_m2": 816,
     "positions": {
       "Rayan": [
-        212,
-        133
+        200,
+        143
       ],
       "Hekate": [
         217.708,
@@ -106,23 +106,23 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada ao lado de Hekate, expressão divertida, três dedos esquerdos erguidos",
+      "pose": "sentada ao lado de Hekate, braço direito no encosto, mão esquerda relaxada, sorriso divertido",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "arbitrar a modalidade escolhida"
+      "initiative": "acompanhar negociação da consequência"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada, antebraços diante das pernas, expressão curiosa e firme",
+      "pose": "sentada, mãos relaxadas sobre joelhos, sorriso discreto",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "aguardar escolha entre queda de braço e desafio de reflexos"
+      "initiative": "aguardar resposta à proposta de regra"
     }
   },
-  "last_event": "Cena 112 C223–224 · 23:04:12–23:04:20 · REEDIÇÃO validada pelo jogador: a intenção de Rayan é testar força física. D100 declarado 66; força 350 vs 810, oposição qualitativa sem fórmula definida. Hekate mantém os antebraços firmes diante das pernas, sem lesão ou deslocamento; avanço impedido. Hekate pergunta se Rayan está medindo sua força e propõe queda de braço como teste específico, mantendo o desafio original do ombro disponível. Victoria reage com humor. Três tentativas válidas restantes, escolha de modalidade pendente. Nenhum gasto de EST ou consumo novo; garrafa na mesa, 590 ml. Esta reedição substitui a reação e diálogo anteriores da cena 112; não avança o relógio.",
+  "last_event": "Cena 113 C225–226 · 23:04:20–23:04:38 · Rayan mantém brevemente a oposição física, sem superar Hekate, desiste e retorna ao assento original (200,143). Hekate relaxa os braços e reconhece força física decente, mas inferior à sua. Victoria esclarece que não havia punição combinada para derrota; Hekate propõe que quem desistir conte uma verdade escolhida pelo desafiante, sujeita à concordância de todos. Proposta pendente, não aplicada retroativamente. Rodada 7 encerrada por desistência, nenhuma tentativa válida contra ombro, nenhum novo dado, Gift, lesão ou gole. Garrafa na mesa (243,140), 590 ml.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
@@ -138,11 +138,12 @@
     "choice": "desafio",
     "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho.",
     "question": "Tocar o ombro esquerdo de Hekate sem Gift de qualquer participante, sem golpes, em até três tentativas. Rayan pode se aproximar antes da primeira tentativa; Hekate pode esquivar, mas não abandonar o assento.",
-    "answer": null,
-    "status": "teste de força fora do alvo impedido; Hekate propõe queda de braço; desafio original disponível; escolha de Rayan pendente",
+    "answer": "desistência voluntária",
+    "status": "rodada 7 encerrada por desistência; proposta de verdade como consequência de desistência aguarda concordância",
     "attempts": 0,
     "max_attempts": 3,
     "last_roll": 66,
-    "last_roll_result": "avanço impedido na oposição física; fora do alvo"
+    "last_roll_result": "avanço impedido na oposição física; fora do alvo",
+    "pending_rule": "Quem desistir de um desafio responde a uma verdade escolhida pelo desafiante, caso todos concordem; permanece direito de passar."
   }
 }
