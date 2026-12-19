@@ -1,5 +1,5 @@
 # HERO KILLER — THE FORGOTTEN ONE
-## Histórico consolidado da campanha · T1 E001 · C001–C192
+## Histórico consolidado da campanha · T1 E001 · C001–C194
 Registro de ficção, não biografia de pessoas reais e não cânone oficial do manhwa. Compilação dos turnos e resumos disponíveis, não transcrição integral. Lacunas de texto original permanecem lacunas. O jogador controla exclusivamente Rayan/Apollo. Não repetir nem atribuir novas ações ao protagonista.
 Âncora: episódio 15, Fissure, no WEBTOON. Restaurante, reencontro, residência e passado de Apollo são expansão da campanha. Ano 1000 p.A. é calendário interno.
 
@@ -48,6 +48,8 @@ Rayan é o corpo recriado, adulto de 19 anos, 182 cm e 70 kg, sem Seis Olhos, co
 - Cena 095 C189–190 · 22:57:50–22:58:10 · Victoria confirma jogo de verdade ou desafio. Hekate aceita participar sem hierarquia de trabalho. Victoria propõe que cada participante escolha verdade ou desafio, possa passar e escolha o próximo jogador após seu turno. Hekate sugere começar por Rayan; Victoria pergunta sua escolha. Garrafa continua com Victoria, sem consumo adicional, deslocamento entre assentos ou EST utilizado. Nenhum acontecimento histórico novo.
 
 - Cena 096 C191–192 · 22:58:10–22:58:32 · Rayan escolhe verdade e faz pergunta pessoal sobre o traje de Victoria. A Anciã responde que gosta da roupa, brinca sobre a mudança da moda e lembra que é sua vez de perguntar. Hekate ri da tentativa de inverter a rodada. Victoria pergunta qual foi a primeira coisa do século atual que fez Rayan passar vergonha. Resposta pendente. Nenhum gole, mudança de assento, vestimenta ou uso de EST. Nenhum novo acontecimento histórico confirmado.
+
+- Cena 097 C193–194 · 22:58:32–22:58:50 · Rayan relata que foi atingido por um carro ao atravessar a rua no período inicial após seu retorno, por desconhecer automóveis. Victoria e Hekate riem; Hekate pergunta em tom de brincadeira se o carro ficou inteiro. Victoria aceita a resposta e devolve a escolha da próxima participante a Rayan. M038. Data e local exatos, lesões, danos ao carro e circunstâncias adicionais não estabelecidos. Garrafa com Victoria, nenhum gole ou EST consumido, assentos preservados.
 
 ## Segredos e pendências
 Hekate conhece nome Apollo, relação antiga, corpo atual de 19 anos, antigas viagens, morte e relatos pessoais da capitã. Não conhece automaticamente mecanismo do retorno, identidade dos assassinos, estatísticas, Sistema, Shard ausente, detalhes íntimos privados ou todas as lembranças. Victoria conhece retorno e passado compartilhado, não necessariamente detalhes mecânicos. Promessa de família, investigação, destino de Dálios, responsáveis pela morte e Shard permanecem abertos. Não impor eventos futuros do manhwa nem revelar spoilers.
