@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "XCIX",
-  "scene": 99,
-  "last_camera": 198,
-  "next_camera": 199,
-  "time": "22:59:46,0",
+  "part": "C",
+  "scene": 100,
+  "last_camera": 200,
+  "next_camera": 201,
+  "time": "23:00:06,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -106,23 +106,23 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada, garrafa na direita apoiada junto à perna, esquerda sobre a almofada, expressão divertida",
+      "pose": "sentada, garrafa na direita junto à perna, mão esquerda sobre a almofada, sorriso reduzido e olhar voltado para Hekate",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "ouvir Hekate e escolher modalidade se solicitada"
+      "initiative": "responder à pergunta de Hekate"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada, mãos sobre os joelhos, cabeça voltada para Victoria",
+      "pose": "sentada, mão esquerda sobre o joelho, direita sobre a coxa, cabeça voltada para Victoria",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "perguntar verdade ou desafio a Victoria, após eventual comentário"
+      "initiative": "ouvir a resposta de Victoria"
     }
   },
-  "last_event": "M039: Hekate recorda aproximadamente dez visitantes homens em um mês, dois parceiros íntimos conhecidos por relato de Victoria. Sem média mensal.",
+  "last_event": "Cena 100 C199–200 · 22:59:46–23:00:06 · Hekate inicia a rodada 3 e Victoria escolhe verdade. Hekate pergunta se Victoria ainda o amaria caso Rayan nunca recuperasse a força de antes, ou se parte daquilo que ama é ele ter sido capaz de enfrentá-la. Victoria reconhece a dificuldade da pergunta, ainda sem responder. Assentos, vestimentas e garrafa com Victoria preservados; nenhum gole ou EST utilizado. Nenhum acontecimento histórico novo.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
@@ -132,13 +132,13 @@
   ],
   "game": {
     "name": "Verdade ou desafio",
-    "round": 2,
-    "asker": "Rayan",
-    "player": "Hekate",
+    "round": 3,
+    "asker": "Hekate",
+    "player": "Victoria",
     "choice": "verdade",
     "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho.",
-    "question": "Entre visitantes homens da residência, quantos foram parceiros íntimos de Victoria?",
-    "answer": "Recorda um mês com aproximadamente dez visitantes homens, dois parceiros conhecidos por relato de Victoria. Não sabe o total ou média.",
-    "status": "resposta dada; Hekate volta atenção a Victoria para próxima rodada"
+    "question": "Você ainda amaria Rayan se ele nunca recuperasse a força de antes? Ou parte do que ama é ele ter sido capaz de enfrentá-la?",
+    "answer": null,
+    "status": "pergunta feita; resposta de Victoria pendente"
   }
 }
