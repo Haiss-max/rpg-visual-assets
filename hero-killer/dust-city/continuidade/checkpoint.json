@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "XCVIII",
-  "scene": 98,
-  "last_camera": 196,
-  "next_camera": 197,
-  "time": "22:59:18,0",
+  "part": "XCIX",
+  "scene": 99,
+  "last_camera": 198,
+  "next_camera": 199,
+  "time": "22:59:46,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -106,23 +106,23 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada, garrafa na direita apoiada junto à perna, mão esquerda no encosto, sorriso competitivo",
+      "pose": "sentada, garrafa na direita apoiada junto à perna, esquerda sobre a almofada, expressão divertida",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "ouvir a pergunta de Rayan e a resposta de Hekate"
+      "initiative": "ouvir Hekate e escolher modalidade se solicitada"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada, tronco voltado para Rayan, mão direita sobre a coxa, esquerda aberta junto ao joelho",
+      "pose": "sentada, mãos sobre os joelhos, cabeça voltada para Victoria",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "ouvir e decidir como responder à pergunta de Rayan"
+      "initiative": "perguntar verdade ou desafio a Victoria, após eventual comentário"
     }
   },
-  "last_event": "Complemento M038; Hekate aceita não favorecer Victoria por hierarquia e escolhe verdade na rodada 2.",
+  "last_event": "M039: Hekate recorda aproximadamente dez visitantes homens em um mês, dois parceiros íntimos conhecidos por relato de Victoria. Sem média mensal.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
@@ -137,8 +137,8 @@
     "player": "Hekate",
     "choice": "verdade",
     "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho.",
-    "question": null,
-    "answer": null,
-    "status": "pergunta de Rayan pendente; Hekate concorda em escolher Victoria depois sem favorecimento hierárquico"
+    "question": "Entre visitantes homens da residência, quantos foram parceiros íntimos de Victoria?",
+    "answer": "Recorda um mês com aproximadamente dez visitantes homens, dois parceiros conhecidos por relato de Victoria. Não sabe o total ou média.",
+    "status": "resposta dada; Hekate volta atenção a Victoria para próxima rodada"
   }
 }
