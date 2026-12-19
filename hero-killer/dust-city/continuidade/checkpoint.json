@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "CXXVI",
-  "scene": 126,
-  "last_camera": 252,
-  "next_camera": 253,
-  "time": "23:08:48,0",
+  "part": "CXXVII",
+  "scene": 127,
+  "last_camera": 254,
+  "next_camera": 255,
+  "time": "23:09:08,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -94,36 +94,36 @@
     "initial_ml": 750,
     "remaining_ml": 535,
     "estimated": true,
-    "owner_now": "Victoria, mão esquerda",
+    "owner_now": "Hekate, mão direita",
     "consumed_ml": {
       "Rayan": 90,
       "Victoria": 75,
       "Hekate": 50
     },
-    "location": "mão esquerda de Victoria"
+    "location": "mão direita de Hekate"
   },
   "npcs": {
     "Victoria": {
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada na coxa direita de Rayan, pés no tapete, garrafa na mão esquerda, direita no assento",
+      "pose": "sentada na coxa direita de Rayan, pés no tapete, mão esquerda sobre próprio joelho, direita no assento",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "acompanhar decisão sobre ir ao quarto ou permanecer conversando"
+      "initiative": "aguardar decisão do companheiro sobre convite privado"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada no assento original, pés no tapete, mão direita estendida para solicitar vinho, esquerda no assento",
+      "pose": "sentada no assento original, pés no tapete, garrafa vertical na mão direita, esquerda no estofado",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "aguardar garrafa, continuar conversa sem participar de intimidade"
+      "initiative": "aproveitar vinho e folga"
     }
   },
-  "last_event": "Cena 126 C251–252 · 23:08:28–23:08:48 · Rayan informa vagamente que morou numa casa em um bairro não identificado e propõe intimidade a três. Victoria ri: 'Ah, seu filho da puta! Mil anos não mudaram porra nenhuma, hein?' Hekate esclarece 'Eu disse talvez, bonitão. Hoje não. Mas ainda quero beber esse vinho.' Victoria manifesta interesse próprio: 'Eu vou com você, querido. Só não precisa expulsar a Hekate da sala.' Hekate levanta da coxa esquerda, retorna ao sofá no assento original e estende mão direita pedindo a garrafa, ainda não recebida. Victoria permanece na coxa direita, garrafa vertical na mão esquerda e mão direita no assento. Rayan (200,143), Victoria (205,147), Hekate (217.708,125.292), vinho 535ml, EST220, nenhum novo gole, Gift, dado ou dano. Jogo encerrado, conversa livre. Hekate não aceita intimidade nesta noite; nenhuma atividade íntima iniciada, nenhum deslocamento ao quarto. Endereço e detalhes da residência de Rayan continuam desconhecidos.",
+  "last_event": "Cena 127 C253–254 · 23:08:48–23:09:08 · Rayan pergunta se Hekate aceitaria permanecer como espectadora de intimidade do casal no salão. Hekate ri, responde 'Caralho, bonitão! Também quer que eu dê nota no final? Não, porra. Prefiro beber sossegada.' Victoria entrega vinho à Hekate, que recebe pela mão direita e não bebe ainda. Victoria responde 'Ora, querido! Temos um quarto enorme. Deixe a mulher aproveitar o vinho em paz.' Victoria permanece na coxa direita de Rayan, mão esquerda livre sobre próprio joelho, direita no assento. Hekate permanece no assento original, garrafa vertical na mão direita, esquerda no estofado, pés no tapete. Sem mudança de coordenadas, 535 ml de vinho, EST220, nenhum Gift, dado ou lesão. Nenhuma atividade íntima iniciada. Hekate não aceita assistir nem participar nesta noite; Victoria mantém convite privado. Conversa livre.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
