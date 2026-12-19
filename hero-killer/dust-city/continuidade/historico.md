@@ -1,5 +1,5 @@
 # HERO KILLER — THE FORGOTTEN ONE
-## Histórico consolidado da campanha · T1 E001 · C001–C230
+## Histórico consolidado da campanha · T1 E001 · C001–C232
 Registro de ficção, não biografia de pessoas reais e não cânone oficial do manhwa. Compilação dos turnos e resumos disponíveis, não transcrição integral. Lacunas de texto original permanecem lacunas. O jogador controla exclusivamente Rayan/Apollo. Não repetir nem atribuir novas ações ao protagonista.
 Âncora: episódio 15, Fissure, no WEBTOON. Restaurante, reencontro, residência e passado de Apollo são expansão da campanha. Ano 1000 p.A. é calendário interno.
 
@@ -86,6 +86,8 @@ Rayan é o corpo recriado, adulto de 19 anos, 182 cm e 70 kg, sem Seis Olhos, co
 - Cena 114 C227–228 · 23:04:38–23:04:56 · Rayan aceita a proposta de verdade após desistência e provoca sobre sua antiga força. Victoria ri, confirma que tinha dificuldade com o antigo Apollo e aceita a regra. Hekate responde com humor que conheceu o Rayan atual, não o antigo Apollo, e pergunta: 'Quando você era o homem mais forte do mundo, tinha medo de alguma coisa?' Resposta pendente. A regra de verdade após desistência é aceita pelos três, preservado o direito de passar. Assentos, trajes, EST e vinho preservados; nenhum novo dado ou consumo.
 
 - Cena 115 C229–230 · 23:04:56–23:05:16 · Rayan responde à verdade compensatória que, na época de seu auge, não tinha medo, considerando-se intocável; elogia Victoria e reafirma que a amava apesar de suas traições. Trata-se de autorrelato, não verificação objetiva de ausência de medo. Victoria brinca que seu bom gosto sobreviveu à morte e diz que sabe que ele a amava. Hekate comenta com humor sobre a convivência dos dois e aceita a resposta, devolvendo a iniciativa a Rayan para escolher o participante da rodada 8. Assentos, trajes, EST e vinho preservados; nenhum dado ou consumo novo.
+
+- Cena 116 C231–232 · 23:05:16–23:05:34 · Rayan escolhe Victoria e a desafia a sentar em seu colo como antigamente. Victoria escolhe desafio, aceita com humor, levanta-se e vai até o assento de Rayan; senta-se de lado em seu colo, cuidadosamente, sem apertar o tórax dele. Hekate brinca que foi o desafio mais fácil da noite. Victoria confirma cumprimento e fica livre para escolher o próximo participante; permanece no colo, olhando para Hekate. Contato afetivo não sexual explícito. Nenhum Gift, dado, lesão ou consumo novo. Posições estimadas Rayan (200,143), Hekate (217.708,125.292), Victoria (204,143), garrafa (243,140), 590 ml.
 
 ## Segredos e pendências
 Hekate conhece nome Apollo, relação antiga, corpo atual de 19 anos, antigas viagens, morte e relatos pessoais da capitã. Não conhece automaticamente mecanismo do retorno, identidade dos assassinos, estatísticas, Sistema, Shard ausente, detalhes íntimos privados ou todas as lembranças. Victoria conhece retorno e passado compartilhado, não necessariamente detalhes mecânicos. Promessa de família, investigação, destino de Dálios, responsáveis pela morte e Shard permanecem abertos. Não impor eventos futuros do manhwa nem revelar spoilers.

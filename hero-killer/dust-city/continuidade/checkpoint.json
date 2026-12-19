@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "CXV",
-  "scene": 115,
-  "last_camera": 230,
-  "next_camera": 231,
-  "time": "23:05:16,0",
+  "part": "CXVI",
+  "scene": 116,
+  "last_camera": 232,
+  "next_camera": 233,
+  "time": "23:05:34,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -27,8 +27,8 @@
         125.292
       ],
       "Victoria": [
-        232,
-        126
+        204,
+        143
       ]
     },
     "all_seated": true,
@@ -106,23 +106,23 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada, tronco parcialmente voltado à esquerda, mão esquerda junto à almofada, sorriso afetuoso e divertido",
+      "pose": "sentada de lado no colo de Rayan, pés no tapete, mão direita apoiada no encosto, rosto voltado para Hekate",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "acompanhar escolha de Rayan"
+      "initiative": "escolher próximo participante da rodada 9"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada, costas apoiadas, indicador direito erguido, sorriso de canto",
+      "pose": "sentada no assento original, mão direita sobre a coxa, sorriso divertido",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "aguardar escolha do próximo participante"
+      "initiative": "aguardar escolha de Victoria"
     }
   },
-  "last_event": "Cena 115 C229–230 · 23:04:56–23:05:16 · Rayan responde à verdade compensatória que, na época de seu auge, não tinha medo, considerando-se intocável; elogia Victoria e reafirma que a amava apesar de suas traições. Trata-se de autorrelato, não verificação objetiva de ausência de medo. Victoria brinca que seu bom gosto sobreviveu à morte e diz que sabe que ele a amava. Hekate comenta com humor sobre a convivência dos dois e aceita a resposta, devolvendo a iniciativa a Rayan para escolher o participante da rodada 8. Assentos, trajes, EST e vinho preservados; nenhum dado ou consumo novo.",
+  "last_event": "Cena 116 C231–232 · 23:05:16–23:05:34 · Rayan escolhe Victoria e a desafia a sentar em seu colo como antigamente. Victoria escolhe desafio, aceita com humor, levanta-se e vai até o assento de Rayan; senta-se de lado em seu colo, cuidadosamente, sem apertar o tórax dele. Hekate brinca que foi o desafio mais fácil da noite. Victoria confirma cumprimento e fica livre para escolher o próximo participante; permanece no colo, olhando para Hekate. Contato afetivo não sexual explícito. Nenhum Gift, dado, lesão ou consumo novo. Posições estimadas Rayan (200,143), Hekate (217.708,125.292), Victoria (204,143), garrafa (243,140), 590 ml.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
@@ -132,14 +132,14 @@
   ],
   "game": {
     "name": "Verdade ou desafio",
-    "round": 8,
-    "asker": "Rayan",
+    "round": 9,
+    "asker": "Victoria",
     "player": null,
     "choice": null,
     "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho.",
     "question": null,
     "answer": null,
-    "status": "rodada 7 concluída por verdade compensatória; escolha do próximo participante por Rayan pendente",
+    "status": "rodada 8 cumprida; Victoria escolhe próximo participante",
     "attempts": 0,
     "max_attempts": 3,
     "last_roll": 66,
