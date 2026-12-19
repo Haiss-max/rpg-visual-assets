@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "CII",
-  "scene": 102,
-  "last_camera": 204,
-  "next_camera": 205,
-  "time": "23:00:50,0",
+  "part": "CIII",
+  "scene": 103,
+  "last_camera": 206,
+  "next_camera": 207,
+  "time": "23:01:08,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -106,23 +106,23 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada, garrafa na direita junto à perna, esquerda indicando Hekate, sorriso competitivo",
+      "pose": "sentada, garrafa na direita junto à perna, esquerda sobre almofada, sorriso desconfiado",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "observar a eventual imitação de Rayan"
+      "initiative": "ouvir e eventualmente contestar o relato"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada, mãos sobre os joelhos, expressão deliberadamente séria",
+      "pose": "sentada, mãos junto aos joelhos, tronco ligeiramente inclinado e olhar atento",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "julgar o desafio se Rayan aceitar e executá-lo"
+      "initiative": "ouvir a história e julgar se a fez rir"
     }
   },
-  "last_event": "Cena 102 C203–204 · 23:00:26–23:00:50 · Rayan escolhe desafio e comenta a atração de Victoria por sua antiga força. Victoria distingue o desejo inicial de derrotá-lo do amor posterior, admite que gostava de sua força e aparência, e propõe que ele imite a antiga capitã diante de Hekate, sem Gift, para fazê-la rir; Hekate será a juíza. Desafio ainda não realizado. Nenhum novo gole, deslocamento de assento ou EST. Nenhum fato histórico adicional confirmado além das versões pessoais expressas.",
+  "last_event": "Cena 103 C205–206 · 23:00:50–23:01:08 · Rayan recusa imitar Victoria e oferece contar uma história da época de capitã. Hekate aceita a alternativa; Victoria concorda desde que seja uma história verdadeira e faça Hekate rir, mantendo a proibição de usar Gift. Hekate pede um episódio em que Victoria tenha passado vergonha diante da tripulação. Relato e resultado pendentes. Garrafa com Victoria, 590 ml, nenhum gole, deslocamento de assento ou EST. Nenhum fato histórico novo.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
@@ -137,8 +137,8 @@
     "player": "Rayan",
     "choice": "desafio",
     "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho.",
-    "question": "Imite Victoria na época em que era capitã, sem Gift, e faça Hekate rir. Hekate julga.",
+    "question": "Contar uma história verdadeira da época de capitã de Victoria que faça Hekate rir, sem Gift. Hekate pede um episódio constrangedor diante da tripulação.",
     "answer": null,
-    "status": "desafio proposto; execução pendente"
+    "status": "alternativa aceita; relato e resultado pendentes"
   }
 }
