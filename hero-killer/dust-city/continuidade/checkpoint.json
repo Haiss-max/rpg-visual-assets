@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "CXXV",
-  "scene": 125,
-  "last_camera": 250,
-  "next_camera": 251,
-  "time": "23:08:28,0",
+  "part": "CXXVI",
+  "scene": 126,
+  "last_camera": 252,
+  "next_camera": 253,
+  "time": "23:08:48,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -23,8 +23,8 @@
         143
       ],
       "Hekate": [
-        205,
-        138.5
+        217.708,
+        125.292
       ],
       "Victoria": [
         205,
@@ -107,23 +107,23 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada na coxa direita de Rayan, tronco parcialmente ereto, pés no tapete, garrafa vertical na mão esquerda, direita no assento",
+      "pose": "sentada na coxa direita de Rayan, pés no tapete, garrafa na mão esquerda, direita no assento",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "ouvir resposta sobre o ano de retorno"
+      "initiative": "acompanhar decisão sobre ir ao quarto ou permanecer conversando"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada na coxa esquerda de Rayan, pés no tapete, mão esquerda no estofado, direita no joelho, rosto voltado para Rayan",
+      "pose": "sentada no assento original, pés no tapete, mão direita estendida para solicitar vinho, esquerda no assento",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "aguardar resposta sobre onde Rayan morou durante o ano desde seu retorno"
+      "initiative": "aguardar garrafa, continuar conversa sem participar de intimidade"
     }
   },
-  "last_event": "Cena 125 C249–250 · 23:08:08–23:08:28 · Rayan brinca que ganhou, toma um gole estimado de 30 ml e oferece garrafa, acomoda as mãos nas costas das duas mulheres e pergunta se querem continuar jogando. Victoria recebe garrafa pela mão esquerda, ri 'Ora, seu filho da puta! Até inventou um desafio para sair ganhando!', bebe estimados 25 ml. Hekate considera desafio cumprido e encerra jogo de sua parte: 'Por mim, chega de desafio. Mas não tô indo embora ainda.' Victoria concorda: 'Ora, querida, por mim também. Podemos simplesmente conversar.' Hekate pergunta a Rayan onde morou durante o ano desde o retorno, resposta pendente. Ambas continuam sentadas em suas respectivas coxas, pés no tapete, sem disputa de força. Victoria mão esquerda com garrafa vertical junto ao corpo, direita no assento; Hekate mão esquerda no estofado, direita no joelho, calcanhar direito ajustado, rosto voltado para Rayan. Posições centrais preservadas. Vinho 535 ml estimados (Rayan 90, Victoria 75, Hekate 50 ml acumulados), garrafa com Victoria. EST220, nenhum Gift, dado ou dano. Rodada 11 encerrada por aceitação; jogo encerrado consensualmente sem penalidade. Preferência de Hekate por permanecer conversando não estabelece consentimento para outras atividades.",
+  "last_event": "Cena 126 C251–252 · 23:08:28–23:08:48 · Rayan informa vagamente que morou numa casa em um bairro não identificado e propõe intimidade a três. Victoria ri: 'Ah, seu filho da puta! Mil anos não mudaram porra nenhuma, hein?' Hekate esclarece 'Eu disse talvez, bonitão. Hoje não. Mas ainda quero beber esse vinho.' Victoria manifesta interesse próprio: 'Eu vou com você, querido. Só não precisa expulsar a Hekate da sala.' Hekate levanta da coxa esquerda, retorna ao sofá no assento original e estende mão direita pedindo a garrafa, ainda não recebida. Victoria permanece na coxa direita, garrafa vertical na mão esquerda e mão direita no assento. Rayan (200,143), Victoria (205,147), Hekate (217.708,125.292), vinho 535ml, EST220, nenhum novo gole, Gift, dado ou dano. Jogo encerrado, conversa livre. Hekate não aceita intimidade nesta noite; nenhuma atividade íntima iniciada, nenhum deslocamento ao quarto. Endereço e detalhes da residência de Rayan continuam desconhecidos.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
