@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "CX",
-  "scene": 110,
-  "last_camera": 220,
-  "next_camera": 221,
-  "time": "23:04:00,0",
+  "part": "CXI",
+  "scene": 111,
+  "last_camera": 222,
+  "next_camera": 223,
+  "time": "23:04:12,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -19,8 +19,8 @@
     "proposed_area_m2": 816,
     "positions": {
       "Rayan": [
-        208,
-        135
+        212,
+        133
       ],
       "Hekate": [
         217.708,
@@ -106,23 +106,23 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada ao lado de Hekate, braço direito no encosto, mão esquerda pronta para contagem",
+      "pose": "sentada ao lado de Hekate, braço direito no encosto, três dedos esquerdos erguidos",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "contar tentativas deliberadas"
+      "initiative": "contar tentativas deliberadas de toque no ombro esquerdo"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada, pé direito recuado, mãos abertas, cotovelos livres, olhar atento",
+      "pose": "sentada no assento original, antebraços diante do colo, mãos abertas, olhar atento",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "esquivar ou desviar a mão diante de tentativa deliberada, sem golpes"
+      "initiative": "aguardar explicação ou tentativa válida, sem golpes"
     }
   },
-  "last_event": "Cena 110 C219–220 · 23:03:29–23:04:00 · Rayan se levanta, aproxima-se de Hekate e se alonga (posição estimada 208,135). Victoria distingue brincadeira consensual de desrespeito a pedido de parar, sem confirmar detalhes da lembrança relatada. Hekate esclarece que pretende esquivar ou desviar a mão, sem machucá-lo. Victoria mantém arbitragem. Nenhuma tentativa deliberada iniciada, três disponíveis, nenhum Gift ou novo gole. Garrafa na mesa (243,140), 590 ml.",
+  "last_event": "Cena 111 C221–222 · 23:04:00–23:04:12 · Rayan aproxima-se e se agacha parcialmente diante de Hekate (posição estimada 212,133), tentando alcançar as coxas dela. Hekate interpõe os antebraços antes do contato com as coxas e questiona o movimento. Victoria esclarece que não conta como tentativa de tocar o ombro. Hekate mantém o assento e esclarece que uma disputa de força seria outro desafio. Nenhuma tentativa válida, três disponíveis, nenhum Gift, golpe, lesão ou novo gole. Garrafa na mesa (243,140), 590 ml.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
@@ -139,7 +139,7 @@
     "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho.",
     "question": "Tocar o ombro esquerdo de Hekate sem Gift de qualquer participante, sem golpes, em até três tentativas. Rayan pode se aproximar antes da primeira tentativa; Hekate pode esquivar, mas não abandonar o assento.",
     "answer": null,
-    "status": "aproximação concluída; primeira tentativa pendente",
+    "status": "aproximação adicional; movimento para coxas interceptado; primeira tentativa válida pendente",
     "attempts": 0,
     "max_attempts": 3
   }
