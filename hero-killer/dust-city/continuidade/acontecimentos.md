@@ -47,3 +47,18 @@ Registros de primeira vida ou relatos sobre a ausência, NÃO novos eventos no p
 
 ## Apresentação — V3.11
 O índice acima é apenas catálogo de localização, não formato final de exibição. Cada nova lembrança relevante deve ganhar cartão Intelligent Acontecimentos desenvolvido: ID, título, período, local conhecido, participantes, fonte, narrativa em vários parágrafos em ordem cronológica, falas confirmadas quando disponíveis, consequências, ligação com a cena presente, conhecimento individual e lacunas. Preservar extensão original recuperável, sem resumir a duas linhas. Não inventar passado para preencher detalhes ausentes. Distinguir lembrança relatada, flashback efetivo e cânone publicado. Não repetir todos os cartões em cada turno. Gravar registro detalhado separado do índice, com referência cruzada; conservar todos os registros anteriores. Os registros M001–M040 e H001 acima continuam válidos, mas alguns são resumos incompletos, não transcrições.
+
+## M029 — registro recuperado do print fornecido pelo jogador
+Era de Ouro · O código da antiga tripulação
+### A capitã não era uma companheira de bordo
+Primeira vida · Convés principal da antiga embarcação
+
+A tripulação conhecia uma distinção importante entre a liberdade concedida aos marinheiros durante as escalas e a autoridade exercida por Victoria dentro do navio.
+
+A mulher podia beber com seus oficiais, apostar dinheiro, disputar combates e participar das festas que aconteciam sobre o convés. Isso não eliminava a hierarquia.
+
+Um marinheiro recém-contratado chegou a interpretar aquela informalidade como autorização para cortejá-la. Victoria mandou que o imediato o desembarcasse no porto seguinte.
+
+O homem deixou a embarcação vivo, mas perdeu o emprego e a proteção da capitã. A história circulou entre os novatos durante muitos anos.
+
+Fonte: imagem do cartão original M029 fornecida pelo jogador; memória original do GM, não cânone publicado. Nota inferior parcialmente cortada no print, não reconstruída. Não generalizar este episódio para outras situações.
