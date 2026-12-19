@@ -16,7 +16,7 @@ Os três arquivos WebP estão salvos na Biblioteca pessoal do ChatGPT, na pasta 
 - retrato.webp — recorte facial da mesma imagem.
 - peito-para-cima.webp — recorte de busto da mesma imagem, para diálogo e Gancho Vivo.
 
-**Estado do GitHub:** os arquivos binários ainda não foram transferidos. Este README registra a aprovação, a continuidade e os nomes destinados à futura inclusão; não usar URLs raw desses arquivos até a transferência efetiva.
+**Estado do GitHub:** os três arquivos WebP foram transferidos e conferidos por SHA de blob, idênticos aos arquivos da Biblioteca. Usar os arquivos desta pasta em URLs raw fixadas ao commit para os painéis da campanha.
 
 ## Direção visual
 Variar os trajes casuais segundo personalidade, contexto e escolhas autônomas dos NPCs. A referência de Victoria fornecida pelo jogador orienta o estilo, sem uniformizar o vestuário de outras personagens. A roupa casual atual de Victoria ainda não foi revelada na cena.
