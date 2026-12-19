@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "CXIII",
-  "scene": 113,
-  "last_camera": 226,
-  "next_camera": 227,
-  "time": "23:04:38,0",
+  "part": "CXIV",
+  "scene": 114,
+  "last_camera": 228,
+  "next_camera": 229,
+  "time": "23:04:56,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -106,23 +106,23 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada ao lado de Hekate, braço direito no encosto, mão esquerda relaxada, sorriso divertido",
+      "pose": "sentada ao lado de Hekate, braço direito no encosto, mão esquerda na coxa, sorriso discreto",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "acompanhar negociação da consequência"
+      "initiative": "ouvir resposta de Rayan"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada, mãos relaxadas sobre joelhos, sorriso discreto",
+      "pose": "sentada, cotovelo direito na coxa, mão direita aberta, olhar atento para Rayan",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "aguardar resposta à proposta de regra"
+      "initiative": "ouvir resposta à verdade compensatória"
     }
   },
-  "last_event": "Cena 113 C225–226 · 23:04:20–23:04:38 · Rayan mantém brevemente a oposição física, sem superar Hekate, desiste e retorna ao assento original (200,143). Hekate relaxa os braços e reconhece força física decente, mas inferior à sua. Victoria esclarece que não havia punição combinada para derrota; Hekate propõe que quem desistir conte uma verdade escolhida pelo desafiante, sujeita à concordância de todos. Proposta pendente, não aplicada retroativamente. Rodada 7 encerrada por desistência, nenhuma tentativa válida contra ombro, nenhum novo dado, Gift, lesão ou gole. Garrafa na mesa (243,140), 590 ml.",
+  "last_event": "Cena 114 C227–228 · 23:04:38–23:04:56 · Rayan aceita a proposta de verdade após desistência e provoca sobre sua antiga força. Victoria ri, confirma que tinha dificuldade com o antigo Apollo e aceita a regra. Hekate responde com humor que conheceu o Rayan atual, não o antigo Apollo, e pergunta: 'Quando você era o homem mais forte do mundo, tinha medo de alguma coisa?' Resposta pendente. A regra de verdade após desistência é aceita pelos três, preservado o direito de passar. Assentos, trajes, EST e vinho preservados; nenhum novo dado ou consumo.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
@@ -137,13 +137,14 @@
     "player": "Rayan",
     "choice": "desafio",
     "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho.",
-    "question": "Tocar o ombro esquerdo de Hekate sem Gift de qualquer participante, sem golpes, em até três tentativas. Rayan pode se aproximar antes da primeira tentativa; Hekate pode esquivar, mas não abandonar o assento.",
-    "answer": "desistência voluntária",
-    "status": "rodada 7 encerrada por desistência; proposta de verdade como consequência de desistência aguarda concordância",
+    "question": "Quando você era o homem mais forte do mundo, tinha medo de alguma coisa?",
+    "answer": null,
+    "status": "verdade compensatória aceita; pergunta de Hekate aguarda resposta",
     "attempts": 0,
     "max_attempts": 3,
     "last_roll": 66,
     "last_roll_result": "avanço impedido na oposição física; fora do alvo",
-    "pending_rule": "Quem desistir de um desafio responde a uma verdade escolhida pelo desafiante, caso todos concordem; permanece direito de passar."
+    "pending_rule": null,
+    "forfeit_rule": "Quem desistir de um desafio responde a uma verdade escolhida pelo desafiante; direito de passar preservado."
   }
 }
