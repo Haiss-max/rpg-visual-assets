@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "CXXI",
-  "scene": 121,
-  "last_camera": 242,
-  "next_camera": 243,
-  "time": "23:07:08,0",
+  "part": "CXXII",
+  "scene": 122,
+  "last_camera": 244,
+  "next_camera": 245,
+  "time": "23:07:28,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -23,15 +23,15 @@
         143
       ],
       "Hekate": [
-        211,
-        159
+        217.708,
+        125.292
       ],
       "Victoria": [
         204,
         143
       ]
     },
-    "all_seated": false,
+    "all_seated": true,
     "architecture": "conceitual, manter geometria local; não confirmar áreas ainda não exploradas"
   },
   "rayan": {
@@ -94,13 +94,13 @@
     "initial_ml": 750,
     "remaining_ml": 590,
     "estimated": true,
-    "owner_now": "Mesa de centro, mapa (243,140)",
+    "owner_now": "Rayan, mão não especificada",
     "consumed_ml": {
       "Rayan": 60,
       "Victoria": 50,
       "Hekate": 50
     },
-    "location": "mão direita de Hekate"
+    "location": "em posse de Rayan"
   },
   "npcs": {
     "Victoria": {
@@ -110,20 +110,20 @@
       "pose": "reclinada contra peito de Rayan, sobre coxa direita, pés no tapete, antebraço esquerdo sobre próprio abdômen, mão direita junto ao assento",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "ouvir resposta"
+      "initiative": "aguardar escolha do próximo participante"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "em pé diante do casal, garrafa oferecida na mão direita, olhar para Rayan",
+      "pose": "sentada no assento original, mão direita sobre joelho, esquerda no assento, pés no tapete",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "aguardar resposta e eventual recebimento da garrafa"
+      "initiative": "aguardar escolha de Rayan"
     }
   },
-  "last_event": "Cena 121 C241–242 · 23:06:48–23:07:08 · Rayan pergunta pelo vinho, delega escolha da modalidade a Hekate e reclina-se no sofá. Victoria acomoda-se reclinada contra o peito dele, sobre sua coxa direita, pés no tapete, antebraço esquerdo sobre próprio abdômen e mão direita apoiada junto ao assento. Hekate levanta, contorna a mesa de centro, recolhe a garrafa pela direita e se aproxima do casal, oferecendo-a sem entrega ainda. Escolhe verdade e pergunta: 'Qual foi a melhor coisa que descobriu nesse mundo novo? Sem contar a Victoria.' Resposta pendente. Posição final estimada Hekate (211,159), Rayan (200,143), Victoria (204,143), garrafa na mão direita de Hekate; vinho 590ml, EST220, nenhum gole, Gift, dado ou dano novo. Direção: 20s por turno ordinário, negrito concreto e SFX com emoji anterior, mapa com primeiro andar completo/salão/grupo/detalhe, medidas e lateralidade observáveis sem inventar anatomia oculta.",
+  "last_event": "Cena 122 C243–244 · 23:07:08–23:07:28 · Rayan recebe a garrafa e responde à verdade da rodada 10, mencionando diversidade de pessoas e entretenimentos modernos, como televisão. Hekate entrega a garrafa, brinca 'Relaxa, porra. Minhas pernas funcionam. Televisão, hein? Essa eu não esperava.', retorna ao assento original. Victoria, reclinada contra Rayan, brinca 'Ora, querido! Mil anos morto e agora posso perder você para uma televisão?' Hekate aceita a resposta e devolve a escolha: 'Tá valendo. Sua vez de escolher, bonitão.' Rodada 11 iniciada, escolha de participante por Rayan pendente. Hekate sentada, mão direita sobre joelho e esquerda no assento. Victoria mantém posição e apoio dos pés, mão esquerda sobre abdômen, direita junto ao assento. Rayan (200,143), Victoria (204,143), Hekate (217.708,125.292), garrafa em posse de Rayan, mão não especificada. 590ml restantes, nenhum consumo novo, EST220, sem Gift, dano ou dado. Resposta sobre preferências modernas não é nova memória histórica.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
@@ -133,14 +133,14 @@
   ],
   "game": {
     "name": "Verdade ou desafio",
-    "round": 10,
-    "asker": "Hekate",
-    "player": "Rayan",
-    "choice": "verdade",
+    "round": 11,
+    "asker": "Rayan",
+    "player": null,
+    "choice": null,
     "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho.",
-    "question": "Qual foi a melhor coisa que descobriu nesse mundo novo? Sem contar a Victoria.",
+    "question": null,
     "answer": null,
-    "status": "Hekate escolheu modalidade por delegação de Rayan; pergunta pendente",
+    "status": "rodada 10 concluída; Rayan escolhe próximo participante",
     "attempts": 0,
     "max_attempts": 3,
     "last_roll": 66,
