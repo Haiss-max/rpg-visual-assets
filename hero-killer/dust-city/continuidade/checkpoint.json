@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "CIV",
-  "scene": 104,
-  "last_camera": 208,
-  "next_camera": 209,
-  "time": "23:02:08,0",
+  "part": "CV",
+  "scene": 105,
+  "last_camera": 210,
+  "next_camera": 211,
+  "time": "23:02:17,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -94,7 +94,7 @@
     "initial_ml": 750,
     "remaining_ml": 590,
     "estimated": true,
-    "owner_now": "Victoria, mão direita, apoiada junto ao colo, mapa (243,133)",
+    "owner_now": "Mesa de centro, mapa (243,140)",
     "consumed_ml": {
       "Rayan": 60,
       "Victoria": 50,
@@ -106,23 +106,23 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada, garrafa na direita junto à perna, esquerda sobre almofada, sorriso divertido",
+      "pose": "sentada, mãos livres, antebraço esquerdo no encosto, palma direita aberta, pés apoiados no tapete",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "aguardar escolha e eventual provocação"
+      "initiative": "ouvir a proposta de desafio e decidir se aceita"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada, tronco ligeiramente inclinado, mãos junto aos joelhos, rindo",
+      "pose": "sentada, mão esquerda sobre joelho, sorriso divertido",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "aguardar escolha da próxima participante"
+      "initiative": "acompanhar a quinta rodada"
     }
   },
-  "last_event": "Cena 104 C207–208 · 23:01:08–23:02:08 · Rayan conta episódio constrangedor da antiga capitã durante uma reunião da tripulação, relacionado à piada dos dois tronos (M016). Hekate ri espontaneamente e declara o desafio cumprido. Victoria reconhece a lembrança e protesta de forma bem-humorada contra a versão de Rayan. Próxima participante a escolher por Rayan. Nenhum gole, mudança de assento ou EST.",
+  "last_event": "Cena 105 C209–210 · 23:02:08–23:02:17 · Rayan escolhe Victoria para a rodada 5. Victoria deposita a garrafa na mesa (243,140) e escolhe desafio, aguardando a proposta de Rayan. Hekate observa com divertimento. Assentos e trajes preservados; nenhum novo gole ou uso de EST.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
@@ -132,13 +132,13 @@
   ],
   "game": {
     "name": "Verdade ou desafio",
-    "round": 4,
-    "asker": "Victoria",
-    "player": "Rayan",
+    "round": 5,
+    "asker": "Rayan",
+    "player": "Victoria",
     "choice": "desafio",
     "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho.",
-    "question": "Contar uma história verdadeira da época de capitã de Victoria que faça Hekate rir, sem Gift. Hekate pede um episódio constrangedor diante da tripulação.",
-    "answer": "Relato da reunião dos dois tronos",
-    "status": "desafio cumprido; escolha da próxima participante por Rayan pendente"
+    "question": null,
+    "answer": null,
+    "status": "desafio a ser proposto por Rayan; execução pendente"
   }
 }
