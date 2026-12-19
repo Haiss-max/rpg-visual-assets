@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "XCI",
-  "scene": 91,
-  "last_camera": 182,
-  "next_camera": 183,
-  "time": "22:55:56,0",
+  "part": "XCII",
+  "scene": 92,
+  "last_camera": 184,
+  "next_camera": 185,
+  "time": "22:56:16,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -94,7 +94,7 @@
     "initial_ml": 750,
     "remaining_ml": 590,
     "estimated": true,
-    "owner_now": "Hekate, mão direita",
+    "owner_now": "mesa de centro, posição (223,142), em pé",
     "consumed_ml": {
       "Rayan": 60,
       "Victoria": 50,
@@ -106,23 +106,23 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada, direita apoiada no encosto, esquerda sobre a perna, cabelo parcialmente atrás da orelha esquerda, olhos voltados para Rayan",
+      "pose": "sentada, antebraço direito no encosto, mão esquerda aberta sobre o colo, olhos voltados para Rayan",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "aguardar a reação de Rayan, possivelmente esclarecer se ainda deseja construir família no presente"
+      "initiative": "observar a reação e retomar a preocupação com o risco de vingança e morte"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada, garrafa na direita apoiada na coxa, esquerda no joelho, pés no tapete",
+      "pose": "sentada, garrafa colocada na mesa, direita recolhendo-se para a coxa, esquerda sobre o joelho",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "deixar o casal conversar e só intervir se houver abertura"
+      "initiative": "continuar ouvindo; intervir se o assunto abrir espaço"
     }
   },
-  "last_event": "M035: Victoria esclarece que o desejo de ter um filho não morreu com Apollo; queria construir família com ele, e não quis fazê-lo com outros homens.",
+  "last_event": "M036: Victoria não fez juramento de nunca ter filho com outra pessoa, mas considera improvável que o fizesse. Reafirma querer família com Apollo agora e teme perdê-lo novamente.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",

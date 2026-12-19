@@ -38,6 +38,7 @@ Registros de primeira vida ou relatos sobre a ausência, NÃO novos eventos no p
 | M033 | A costureira | Casaco emprestado sem alteração. |
 | M034 | O navio que Hekate viu | C179–180, 22:55:12–22:55:28. Hekate recorda o brinquedo e pergunta sobre Apollo. Victoria revela que era destinado ao filho que nunca tiveram. Conecta M023 ao conhecimento atual de Hekate; não inventar data/local de quando viu. |
 | M035 | O desejo que permaneceu | C181–182, 22:55:28–22:55:56. Victoria afirma que o desejo de ter um filho não morreu com Apollo, mas desejava a família com ele; não quis construir família com outros homens. Relato dela, ouvido por Hekate. Ligação M022/M023/M034. Não implica infertilidade, celibato ou gravidez presente. |
+| M036 | Uma escolha, não um juramento | C183–184, 22:55:56–22:56:16. Complemento de M035: Victoria considera provável que não tivesse filho sem o retorno de Apollo, mas não afirma certeza sobre um futuro hipotético. Reafirma o desejo de família no presente e a preocupação de que ele morra novamente. Nenhuma gravidez ou prazo estabelecido. |
 | H001 | Dálios Venn | Capitão mercante de Merídia. Victoria admitiu quebra do acordo numa noite em terra. Destino, data precisa e consequências em aberto. |
 
 ## Apresentação
