@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "XCIV",
-  "scene": 94,
-  "last_camera": 188,
-  "next_camera": 189,
-  "time": "22:57:50,0",
+  "part": "XCV",
+  "scene": 95,
+  "last_camera": 190,
+  "next_camera": 191,
+  "time": "22:58:10,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -106,28 +106,36 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada, garrafa na direita apoiada no colo, esquerda levantada em gesto de proposta",
+      "pose": "sentada, garrafa na mão direita junto ao colo, esquerda em gesto de pergunta",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "aguardar resposta sobre o jogo de perguntas e possivelmente propor a primeira"
+      "initiative": "aguardar escolha de Rayan e formular pergunta ou desafio compatível"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada, mãos sobre os joelhos, expressão divertida e firme",
+      "pose": "sentada, mãos livres, esquerda novamente no joelho, olhar para Rayan",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "ouvir resposta e decidir participar do jogo"
+      "initiative": "acompanhar a primeira rodada"
     }
   },
-  "last_event": "Hekate prefere continuar conversando e estabelece limites pessoais; Victoria sugere jogo de perguntas.",
+  "last_event": "Jogo de verdade ou desafio iniciado; Victoria pergunta a Rayan sua escolha.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
     "Não presumir decisão sobre relação a três.",
     "Referências de roupa não impõem pose, taça ou cenário.",
     "Manter passado narrativo distinto do cânone."
-  ]
+  ],
+  "game": {
+    "name": "Verdade ou desafio",
+    "round": 1,
+    "asker": "Victoria",
+    "player": "Rayan",
+    "choice": null,
+    "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho."
+  }
 }

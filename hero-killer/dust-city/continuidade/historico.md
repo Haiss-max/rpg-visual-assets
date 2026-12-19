@@ -1,5 +1,5 @@
 # HERO KILLER — THE FORGOTTEN ONE
-## Histórico consolidado da campanha · T1 E001 · C001–C188
+## Histórico consolidado da campanha · T1 E001 · C001–C190
 Registro de ficção, não biografia de pessoas reais e não cânone oficial do manhwa. Compilação dos turnos e resumos disponíveis, não transcrição integral. Lacunas de texto original permanecem lacunas. O jogador controla exclusivamente Rayan/Apollo. Não repetir nem atribuir novas ações ao protagonista.
 Âncora: episódio 15, Fissure, no WEBTOON. Restaurante, reencontro, residência e passado de Apollo são expansão da campanha. Ano 1000 p.A. é calendário interno.
 
@@ -44,6 +44,8 @@ Rayan é o corpo recriado, adulto de 19 anos, 182 cm e 70 kg, sem Seis Olhos, co
 - Cena 093 C185–186 · 22:56:16–22:57:22 · Rayan levanta hipótese de infertilidade de um ou ambos na primeira vida, sem diagnóstico; possibilidade de descendentes antigos é conjectura. Declara intenção futura de vingança e revela a ambas que retornou há um ano. Victoria admite que não sabe sobre fertilidade e distingue vingança de outra guerra; aceita deixar a conversa séria para amanhã. Hekate pergunta que diversão ele descobriu neste ano. Victoria pede vinho a Hekate e deixa a escolha da diversão aberta. Hekate aproxima mão direita do gargalo, garrafa ainda sobre mesa. Nenhum gole, deslocamento de assento ou EST utilizado. Tempo estimado inclui fala longa declarada pelo jogador.
 
 - Cena 094 C187–188 · 22:57:22–22:57:50 · Hekate entrega a garrafa a Victoria, que a mantém na mão direita junto ao colo. Rayan propõe intimidade entre os três e menciona preferências pessoais. Hekate prefere continuar conversando por enquanto e rejeita as práticas de humilhação física sugeridas; não consente em relação a três neste momento. Victoria respeita a decisão e sugere um jogo de perguntas. Nenhum gole, deslocamento de assento ou EST utilizado. Não há novo acontecimento histórico confirmado.
+
+- Cena 095 C189–190 · 22:57:50–22:58:10 · Victoria confirma jogo de verdade ou desafio. Hekate aceita participar sem hierarquia de trabalho. Victoria propõe que cada participante escolha verdade ou desafio, possa passar e escolha o próximo jogador após seu turno. Hekate sugere começar por Rayan; Victoria pergunta sua escolha. Garrafa continua com Victoria, sem consumo adicional, deslocamento entre assentos ou EST utilizado. Nenhum acontecimento histórico novo.
 
 ## Segredos e pendências
 Hekate conhece nome Apollo, relação antiga, corpo atual de 19 anos, antigas viagens, morte e relatos pessoais da capitã. Não conhece automaticamente mecanismo do retorno, identidade dos assassinos, estatísticas, Sistema, Shard ausente, detalhes íntimos privados ou todas as lembranças. Victoria conhece retorno e passado compartilhado, não necessariamente detalhes mecânicos. Promessa de família, investigação, destino de Dálios, responsáveis pela morte e Shard permanecem abertos. Não impor eventos futuros do manhwa nem revelar spoilers.
