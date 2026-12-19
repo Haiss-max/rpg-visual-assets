@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "CVII",
-  "scene": 107,
-  "last_camera": 214,
-  "next_camera": 215,
-  "time": "23:02:57,0",
+  "part": "CVIII",
+  "scene": 108,
+  "last_camera": 216,
+  "next_camera": 217,
+  "time": "23:03:15,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -106,23 +106,23 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada ao lado de Hekate, mão esquerda sobre almofada, direita livre, sorriso divertido",
+      "pose": "sentada ao lado de Hekate, braço direito no encosto, mão esquerda livre, sorriso competitivo",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "acompanhar próxima rodada"
+      "initiative": "contar as tentativas se Rayan aceitar"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada, direita sobre a coxa, esquerda indicando Rayan, sorriso satisfeito",
+      "pose": "sentada, pé direito recuado, mãos livres, ombros descontraídos e olhar atento",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "aguardar escolha de modalidade de Rayan"
+      "initiative": "aguardar a aceitação e reagir à eventual tentativa de toque"
     }
   },
-  "last_event": "Cena 107 C213–214 · 23:02:37–23:02:57 · Hekate escolhe desafio. Victoria desafia Hekate a dar-lhe uma ordem como se fosse a capitã. Hekate manda Victoria não telefonar antes das dez na próxima manhã. Victoria aceita a ordem com humor, sem conceder folga integral; desafio cumprido. Hekate escolhe Rayan para rodada 7, pergunta verdade ou desafio. Garrafa permanece na mesa (243,140), 590 ml. Assentos, trajes e EST preservados.",
+  "last_event": "Cena 108 C215–216 · 23:02:57–23:03:15 · Rayan escolhe desafio na rodada 7. Hekate propõe tocar seu ombro esquerdo sem Gift, sem golpes, em até três tentativas; ela pode esquivar mas não sair do assento. Victoria observa e aceita contar as tentativas. Hekate permanece sentada, pé direito recuado, mãos livres. Desafio proposto, nenhuma tentativa realizada. Nenhum novo consumo, deslocamento entre assentos ou EST. Garrafa na mesa (243,140), 590 ml.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
@@ -135,10 +135,12 @@
     "round": 7,
     "asker": "Hekate",
     "player": "Rayan",
-    "choice": null,
+    "choice": "desafio",
     "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho.",
-    "question": null,
+    "question": "Tocar o ombro esquerdo de Hekate sem Gift ou golpes em até três tentativas. Ela pode esquivar, mas não abandonar o assento.",
     "answer": null,
-    "status": "rodada 6 cumprida; escolha de Rayan pendente"
+    "status": "desafio proposto; execução pendente",
+    "attempts": 0,
+    "max_attempts": 3
   }
 }
