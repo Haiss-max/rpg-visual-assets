@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "CIII",
-  "scene": 103,
-  "last_camera": 206,
-  "next_camera": 207,
-  "time": "23:01:08,0",
+  "part": "CIV",
+  "scene": 104,
+  "last_camera": 208,
+  "next_camera": 209,
+  "time": "23:02:08,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -106,23 +106,23 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada, garrafa na direita junto à perna, esquerda sobre almofada, sorriso desconfiado",
+      "pose": "sentada, garrafa na direita junto à perna, esquerda sobre almofada, sorriso divertido",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "ouvir e eventualmente contestar o relato"
+      "initiative": "aguardar escolha e eventual provocação"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada, mãos junto aos joelhos, tronco ligeiramente inclinado e olhar atento",
+      "pose": "sentada, tronco ligeiramente inclinado, mãos junto aos joelhos, rindo",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "ouvir a história e julgar se a fez rir"
+      "initiative": "aguardar escolha da próxima participante"
     }
   },
-  "last_event": "Cena 103 C205–206 · 23:00:50–23:01:08 · Rayan recusa imitar Victoria e oferece contar uma história da época de capitã. Hekate aceita a alternativa; Victoria concorda desde que seja uma história verdadeira e faça Hekate rir, mantendo a proibição de usar Gift. Hekate pede um episódio em que Victoria tenha passado vergonha diante da tripulação. Relato e resultado pendentes. Garrafa com Victoria, 590 ml, nenhum gole, deslocamento de assento ou EST. Nenhum fato histórico novo.",
+  "last_event": "Cena 104 C207–208 · 23:01:08–23:02:08 · Rayan conta episódio constrangedor da antiga capitã durante uma reunião da tripulação, relacionado à piada dos dois tronos (M016). Hekate ri espontaneamente e declara o desafio cumprido. Victoria reconhece a lembrança e protesta de forma bem-humorada contra a versão de Rayan. Próxima participante a escolher por Rayan. Nenhum gole, mudança de assento ou EST.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
@@ -138,7 +138,7 @@
     "choice": "desafio",
     "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho.",
     "question": "Contar uma história verdadeira da época de capitã de Victoria que faça Hekate rir, sem Gift. Hekate pede um episódio constrangedor diante da tripulação.",
-    "answer": null,
-    "status": "alternativa aceita; relato e resultado pendentes"
+    "answer": "Relato da reunião dos dois tronos",
+    "status": "desafio cumprido; escolha da próxima participante por Rayan pendente"
   }
 }
