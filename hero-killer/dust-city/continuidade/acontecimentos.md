@@ -1,0 +1,43 @@
+# Acontecimentos históricos — índice de lembranças
+Registros de primeira vida ou relatos sobre a ausência, NÃO novos eventos no presente. Títulos descritivos quando o original não está integralmente disponível. Não reencenar nem alterar fatos aprovados. M034 é novo relato de Hekate na campanha, não cânone do manhwa.
+
+| ID | Acontecimento | Continuidade |
+|---|---|---|
+| M001 | Pavão | Apelido íntimo de Apollo pela vaidade. |
+| M002 | A capitã que odiava vestidos | Antigos trajes de viagem, calças, botas, camisa aberta e casaco de capitã. |
+| M003 | O vestido do alfaiate | Lembrança de vestido com fenda e botas. |
+| M004 | A leoa e o trono de madeira | Apelido Leoa e cadeira reforçada. |
+| M005 | A força do antigo Apollo | Corpo anterior mais forte; não fixar massa exata. |
+| M006 | A ilha e os três desafios | Lembrança de viagem; detalhes completos não recuperados. |
+| M007 | Cabine privativa | Lembrança da intimidade antiga, sem reencenação explícita. |
+| M008 | O segredo dos três oficiais | Detalhes completos não recuperados. |
+| M009 | Os acordos do casal | Acordos antigos dependiam de aceitação. |
+| M010 | Salvedra | Presentes e proposta queimada; detalhes completos não recuperados. |
+| M011 | Últimas palavras | Apollo morreu nos braços de Victoria; declaração de amor. |
+| M012 | A carruagem | Lembrança de transporte antigo. |
+| M013 | Bastian | Médico antigo. |
+| M014 | Orgulho | Lembrança do orgulho de Apollo. |
+| M015 | Chapéu de capitã | Traje de Victoria. |
+| M016 | Segundo trono | Lembrança de mobiliário antigo. |
+| M017 | Roupas emprestadas | Roupas grandes emprestadas. |
+| M018 | Casaco preto | Peça antiga. |
+| M019 | Lacuna | Não inventar acontecimento sem recuperar registro. |
+| M020 | Vigília | Memória ligada à perda. |
+| M021 | Relatório | Detalhes completos não recuperados. |
+| M022 | Casa à beira-mar | Planejada, não comprada. |
+| M023 | O pequeno navio | Brinquedo em miniatura e tripulação destinados ao filho desejado. Victoria ainda guarda. |
+| M024 | O outro lado da cama | Memória da ausência. |
+| M025 | Duas chaves | Símbolo de espaço compartilhado. |
+| M026 | Limites | Acordos e limites pessoais. |
+| M027 | Reputação de cavalheiro | Lembrança do temperamento de Apollo. |
+| M028 | Portos e desaparecimentos | Victoria admitiu afastar mulheres por ciúme e matar algumas; não generalizar. |
+| M029 | Código da tripulação | Um marinheiro que a cortejou foi desembarcado vivo. |
+| M030 | A falta de adversários | Antiga supremacia e tédio de Apollo. |
+| M031 | A guerra e o título | Apollo terminou uma guerra sozinho; O Mais Forte. |
+| M032 | Luz e Infinito | Victoria não precisava vencer a barreira quando Apollo a deixava entrar. |
+| M033 | A costureira | Casaco emprestado sem alteração. |
+| M034 | O navio que Hekate viu | C179–180, 22:55:12–22:55:28. Hekate recorda o brinquedo e pergunta sobre Apollo. Victoria revela que era destinado ao filho que nunca tiveram. Conecta M023 ao conhecimento atual de Hekate; não inventar data/local de quando viu. |
+| H001 | Dálios Venn | Capitão mercante de Merídia. Victoria admitiu quebra do acordo numa noite em terra. Destino, data precisa e consequências em aberto. |
+
+## Apresentação
+Intelligent Acontecimentos: inserir quando novo fato passado é contado, título, ID, origem, época, personagens, fato estabelecido e ligação com registros anteriores; separar lembrança de flashback efetivo. Não transformar relato em cena passada com falas/ações novas de Apollo. Manter índice consultável e gravar novos registros cronológicos.

@@ -1,0 +1,133 @@
+{
+  "campaign": "Hero Killer — The Forgotten One",
+  "season": 1,
+  "episode": 1,
+  "part": "XC",
+  "scene": 90,
+  "last_camera": 180,
+  "next_camera": 181,
+  "time": "22:55:28,0",
+  "date_in_world": "1000 p.A.",
+  "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
+  "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
+  "map": {
+    "scale_units_per_m": 20,
+    "proposed_floor_dimensions_m": [
+      34,
+      24
+    ],
+    "proposed_area_m2": 816,
+    "positions": {
+      "Rayan": [
+        200,
+        143
+      ],
+      "Hekate": [
+        217.708,
+        125.292
+      ],
+      "Victoria": [
+        251,
+        126
+      ]
+    },
+    "all_seated": true,
+    "architecture": "conceitual, manter geometria local; não confirmar áreas ainda não exploradas"
+  },
+  "rayan": {
+    "age": 19,
+    "height_cm": 182,
+    "mass_kg": 70,
+    "rank": "D+ provisório",
+    "level": 1,
+    "xp": 0,
+    "xp_next": 300,
+    "est_balance": 220,
+    "est_max": null,
+    "est_spent_this_turn": 0,
+    "gift": "Infinito",
+    "mugen": "off",
+    "shard_seis_olhos": "ausente",
+    "efficiency": 0.44,
+    "control": 400,
+    "fatigue_recorded": 0,
+    "intercostal": "sensibilidade residual, sem diagnóstico confirmado",
+    "clothing": "camiseta preta estampada, jeans azul, tênis brancos, boné preto invertido",
+    "attributes": {
+      "deadlift_kg": 350,
+      "bench_kg": 180,
+      "squat_kg": 280,
+      "grip_kgf_each": 120,
+      "sprint_kmh": 55,
+      "vertical_jump_m": 1.5,
+      "reaction_ms": [
+        90,
+        130
+      ]
+    },
+    "mechanics": {
+      "N": 150,
+      "K": 200,
+      "F": 400,
+      "T": 125,
+      "P": 180,
+      "O_gross_per_s": 40,
+      "L_gross_per_s": 20,
+      "slots": 1,
+      "passive_recovery_per_min": 2.2,
+      "rest_per_min": 6.6,
+      "mugen_activation": 9.09,
+      "mugen_maintenance_per_s": 6.82,
+      "mugen_max_s": 8,
+      "mugen_cooldown_s": 12,
+      "blue_experimental": 29.55,
+      "red_experimental": 13.64,
+      "spatial_cut": 6.82,
+      "levitation": 20.45,
+      "reinforcement": 5.68,
+      "domain": "unavailable",
+      "green": "undefined",
+      "purple_teleport_compression": "blocked"
+    }
+  },
+  "wine": {
+    "initial_ml": 750,
+    "remaining_ml": 590,
+    "estimated": true,
+    "owner_now": "Hekate, mão direita",
+    "consumed_ml": {
+      "Rayan": 60,
+      "Victoria": 50,
+      "Hekate": 50
+    }
+  },
+  "npcs": {
+    "Victoria": {
+      "height_cm": 171,
+      "mass_kg_est": 68,
+      "age": "mais de mil anos",
+      "pose": "sentada, antebraço direito no encosto, esquerda próxima ao colo, cabelos recolhidos para o lado esquerdo, pés no tapete",
+      "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
+      "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
+      "initiative": "reagir à compreensão de Hekate e decidir se amplia o assunto da família"
+    },
+    "Hekate": {
+      "height_cm": 174,
+      "mass_kg_est": 72,
+      "age": "adulta, cronológica desconhecida",
+      "off_duty_since": "22:49:15,5",
+      "pose": "sentada, garrafa na direita, esquerda livre, pés apoiados no tapete",
+      "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
+      "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
+      "initiative": "assimilar a revelação e perguntar sobre o projeto de família, se a conversa permitir"
+    }
+  },
+  "last_event": "M034: Hekate descobre que o navio em miniatura guardado por Victoria era para o filho que o casal nunca teve.",
+  "notes": [
+    "Sem ação nova atribuída ao protagonista.",
+    "Sem consumo adicional de vinho ou EST.",
+    "Não presumir decisão sobre relação a três.",
+    "Referências de roupa não impõem pose, taça ou cenário.",
+    "Manter passado narrativo distinto do cânone."
+  ]
+}
