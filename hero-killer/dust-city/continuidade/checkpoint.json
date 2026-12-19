@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "C",
-  "scene": 100,
-  "last_camera": 200,
-  "next_camera": 201,
-  "time": "23:00:06,0",
+  "part": "CI",
+  "scene": 101,
+  "last_camera": 202,
+  "next_camera": 203,
+  "time": "23:00:26,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -106,23 +106,23 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada, garrafa na direita junto à perna, mão esquerda sobre a almofada, sorriso reduzido e olhar voltado para Hekate",
+      "pose": "sentada, garrafa na direita junto à perna, mão esquerda aberta na direção de Rayan",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "responder à pergunta de Hekate"
+      "initiative": "aguardar escolha da rodada 4"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada, mão esquerda sobre o joelho, direita sobre a coxa, cabeça voltada para Victoria",
+      "pose": "sentada, mãos sobre os joelhos, expressão tranquila",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "ouvir a resposta de Victoria"
+      "initiative": "acompanhar próxima rodada"
     }
   },
-  "last_event": "Cena 100 C199–200 · 22:59:46–23:00:06 · Hekate inicia a rodada 3 e Victoria escolhe verdade. Hekate pergunta se Victoria ainda o amaria caso Rayan nunca recuperasse a força de antes, ou se parte daquilo que ama é ele ter sido capaz de enfrentá-la. Victoria reconhece a dificuldade da pergunta, ainda sem responder. Assentos, vestimentas e garrafa com Victoria preservados; nenhum gole ou EST utilizado. Nenhum acontecimento histórico novo.",
+  "last_event": "Cena 101 C201–202 · 23:00:06–23:00:26 · Victoria admite que a força de Apollo a atraía, e que sentiria falta de lutar de igual para igual, mas afirma que ama Apollo e não apenas seu Gift. Hekate aceita a resposta. Victoria escolhe Rayan para rodada 4 e pergunta verdade ou desafio. Garrafa com Victoria, 590 ml, sem novo consumo, deslocamento entre assentos ou EST. Nenhum novo acontecimento histórico.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
@@ -132,13 +132,13 @@
   ],
   "game": {
     "name": "Verdade ou desafio",
-    "round": 3,
-    "asker": "Hekate",
-    "player": "Victoria",
-    "choice": "verdade",
+    "round": 4,
+    "asker": "Victoria",
+    "player": "Rayan",
+    "choice": null,
     "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho.",
-    "question": "Você ainda amaria Rayan se ele nunca recuperasse a força de antes? Ou parte do que ama é ele ter sido capaz de enfrentá-la?",
+    "question": null,
     "answer": null,
-    "status": "pergunta feita; resposta de Victoria pendente"
+    "status": "escolha de Rayan pendente; rodada 3 respondida"
   }
 }
