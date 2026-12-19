@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "XCIII",
-  "scene": 93,
-  "last_camera": 186,
-  "next_camera": 187,
-  "time": "22:57:22,0",
+  "part": "XCIV",
+  "scene": 94,
+  "last_camera": 188,
+  "next_camera": 189,
+  "time": "22:57:50,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -94,7 +94,7 @@
     "initial_ml": 750,
     "remaining_ml": 590,
     "estimated": true,
-    "owner_now": "mesa de centro, posição (223,142), em pé",
+    "owner_now": "Victoria, mão direita, apoiada junto ao colo, mapa (243,133)",
     "consumed_ml": {
       "Rayan": 60,
       "Victoria": 50,
@@ -106,23 +106,23 @@
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada, antebraço direito no encosto, esquerda sobre a perna, sobrancelha arqueada",
+      "pose": "sentada, garrafa na direita apoiada no colo, esquerda levantada em gesto de proposta",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "receber vinho se Hekate o entregar e ouvir proposta de diversão; discussão da vingança adiada"
+      "initiative": "aguardar resposta sobre o jogo de perguntas e possivelmente propor a primeira"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada, tronco ligeiramente inclinado para a mesa, mão direita próxima ao gargalo sem levantar garrafa",
+      "pose": "sentada, mãos sobre os joelhos, expressão divertida e firme",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "pegar garrafa a pedido de Victoria e ouvir proposta de diversão"
+      "initiative": "ouvir resposta e decidir participar do jogo"
     }
   },
-  "last_event": "M037: ambas ouvem que Rayan retornou há um ano e pretende vingar sua morte; hipótese de infertilidade e descendência não confirmada. Escolha da diversão da noite aberta.",
+  "last_event": "Hekate prefere continuar conversando e estabelece limites pessoais; Victoria sugere jogo de perguntas.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
