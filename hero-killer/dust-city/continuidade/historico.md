@@ -1,5 +1,5 @@
 # HERO KILLER — THE FORGOTTEN ONE
-## Histórico consolidado da campanha · T1 E001 · C001–C218
+## Histórico consolidado da campanha · T1 E001 · C001–C220
 Registro de ficção, não biografia de pessoas reais e não cânone oficial do manhwa. Compilação dos turnos e resumos disponíveis, não transcrição integral. Lacunas de texto original permanecem lacunas. O jogador controla exclusivamente Rayan/Apollo. Não repetir nem atribuir novas ações ao protagonista.
 Âncora: episódio 15, Fissure, no WEBTOON. Restaurante, reencontro, residência e passado de Apollo são expansão da campanha. Ano 1000 p.A. é calendário interno.
 
@@ -74,6 +74,8 @@ Rayan é o corpo recriado, adulto de 19 anos, 182 cm e 70 kg, sem Seis Olhos, co
 - Cena 108 C215–216 · 23:02:57–23:03:15 · Rayan escolhe desafio na rodada 7. Hekate propõe tocar seu ombro esquerdo sem Gift, sem golpes, em até três tentativas; ela pode esquivar mas não sair do assento. Victoria observa e aceita contar as tentativas. Hekate permanece sentada, pé direito recuado, mãos livres. Desafio proposto, nenhuma tentativa realizada. Nenhum novo consumo, deslocamento entre assentos ou EST. Garrafa na mesa (243,140), 590 ml.
 
 - Cena 109 C217–218 · 23:03:15–23:03:29 · Rayan questiona a proibição do Gift e a desigualdade atual. Hekate confirma que nenhum dos dois usará Gift, apenas habilidade física; permite que Rayan se levante e se aproxime antes de iniciar a primeira tentativa. Victoria reforça que não é uma luta e só contará movimentos deliberados de toque. Hekate permanece no assento. Três tentativas disponíveis, nenhuma executada. Garrafa na mesa (243,140), 590 ml; nenhum novo gole, deslocamento entre assentos ou EST.
+
+- Cena 110 C219–220 · 23:03:29–23:04:00 · Rayan se levanta, aproxima-se de Hekate e se alonga (posição estimada 208,135). Victoria distingue brincadeira consensual de desrespeito a pedido de parar, sem confirmar detalhes da lembrança relatada. Hekate esclarece que pretende esquivar ou desviar a mão, sem machucá-lo. Victoria mantém arbitragem. Nenhuma tentativa deliberada iniciada, três disponíveis, nenhum Gift ou novo gole. Garrafa na mesa (243,140), 590 ml.
 
 ## Segredos e pendências
 Hekate conhece nome Apollo, relação antiga, corpo atual de 19 anos, antigas viagens, morte e relatos pessoais da capitã. Não conhece automaticamente mecanismo do retorno, identidade dos assassinos, estatísticas, Sistema, Shard ausente, detalhes íntimos privados ou todas as lembranças. Victoria conhece retorno e passado compartilhado, não necessariamente detalhes mecânicos. Promessa de família, investigação, destino de Dálios, responsáveis pela morte e Shard permanecem abertos. Não impor eventos futuros do manhwa nem revelar spoilers.
