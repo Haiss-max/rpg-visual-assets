@@ -1,5 +1,5 @@
 # HERO KILLER — THE FORGOTTEN ONE
-## Histórico consolidado da campanha · T1 E001 · C001–C210
+## Histórico consolidado da campanha · T1 E001 · C001–C212
 Registro de ficção, não biografia de pessoas reais e não cânone oficial do manhwa. Compilação dos turnos e resumos disponíveis, não transcrição integral. Lacunas de texto original permanecem lacunas. O jogador controla exclusivamente Rayan/Apollo. Não repetir nem atribuir novas ações ao protagonista.
 Âncora: episódio 15, Fissure, no WEBTOON. Restaurante, reencontro, residência e passado de Apollo são expansão da campanha. Ano 1000 p.A. é calendário interno.
 
@@ -66,6 +66,8 @@ Rayan é o corpo recriado, adulto de 19 anos, 182 cm e 70 kg, sem Seis Olhos, co
 - Cena 104 C207–208 · 23:01:08–23:02:08 · Rayan conta episódio constrangedor da antiga capitã durante uma reunião da tripulação, relacionado à piada dos dois tronos (M016). Hekate ri espontaneamente e declara o desafio cumprido. Victoria reconhece a lembrança e protesta de forma bem-humorada contra a versão de Rayan. Próxima participante a escolher por Rayan. Nenhum gole, mudança de assento ou EST.
 
 - Cena 105 C209–210 · 23:02:08–23:02:17 · Rayan escolhe Victoria para a rodada 5. Victoria deposita a garrafa na mesa (243,140) e escolhe desafio, aguardando a proposta de Rayan. Hekate observa com divertimento. Assentos e trajes preservados; nenhum novo gole ou uso de EST.
+
+- Cena 106 C211–212 · 23:02:17–23:02:37 · Victoria consulta Hekate, que aceita espontaneamente o desafio. Victoria aproxima-se pelo sofá, senta-se brevemente no colo de Hekate e ambas trocam um beijo breve, o primeiro entre elas. Victoria volta a sentar-se ao lado de Hekate (232,126). Hekate confirma o cumprimento. Victoria escolhe Hekate para a rodada 6, modalidade pendente. Nenhum consumo adicional ou EST; garrafa na mesa (243,140). O beijo não estabelece relacionamento nem consentimento para outros atos.
 
 ## Segredos e pendências
 Hekate conhece nome Apollo, relação antiga, corpo atual de 19 anos, antigas viagens, morte e relatos pessoais da capitã. Não conhece automaticamente mecanismo do retorno, identidade dos assassinos, estatísticas, Sistema, Shard ausente, detalhes íntimos privados ou todas as lembranças. Victoria conhece retorno e passado compartilhado, não necessariamente detalhes mecânicos. Promessa de família, investigação, destino de Dálios, responsáveis pela morte e Shard permanecem abertos. Não impor eventos futuros do manhwa nem revelar spoilers.
