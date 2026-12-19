@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "CXXIV",
-  "scene": 124,
-  "last_camera": 248,
-  "next_camera": 249,
-  "time": "23:08:08,0",
+  "part": "CXXV",
+  "scene": 125,
+  "last_camera": 250,
+  "next_camera": 251,
+  "time": "23:08:28,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -92,38 +92,38 @@
   },
   "wine": {
     "initial_ml": 750,
-    "remaining_ml": 590,
+    "remaining_ml": 535,
     "estimated": true,
-    "owner_now": "Rayan, mão não especificada",
+    "owner_now": "Victoria, mão esquerda",
     "consumed_ml": {
-      "Rayan": 60,
-      "Victoria": 50,
+      "Rayan": 90,
+      "Victoria": 75,
       "Hekate": 50
     },
-    "location": "em posse de Rayan"
+    "location": "mão esquerda de Victoria"
   },
   "npcs": {
     "Victoria": {
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada na coxa direita de Rayan, tronco parcialmente ereto e voltado para Hekate, pés no tapete, mão direita junto ao assento",
+      "pose": "sentada na coxa direita de Rayan, tronco parcialmente ereto, pés no tapete, garrafa vertical na mão esquerda, direita no assento",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "acompanhar brincadeira"
+      "initiative": "ouvir resposta sobre o ano de retorno"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada na coxa esquerda de Rayan, tronco ligeiramente voltado para Victoria, pés no tapete, mão esquerda no sofá, direita no próprio joelho",
+      "pose": "sentada na coxa esquerda de Rayan, pés no tapete, mão esquerda no estofado, direita no joelho, rosto voltado para Rayan",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "aguardar resposta sobre resultado"
+      "initiative": "aguardar resposta sobre onde Rayan morou durante o ano desde seu retorno"
     }
   },
-  "last_event": "Cena 124 C247–248 · 23:07:48–23:08:08 · Rayan esclarece desafio de compartilhar colo, sentadas uma em cada coxa, voltadas para dentro. Hekate responde 'Trono da minha chefe? Vá se foder, bonitão! Eu tenho cadeira própria, sabia?', levanta-se e aceita sentar sem disputar força. Victoria brinca 'Heh! Cuidado com o vinho, querido. Não quero mancha no meu sofá.', ajusta os pés e endireita parcialmente tronco, mantendo coxa direita. Hekate aproxima-se pelo espaço livre, apoia mão esquerda no sofá, senta com cuidado sobre coxa esquerda e mantém pés no tapete, tronco ligeiramente voltado para Victoria. Hekate 'Pronto. E agora, qual de nós ganhou?' Desafio de sentar cumprido; disputa física não iniciada nem acordada, encerramento da rodada 11 pendente. Posições estimadas Rayan (200,143), Victoria (205,147), Hekate (205,138.5), refinamento local conforme apoios. Garrafa com Rayan, mão não especificada, 590ml, EST220. Sem Gift, dado, lesão ou consumo novo.",
+  "last_event": "Cena 125 C249–250 · 23:08:08–23:08:28 · Rayan brinca que ganhou, toma um gole estimado de 30 ml e oferece garrafa, acomoda as mãos nas costas das duas mulheres e pergunta se querem continuar jogando. Victoria recebe garrafa pela mão esquerda, ri 'Ora, seu filho da puta! Até inventou um desafio para sair ganhando!', bebe estimados 25 ml. Hekate considera desafio cumprido e encerra jogo de sua parte: 'Por mim, chega de desafio. Mas não tô indo embora ainda.' Victoria concorda: 'Ora, querida, por mim também. Podemos simplesmente conversar.' Hekate pergunta a Rayan onde morou durante o ano desde o retorno, resposta pendente. Ambas continuam sentadas em suas respectivas coxas, pés no tapete, sem disputa de força. Victoria mão esquerda com garrafa vertical junto ao corpo, direita no assento; Hekate mão esquerda no estofado, direita no joelho, calcanhar direito ajustado, rosto voltado para Rayan. Posições centrais preservadas. Vinho 535 ml estimados (Rayan 90, Victoria 75, Hekate 50 ml acumulados), garrafa com Victoria. EST220, nenhum Gift, dado ou dano. Rodada 11 encerrada por aceitação; jogo encerrado consensualmente sem penalidade. Preferência de Hekate por permanecer conversando não estabelece consentimento para outras atividades.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
@@ -139,8 +139,8 @@
     "choice": "desafio",
     "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho.",
     "question": "Sentar na coxa esquerda de Rayan e disputar espaço com Victoria",
-    "answer": null,
-    "status": "Hekate sentada na coxa esquerda; condição de sentar cumprida, disputa física não acordada; encerramento pendente",
+    "answer": "Cumprido; disputa de força não realizada",
+    "status": "rodada 11 encerrada; jogo encerrado consensualmente, conversa livre",
     "attempts": 0,
     "max_attempts": 3,
     "last_roll": 66,
