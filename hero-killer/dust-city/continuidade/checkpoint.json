@@ -2,11 +2,11 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "CXX",
-  "scene": 120,
-  "last_camera": 240,
-  "next_camera": 241,
-  "time": "23:06:48,0",
+  "part": "CXXI",
+  "scene": 121,
+  "last_camera": 242,
+  "next_camera": 243,
+  "time": "23:07:08,0",
   "date_in_world": "1000 p.A.",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
   "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
@@ -23,15 +23,15 @@
         143
       ],
       "Hekate": [
-        217.708,
-        125.292
+        211,
+        159
       ],
       "Victoria": [
         204,
         143
       ]
     },
-    "all_seated": true,
+    "all_seated": false,
     "architecture": "conceitual, manter geometria local; não confirmar áreas ainda não exploradas"
   },
   "rayan": {
@@ -99,30 +99,31 @@
       "Rayan": 60,
       "Victoria": 50,
       "Hekate": 50
-    }
+    },
+    "location": "mão direita de Hekate"
   },
   "npcs": {
     "Victoria": {
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "sentada lateralmente sobre coxa direita de Rayan, mão direita no encosto, esquerda junto à cabeça dele, sorriso divertido",
+      "pose": "reclinada contra peito de Rayan, sobre coxa direita, pés no tapete, antebraço esquerdo sobre próprio abdômen, mão direita junto ao assento",
       "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "acompanhar rodada 10"
+      "initiative": "ouvir resposta"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada no assento original, tronco ligeiramente inclinado, mãos sobre as coxas, olhar para Rayan",
+      "pose": "em pé diante do casal, garrafa oferecida na mão direita, olhar para Rayan",
       "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "aguardar escolha verdade ou desafio"
+      "initiative": "aguardar resposta e eventual recebimento da garrafa"
     }
   },
-  "last_event": "Cena 120 C239–240 · 23:06:28–23:06:48 · Rayan repousa a cabeça junto a Victoria e murmura provocação. Victoria sorri e responde em sussurro 'Heh... Desgraçado é você, querido.', mão esquerda junto à cabeça dele, direita no encosto. Hekate responde à verdade da rodada 9: viajaria por um tempo sem acompanhar a agenda de ninguém, mas não acredita que abandonaria as lutas. É hipótese pessoal expressa no jogo, não plano de demissão. Victoria brinca sobre precisar de outra assistente. Hekate encerra a rodada e escolhe Rayan: 'E você, bonitão? Verdade ou desafio?' Resposta pendente. Assentos preservados, Victoria sobre coxa direita de Rayan. Nenhum Gift, dado, dano ou consumo. Vinho 590 ml, EST220.",
+  "last_event": "Cena 121 C241–242 · 23:06:48–23:07:08 · Rayan pergunta pelo vinho, delega escolha da modalidade a Hekate e reclina-se no sofá. Victoria acomoda-se reclinada contra o peito dele, sobre sua coxa direita, pés no tapete, antebraço esquerdo sobre próprio abdômen e mão direita apoiada junto ao assento. Hekate levanta, contorna a mesa de centro, recolhe a garrafa pela direita e se aproxima do casal, oferecendo-a sem entrega ainda. Escolhe verdade e pergunta: 'Qual foi a melhor coisa que descobriu nesse mundo novo? Sem contar a Victoria.' Resposta pendente. Posição final estimada Hekate (211,159), Rayan (200,143), Victoria (204,143), garrafa na mão direita de Hekate; vinho 590ml, EST220, nenhum gole, Gift, dado ou dano novo. Direção: 20s por turno ordinário, negrito concreto e SFX com emoji anterior, mapa com primeiro andar completo/salão/grupo/detalhe, medidas e lateralidade observáveis sem inventar anatomia oculta.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
@@ -135,11 +136,11 @@
     "round": 10,
     "asker": "Hekate",
     "player": "Rayan",
-    "choice": null,
+    "choice": "verdade",
     "rules": "Escolher verdade ou desafio; pode passar; quem termina a vez escolhe o próximo. Sem hierarquia de trabalho.",
-    "question": null,
+    "question": "Qual foi a melhor coisa que descobriu nesse mundo novo? Sem contar a Victoria.",
     "answer": null,
-    "status": "rodada 9 respondida; rodada 10 aguarda escolha verdade ou desafio de Rayan",
+    "status": "Hekate escolheu modalidade por delegação de Rayan; pergunta pendente",
     "attempts": 0,
     "max_attempts": 3,
     "last_roll": 66,
