@@ -2,14 +2,14 @@
   "campaign": "Hero Killer — The Forgotten One",
   "season": 1,
   "episode": 1,
-  "part": "CXXVIII",
-  "scene": 128,
-  "last_camera": 256,
-  "next_camera": 257,
-  "time": "23:09:28,0",
-  "date_in_world": "1000 p.A.",
+  "part": "CXXIX",
+  "scene": 129,
+  "last_camera": 258,
+  "next_camera": 259,
+  "time": "08:42:20,0",
+  "date_in_world": "1000 p.A., dia seguinte ao reencontro",
   "canon_anchor": "WEBTOON episode 15 Fissure; expanded campaign",
-  "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, salão oeste",
+  "location": "Dust City, Distrito 17, Grand Residence 3201, 32º andar, primeiro pavimento privativo, suíte de Victoria",
   "map": {
     "scale_units_per_m": 20,
     "proposed_floor_dimensions_m": [
@@ -19,16 +19,16 @@
     "proposed_area_m2": 816,
     "positions": {
       "Rayan": [
-        200,
-        143
-      ],
-      "Hekate": [
-        217.708,
-        125.292
+        652,
+        130
       ],
       "Victoria": [
-        209,
-        148
+        636,
+        130
+      ],
+      "Hekate": [
+        668,
+        130
       ]
     },
     "all_seated": false,
@@ -52,7 +52,7 @@
     "control": 400,
     "fatigue_recorded": 0,
     "intercostal": "sensibilidade residual, sem diagnóstico confirmado",
-    "clothing": "camiseta preta estampada, jeans azul, tênis brancos, boné preto invertido",
+    "clothing": "sob coberta; vestuário atual não confirmado",
     "attributes": {
       "deadlift_kg": 350,
       "bench_kg": 180,
@@ -88,48 +88,52 @@
       "domain": "unavailable",
       "green": "undefined",
       "purple_teleport_compression": "blocked"
-    }
+    },
+    "est_balance_status": "último registro confirmado na noite anterior, recuperação não calculada",
+    "fatigue_status": "último registro da noite anterior; estado atual não aferido"
   },
   "wine": {
     "initial_ml": 750,
     "remaining_ml": 505,
     "estimated": true,
-    "owner_now": "Hekate, mão direita",
+    "owner_now": "não confirmado após salto",
     "consumed_ml": {
       "Rayan": 90,
       "Victoria": 75,
       "Hekate": 80
     },
-    "location": "mão direita de Hekate"
+    "location": "não confirmada após salto",
+    "status": "505 ml e consumo acumulado são últimos registros noturnos; não assumir volumes atuais"
   },
   "npcs": {
     "Victoria": {
       "height_cm": 171,
       "mass_kg_est": 68,
       "age": "mais de mil anos",
-      "pose": "em pé junto ao sofá, pés no tapete, mão direita oferecida a Rayan, esquerda junto ao corpo",
-      "clothing": "camisa clara aberta semitransparente com mangas dobradas, sutiã preto, calcinha preta, descalça",
+      "pose": "deitada de lado à direita de Rayan, cabeça próxima ao ombro dele, braço esquerdo sobre a coberta",
+      "clothing": "sob coberta; vestuário atual não confirmado",
       "ref": "62faf1ba981d453b2dca485c89dac4c4451910f8",
-      "initiative": "aguardar Rayan para ir à suíte"
+      "initiative": "conversar durante o despertar"
     },
     "Hekate": {
       "height_cm": 174,
       "mass_kg_est": 72,
       "age": "adulta, cronológica desconhecida",
       "off_duty_since": "22:49:15,5",
-      "pose": "sentada no assento original, garrafa vertical na mão direita, esquerda no encosto, pés no tapete",
-      "clothing": "top preto tiras cruzadas, camisa branca aberta, shorts escuros acabamento branco, descalça",
+      "pose": "deitada de lado à esquerda de Rayan, antebraço direito perto do centro da cama, mão esquerda próxima do travesseiro",
+      "clothing": "sob coberta; vestuário atual não confirmado",
       "ref": "97ae6de1bf8986cec0e52975c668e4d8f26dfe5a",
-      "initiative": "aproveitar a folga, permanecer no salão por enquanto"
+      "initiative": "descansar, perguntar a hora"
     }
   },
-  "last_event": "Cena 128 C255–256 · 23:09:08–23:09:28 · Rayan propõe retornar ao salão após um período privado com Victoria. Hekate responde com humor 'Uma hora? Porra, bonitão! Não precisa me apresentar um cronograma, não.', bebe aproximadamente 30 ml e diz 'Se eu ainda estiver acordada, a gente conversa. Vou ficar por aqui mais um pouco.' Não assume compromisso de esperar. Victoria responde 'Heh! Não marque hora por mim, querido.', levanta da coxa direita e oferece mão direita ao companheiro. Victoria em pé junto ao sofá (209,148) estimado, Hekate no assento original (217.708,125.292), Rayan (200,143). Hekate mantém garrafa vertical na mão direita, esquerda no encosto. Vinho 505 ml, consumo acumulado Rayan90 Victoria75 Hekate80 ml, estimado. EST220, nenhum Gift, dado ou lesão novos. Nenhuma atividade íntima iniciada, nenhuma mudança de ambiente. Jogo encerrado; eventual retomada não combinada.",
+  "last_event": "Cena 129 C257–258 · manhã do dia seguinte 08:42:00–08:42:20 · Salto temporal autorizado pelo jogador a partir de C256 (23:09:28). Conforme declaração do jogador, os três compartilharam intimidade consensual durante a madrugada e descansaram juntos na suíte; Hekate mudou de ideia por iniciativa própria. Horários e sequência de acontecimentos privados não especificados, sem reencenação. Testes externos C257–273 não importados. Rayan no centro da cama, Victoria à direita dele, Hekate à esquerda, sob edredom; posições estimadas Rayan (652,130), Victoria (636,130), Hekate (668,130). Victoria desperta, sorri e diz 'Heh... Ainda está aqui, pavão.' Hekate desperta com a conversa, pergunta as horas e comenta 'Se for pra falar de trabalho, eu vou voltar a dormir.' Victoria responde 'Ora, querida! Nem eu quero trabalhar agora.' Victoria de lado junto ao ombro de Rayan, braço esquerdo repousando sobre a coberta; Hekate de lado, antebraço direito perto do centro da cama, mão esquerda próxima do próprio travesseiro. Nenhuma ação nova de Rayan atribuída. Nenhum novo uso de Gift, dano ou rolagem observado. EST220 e vinho505ml são últimos registros da noite anterior; consumo posterior, fadiga, recuperação, roupas sob coberta e localização atual da garrafa não confirmados. Sem obrigação de trabalho ou telefonemas antes das dez conforme acordo anterior. Arquitetura da suíte conceitual; hora da manhã escolhida pelo GM. Nenhuma relação amorosa permanente a três estabelecida.",
   "notes": [
     "Sem ação nova atribuída ao protagonista.",
     "Sem consumo adicional de vinho ou EST.",
     "Não presumir decisão sobre relação a três.",
     "Referências de roupa não impõem pose, taça ou cenário.",
-    "Manter passado narrativo distinto do cânone."
+    "Manter passado narrativo distinto do cânone.",
+    "Salto autorizado à manhã; posição escolhida pelo GM, sem incorporar testes externos. Não inferir detalhes da madrugada além do relato do jogador."
   ],
   "game": {
     "name": "Verdade ou desafio",
