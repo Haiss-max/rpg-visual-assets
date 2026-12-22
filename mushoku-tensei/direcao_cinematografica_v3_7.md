@@ -1,4 +1,21 @@
-# Layout V3.7 — padrão visual de referência
+# Layout V3.8 — padrão visual ativo
+
+## PADRÃO ATIVO ÚNICO — V3.8 restaurada (21/12/2026)
+
+A referência homologada é C203–C204 de 17/12/2026, com o complemento de cadência de 21/12 e os ajustes posteriores de proporção 3:2, 4–6 pares quando pertinentes, e distribuição narrativa 70/30 por núcleos ao longo da campanha. O histórico abaixo é arquivo de decisões, não catálogo de layouts alternativos. C353–C358 não são modelos de apresentação: houve falhas de exibição relatadas pelo jogador. Não copiar suas estruturas experimentais. Preservar o conteúdo narrativo já resolvido.
+
+- Fixar a ordem: cabeçalho azul-marinho/dourado; duas câmeras numeradas com pares planta/enquadramento de proporção 3:2; direção preta; ações LG; falas roxas com retrato, nome, duração e tom LG; Visual Curto; comparação de estaturas recolhível; Intelligent Map aberto; Percepção quando pertinente; Cognição e Fisiologia recolhíveis; Intelligent Wiki aberto; Gancho Vivo.
+- Usar cartões simples e independentes, largura igual nos pares e tamanhos estáveis, sem misturar componentes experimentais nem fundir os dois desenhos numa única ilustração larga. Manter geometria única e coerente, com planta em escala, câmera e projeção correspondente. Cada ângulo deve representar um enquadramento realmente diferente. Mostrar Apollo quando estiver no campo visual, exclusivamente na pose ou ação que o jogador estabeleceu, sem renarração em prosa.
+- Manter controles e painéis interativos completos, sem retirar funções para reduzir o tamanho da resposta. Map: três níveis de aproximação, grade métrica, cones selecionáveis, origem/alvo, distância horizontal, desnível e 3D quando conhecido. Cognição: seis abas; Fisiologia: seis sentidos; Wiki: seis abas Estado, Missão, Inventário, Atributos, Poderes, Racial, quatro reservas e simulador. Instruções antigas de quatro ou sete abas estão superadas.
+- Falas: cartão roxo #29273e, foto facial de aproximadamente 104 px à esquerda, nome LG lilás, duração e tom LG à direita. Fala em negrito e microações em itálico lilás entre trechos falados; português brasileiro oral, pausas naturais contabilizadas. Ações LG, negrito específico, SFX XL com emoji do objeto/fenômeno correspondente.
+- Referências de imagem: conferir identidade, versão, figurino e máscara no manifesto e recuperar os bytes pelo repositório quando houver dúvida ou falha reportada. Separar retrato facial de referência corporal. Usar o arquivo validado, não buscar substitutos genéricos. Se a imagem não aparecer na interface, conservar cartão e texto, fornecer acesso à referência correta e declarar a falha; não alegar que o carregamento foi garantido. Sylvaril: sylvaril_face.webp verificado em 21/12, SHA f33d230898dc58ca5e24f9c7fa0983183d46c63f (com máscara); sylvaril_body.webp SHA b52605f5b788ad91082c7b5053eba5ff9a8d3362. Não inventar retrato sem máscara nem confundir referência habitual com estado atual.
+- Revisar integridade de pares, cartões, controles e textos antes de enviar; privilegiar estruturas de apresentação conhecidas em vez de aninhamentos novos. Não afirmar que a revisão de estrutura ou a leitura do arquivo prova a renderização no dispositivo do jogador.
+- Não importar layouts de outras campanhas do Notion. Não excluir imagens, fichas ou registros de continuidade válidos para tentar corrigir uma falha de exibição no chat.
+- Checkpoint desta correção exclusivamente visual: 11:50:00,0, K425, CENA 12, P2, próxima C359, relógio +0s. Sylvaril na cama sem máscara, cajado no tapete. Nenhum evento, saldo, cânone ou decisão do jogador alterado.
+
+---
+
+# Arquivo histórico — V3.7 e complementos
 V3.7 prevalece sobre V3.6 exclusivamente na apresentação. V3.2 é a referência visual principal. O modelo HTML completo foi salvo na biblioteca privada do projeto, com uma demonstração histórica C020–C021. Este repositório público contém apenas especificações e CSS; não publica as capturas de tela nem o histórico da conversa.
 
 ## Implementação
