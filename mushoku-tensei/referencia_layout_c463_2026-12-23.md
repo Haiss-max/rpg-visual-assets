@@ -9,3 +9,12 @@ Complemento ao guia vigente, sem substituir as regras anteriores.
 - Exemplo de fala: **Ariel — tom brincalhão.** “Oraaa...!” *(Inclina a cabeça, sorrindo.)* “Não seja tão curioso, hehehe.”
 
 Registro textual da preferência solicitada; nenhuma captura de tela adicional estava anexada ao pedido atual.
+
+## Correção visual definitiva — C473 (captura inspecionada)
+Imagem original 1052 × 303 px salva na Biblioteca pessoal como RPG_REFERENCIA_VISUAL_FALA_AKANE.webp (libfile_8a79a2e333208191a95a7167fa406818). Esta seção prevalece sobre as descrições anteriores conflitantes.
+- Cabeçalho horizontal: retrato quadrado arredondado à esquerda (aprox. 125 × 130 px na captura). À direita, exatamente nesta ordem vertical: emoji individual do personagem + nome grande lilás em negrito; duração em cinza claro (ex.: 5,4 segundos); tom em itálico cinza-lilás ENTRE PARÊNTESES. Não inverter duração e tom. Não acrescentar dB, destinatário ou metadados ao cabeçalho por padrão.
+- Nome claramente maior que a fala e o tom (aprox. 46 px na captura; fala 22 px, tom 21 px, duração 19 px). Proporções relativas, não dimensões fixas para todas as telas.
+- A fala começa ABAIXO de todo o cabeçalho, alinhada à margem esquerda do cartão (inclusive abaixo da foto), ocupando toda a largura. Texto branco negrito LG. Ações curtas no MESMO PARÁGRAFO, entre frases citadas, em itálico cinza-lilás de peso regular, entre parênteses. Jamais isolar ações em parágrafos próprios nem inseri-las no cabeçalho. Quebra de linha apenas natural por largura de tela.
+- Exemplo visual fiel: “Olha aqui. Entram pessoas nesse setor todos os dias, mas...” *(Vira a página.)* “Onde estão os registros de saída?”
+- Cartão roxo escuro arredondado; espaçamento interno moderado. Sem divisores internos, legendas extra ou etiquetas entre a fala e a ação. Emoji individual de Ariel sugerido 👑, não o floco de Akane.
+- Manter o resto do layout de cena: ação LG negrito com contraste cinza, SFX por fonte e câmeras conforme guia anterior. Relógio congelado em 13:17:00,0 até validação.
