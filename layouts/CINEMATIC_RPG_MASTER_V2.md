@@ -48,3 +48,11 @@ Título “Gancho Vivo — Câmera N”, cartão com próxima câmera e instante
 - [ ] Nenhuma simplificação silenciosa de seções obrigatórias.
 
 O arquivo complementa a direção narrativa; não é um motor automático nem garante renderização idêntica em todos os dispositivos.
+
+## 10. Refinamento V2.1 — enquadramento e densidade de ação (23/12/2026)
+- O quadro direito deve ter qualidade visual substancialmente superior ao protótipo esquemático: anatomia e proporções coerentes, silhuetas individualizadas, articulações, expressão, cabelo, camadas e recortes do figurino, sombreamento, perspectiva e oclusões. Não apresentar personagens frontalmente por padrão.
+- Escolher a posição da lente conforme o momento: perfil, três quartos, contracampo sobre o ombro, costas, plano americano, corpo inteiro, plano baixo ou alto, plano de detalhe de ação/objeto e plano geral. A câmera direita representa o campo visual real da lente; elementos fora do enquadramento não precisam aparecer. Alternar ângulos com intenção narrativa. Ambos os quadros mantêm dimensões iguais.
+- Ações em muitos parágrafos de cerca de 1,8–2,3 linhas no desktop de referência, com variação natural. Aumentar densidade e especificidade, não o tempo diegético nem a quantidade de movimentos artificiais. Negrito frequente e seletivo para ações, nomes, apoios, direção, partes do corpo pertinentes, peças do figurino, objetos e mudanças importantes.
+- Descrever a postura integral e a mecânica corporal quando relevantes: cabeça, tronco, ombros, braços, mãos, cintura, quadril, pernas e pés. Registrar silhueta, proporções naturais, comprimento, caimento, ajuste e material das roupas, dobras, costuras e mudanças durante o movimento. Manter descrição e enquadramento não erotizados e coerentes com o figurino e a ação.
+- SFX abundantes e variados quando houver fonte sonora real: passos, respiração, tecido, objetos, trânsito, ambiente e contato com superfícies. Inserir onomatopeias em linhas próprias, com símbolo específico da fonte e temporalidade coerente. Não preencher silêncio com sons inventados.
+- Evitar repetir a descrição corporal inteira em cada parágrafo: distribuir detalhes pelas etapas da ação e pelo Visual Curto. O cartão CÂMERA continua exclusivamente dedicado à composição visual, com dois parágrafos. A narrativa de ações fica abaixo dele.
