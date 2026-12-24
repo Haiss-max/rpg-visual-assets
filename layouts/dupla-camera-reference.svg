@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#a1c7d5"/><stop offset="1" stop-color="#e3eff0"/></linearGradient>
+<linearGradient id="floor" x2="0" y2="1"><stop stop-color="#d6cbbb"/><stop offset="1" stop-color="#ad987f"/></linearGradient>
+<linearGradient id="felt" x2="0" y2="1"><stop stop-color="#367c65"/><stop offset="1" stop-color="#19513e"/></linearGradient>
+<linearGradient id="coat" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b6c5d1"/></linearGradient>
+<linearGradient id="navy" x2="1" y2="1"><stop stop-color="#344762"/><stop offset="1" stop-color="#151e31"/></linearGradient>
+<filter id="shadow"><feGaussianBlur stdDeviation="5"/></filter>
+<g id="pocket"><circle r="11" fill="#162b27" stroke="#a58b69" stroke-width="3"/></g>
+</defs>
+<rect width="1000" height="440" rx="16" fill="#17191c"/>
+<g font-family="Arial,sans-serif" fill="#ecedf0">
+<text x="24" y="30" font-size="18" font-weight="bold">01 — Planta integral</text><text x="522" y="30" font-size="18" font-weight="bold">02 — Composição cinematográfica</text>
+</g>
+<!-- Identical viewports 476 x 350 -->
+<svg x="12" y="42" width="476" height="350" viewBox="0 0 476 350">
+<rect width="476" height="350" rx="9" fill="#1d3849"/>
+<rect x="10" y="10" width="456" height="330" rx="5" fill="#d9d1c3"/>
+<rect x="21" y="25" width="434" height="34" fill="#a7cbd5" stroke="#f1f5f6" stroke-width="3"/>
+<path d="M108 25V59M195 25V59M282 25V59M369 25V59" stroke="#f1f5f6" stroke-width="3"/>
+<text x="238" y="46" text-anchor="middle" font-size="9" font-family="Arial" fill="#536d78">JANELÕES PANORÂMICOS · NORTE</text>
+<rect x="70" y="84" width="336" height="209" rx="13" fill="#40352d" opacity=".25" filter="url(#shadow)"/>
+<rect x="65" y="79" width="336" height="209" rx="13" fill="#654b37" stroke="#3f3027" stroke-width="5"/>
+<rect x="86" y="100" width="294" height="167" fill="url(#felt)" stroke="#9c7956" stroke-width="3"/>
+<use href="#pocket" x="76" y="90"/><use href="#pocket" x="233" y="90"/><use href="#pocket" x="390" y="90"/><use href="#pocket" x="76" y="277"/><use href="#pocket" x="233" y="277"/><use href="#pocket" x="390" y="277"/>
+<g stroke="#fff" stroke-width="1.1" font-size="6" font-family="Arial" text-anchor="middle">
+<circle cx="113" cy="132" r="5.5" fill="#d4ad42"/><text x="113" y="134" fill="#fff" stroke="none">1</text>
+<circle cx="176" cy="148" r="5.5" fill="#9673b2"/><text x="176" y="150" fill="#fff" stroke="none">12</text>
+<circle cx="340" cy="122" r="5.5" fill="#d58a4a"/><text x="340" y="124" fill="#fff" stroke="none">13</text>
+<circle cx="258" cy="171" r="5.5" fill="#1e282c"/><text x="258" y="173" fill="#fff" stroke="none">8</text>
+<circle cx="139" cy="185" r="5.5" fill="#c5555b"/><text x="139" y="187" fill="#fff" stroke="none">11</text>
+<circle cx="120" cy="222" r="5.5" fill="#9069ba"/><circle cx="101" cy="245" r="5.5" fill="#974a57"/><circle cx="145" cy="246" r="5.5" fill="#d58b42"/><circle cx="217" cy="245" r="5.5" fill="#e0bf58"/><circle cx="311" cy="243" r="5.5" fill="#f5f4ed"/><circle cx="356" cy="230" r="5.5" fill="#a44e59"/><circle cx="354" cy="254" r="5.5" fill="#568ac1"/>
+</g>
+<rect x="23" y="118" width="23" height="68" rx="4" fill="#a89b89"/><rect x="20" y="220" width="30" height="55" rx="3" fill="#a18a72"/><rect x="420" y="104" width="31" height="66" rx="4" fill="#a6aaa2"/><rect x="420" y="230" width="31" height="55" rx="4" fill="#9cb5b4"/>
+<rect x="116" y="308" width="62" height="24" rx="3" fill="#b0997e"/><rect x="196" y="308" width="53" height="24" rx="3" fill="#8c8ca5"/><rect x="269" y="308" width="32" height="24" rx="3" fill="#56717c"/><rect x="306" y="308" width="32" height="24" rx="3" fill="#927ea1"/>
+<path d="M433 187Q432 74 376 71" stroke="#a57aba" stroke-width="2.5" stroke-dasharray="5 4" fill="none"/>
+<circle cx="348" cy="70" r="12" fill="#79afc5" stroke="#fff" stroke-width="2"/><circle cx="376" cy="70" r="12" fill="#bb9bd1" stroke="#fff" stroke-width="2"/>
+<g font-family="Arial" font-size="10" text-anchor="middle" fill="#273f50" font-weight="bold"><text x="348" y="74">Y</text><text x="376" y="74">M</text><text x="348" y="59">YUTA</text><text x="379" y="59">MAI</text></g>
+<rect x="16" y="15" width="115" height="15" rx="2" fill="#183446"/><text x="22" y="26" font-family="Arial" font-size="8" fill="#fff">REFERÊNCIA · PLANTA</text>
+</svg>
+<svg x="512" y="42" width="476" height="350" viewBox="0 0 476 350">
+<rect width="476" height="350" rx="9" fill="#1d3849"/><rect x="10" y="10" width="456" height="330" rx="5" fill="#dfe8e7"/>
+<path d="M15 15H300V244L15 292Z" fill="url(#glass)"/><path d="M300 15H461V264L300 244Z" fill="#e8eae4"/>
+<path d="M20 111H300M20 211H300M110 15V267M203 15V251M300 15V244" stroke="#f6f8f5" stroke-width="5"/>
+<path d="M15 292L300 244L461 264V335H15Z" fill="url(#floor)"/><path d="M15 335L300 244M178 335L300 244M384 335L300 244" stroke="#a49784" stroke-width="1"/>
+<path d="M31 299L211 235L449 287L263 335Z" fill="#493a2f"/><path d="M48 286L211 229L440 279L263 325Z" fill="#806046"/><path d="M70 284L213 239L415 281L261 314Z" fill="url(#felt)"/>
+<path d="M48 286V307L263 335V325Z" fill="#594330"/><path d="M263 325L440 279V299L263 335Z" fill="#684d38"/>
+<ellipse cx="170" cy="321" rx="48" ry="8" fill="#263139" opacity=".25" filter="url(#shadow)"/><ellipse cx="291" cy="321" rx="43" ry="8" fill="#263139" opacity=".25" filter="url(#shadow)"/>
+<!-- Yuta, side-facing, white layered jacket -->
+<path d="M127 164L118 197L110 308L151 322L192 308L198 204L181 164Z" fill="url(#coat)" stroke="#8fa0ad" stroke-width="1.5"/>
+<path d="M141 160L151 187L177 169L182 151Z" fill="#d9b9ac"/><path d="M130 166L150 188L142 213L117 200Z" fill="#e3eaf0"/><path d="M178 169L150 188L164 212L198 202Z" fill="#eff2f4"/>
+<path d="M151 190L158 299" stroke="#263745" stroke-width="3"/><path d="M118 203L103 253L127 274L138 260L125 244L138 217Z" fill="#c9d4df"/><path d="M190 204L205 253L226 265L217 280L188 269L176 223Z" fill="#e5ebee" stroke="#a9b5bf"/>
+<path d="M134 315L128 335H154L159 319M169 318L177 335H201L190 312" fill="#273746"/>
+<path d="M131 109Q139 85 169 91L190 109L187 137L176 154L153 160L133 144Z" fill="#e5c4b7" stroke="#bda098"/>
+<path d="M130 147L111 123L96 117L118 106L104 86L135 91L145 61L164 84L190 65L189 93L215 99L192 116L175 107L153 129L140 153Z" fill="#f1f5f7" stroke="#9aaeb9" stroke-width="1.5"/>
+<path d="M170 127L183 127" stroke="#667b8a" stroke-width="1.5"/><path d="M182 142L173 144" stroke="#a07870"/>
+<!-- Mai, recognisable posture and attire -->
+<path d="M315 132Q346 119 351 171L349 226L331 249L319 227L330 179L316 160" fill="#2b243b" stroke="#4a3c58" stroke-width="2"/>
+<path d="M262 170L238 189L231 263L261 277L320 270L333 190L306 167Z" fill="url(#navy)" stroke="#253246"/>
+<path d="M272 165L269 183L289 206L308 181L301 164Z" fill="#e4c5ba"/>
+<path d="M263 177L289 205L310 177L306 228H269Z" fill="#f5f1ec"/><path d="M282 199L294 199L300 232L288 242L279 232Z" fill="#83435c"/>
+<path d="M263 177L250 190L266 204L257 214L275 252L269 183M310 177L324 190L308 205L315 215L301 251L306 184" fill="#34445f" stroke="#647389" stroke-width="1"/>
+<path d="M239 190L222 226L200 240L207 252L236 240L252 210" fill="#354962"/><path d="M200 240L189 242L183 251L194 257L207 252Z" fill="#e4c1b4"/>
+<path d="M331 190L341 238L331 266L319 261L323 237L312 209" fill="#273a52"/>
+<path d="M331 266L325 275L316 272L319 261Z" fill="#e6c4b7"/>
+<path d="M256 267H319L325 309L250 309Z" fill="#252e42"/><path d="M255 309L258 335H278L283 309M294 309L298 335H319L316 309" fill="#414853"/>
+<ellipse cx="287" cy="142" rx="28" ry="35" fill="#e5c2b7" stroke="#bfa098"/>
+<path d="M259 143Q251 97 285 103Q319 99 319 138L309 126L298 117L278 124L261 148Z" fill="#2c263d"/><path d="M261 130L259 165M307 127L318 171" stroke="#2c263d" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="272" cy="140" rx="11" ry="7" fill="none" stroke="#e9edef" stroke-width="2"/><ellipse cx="299" cy="140" rx="11" ry="7" fill="none" stroke="#e9edef" stroke-width="2"/><path d="M283 139H288" stroke="#e9edef" stroke-width="2"/><ellipse cx="274" cy="140" rx="2.5" ry="3" fill="#4a968c"/><ellipse cx="301" cy="140" rx="2.5" ry="3" fill="#4a968c"/><path d="M280 158Q287 160 294 157" stroke="#a76b77" fill="none" stroke-width="1.5"/>
+<path d="M330 280L350 118" stroke="#765a3f" stroke-width="4" stroke-linecap="round"/><path d="M350 118L351 108" stroke="#c0a47b" stroke-width="3" stroke-linecap="round"/>
+<path d="M15 325L150 331L263 335H15Z" fill="#71523a" opacity=".8"/>
+<rect x="16" y="15" width="155" height="15" rx="2" fill="#183446"/><text x="22" y="26" font-family="Arial" font-size="8" fill="#fff">REFERÊNCIA · PLANO LATERAL</text>
+</svg>
+<g font-family="Arial,sans-serif" fill="#b7c1cc" font-size="14"><text x="24" y="416">Geometria fixa · orientação · percurso</text><text x="524" y="416">Perspectiva · figurino · profundidade · luz</text></g>
+</svg>
