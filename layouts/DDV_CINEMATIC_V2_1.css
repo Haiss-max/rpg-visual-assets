@@ -1,0 +1,52 @@
+/* Dentro da Vida — visual aprovado C2307–C2308, 24/12/2026.
+   Referência CSS para renderizadores HTML; não altera o aplicativo de chat. */
+.ddv {
+  --navy:#111d2e; --clock:#293f53; --camera:#101010;
+  --speech:#282842; --name:#dba6e8; --gold:#e8c99b;
+  --tone:#c4b3d4; --panel:#142131; --line:#43546a;
+  --text:#f5f3f7; --muted:#b7c1ce;
+  color:var(--text); font: 1rem/1.55 system-ui,sans-serif;
+  max-width:100%; box-sizing:border-box; color-scheme:dark;
+}
+.ddv *, .ddv *::before,.ddv *::after {box-sizing:inherit}
+.ddv .header,.ddv .visual,.ddv .spatial,.ddv .wiki,.ddv .hook {
+  background:var(--navy); border-radius:16px;padding:16px;margin:16px 0;
+}
+.ddv .identity {color:var(--gold);font-size:.875rem;font-weight:600}
+.ddv .title {font-size:1.75rem;line-height:1.2;font-weight:700;margin:.5rem 0}
+.ddv .meta,.ddv figcaption {color:var(--muted);font-size:.875rem;line-height:1.4}
+.ddv .clock-grid,.ddv .camera-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ddv .clock {background:var(--clock);border-radius:12px;padding:12px}
+.ddv .clock strong {display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.ddv .camera-title {font-size:1.5rem;line-height:1.25;margin:24px 0 4px}
+.ddv .camera-pair {align-items:stretch;margin:12px 0}
+.ddv .camera-frame {margin:0;background:var(--camera);border-radius:12px;padding:8px;display:grid;grid-template-rows:auto auto 1fr;gap:8px;min-width:0}
+.ddv .camera-frame svg,.ddv .camera-frame img {display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;border-radius:5px}
+.ddv .direction {background:var(--camera);padding:12px;border-radius:12px;margin:12px 0}
+.ddv .direction p,.ddv .action p,.ddv .visual p,.ddv .dialogue {font-size:1.125rem;line-height:1.55;margin:.75rem 0}
+.ddv .direction-label,.ddv .name {color:var(--name);font-weight:700}
+.ddv .sfx {font-size:1.125rem;font-weight:700;color:var(--muted);margin:.65rem 0}
+.ddv .speech {background:var(--speech);border-radius:16px;padding:12px;margin:14px 0}
+.ddv .speech-head {display:flex;gap:12px;align-items:center}
+.ddv .portrait {width:115px;height:115px;object-fit:cover;border-radius:12px;flex:none}
+.ddv .name {font-size:1.65rem;line-height:1.2;margin:0 0 4px}
+.ddv .tone {font-size:1.125rem;font-style:italic;color:var(--tone);margin:3px 0}
+.ddv .dialogue {font-weight:700;margin:12px 0 0}
+.ddv .dialogue em {color:var(--tone);font-weight:400}
+.ddv .visual,.ddv .spatial,.ddv .wiki {background:var(--panel)}
+.ddv .visual-grid {display:grid;grid-template-columns:37% minmax(0,1fr);gap:12px;align-items:start}
+.ddv .visual-grid img {width:100%;height:auto;object-fit:contain;border-radius:12px}
+.ddv .tabs {display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.ddv .tabs button {font:inherit;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer}
+.ddv .tabs button[aria-selected="true"] {background:var(--clock);color:var(--text);border-color:var(--name)}
+.ddv button:focus-visible,.ddv select:focus-visible {outline:2px solid var(--name);outline-offset:3px}
+.ddv [hidden] {display:none!important}
+.ddv .spatial svg {width:100%;height:auto;display:block}
+.ddv .hook .speech {margin:10px 0 0}
+@media(max-width:520px){
+ .ddv .camera-pair {grid-template-columns:1fr}
+ .ddv .portrait {width:96px;height:96px}
+ .ddv .name {font-size:1.4rem}
+ .ddv .clock strong {font-size:1.2rem}
+ .ddv .header,.ddv .visual,.ddv .spatial,.ddv .wiki,.ddv .hook {padding:12px}
+}
