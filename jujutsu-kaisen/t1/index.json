@@ -1,0 +1,661 @@
+{
+  "yuji": {
+    "roupa": "uniforme-capuz-vermelho",
+    "avatar": "personagens/yuji/uniforme-capuz-vermelho/avatar.png",
+    "corpo": "personagens/yuji/uniforme-capuz-vermelho/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 10,
+        "arquivo": "episodios/10/yuji-uniforme.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/10-4.jpg"
+      },
+      {
+        "ep": 10,
+        "arquivo": "episodios/10/ijichi-yuji.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/10-6.jpg"
+      },
+      {
+        "ep": 11,
+        "arquivo": "episodios/11/yuji-junpei.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/11-3.jpg"
+      },
+      {
+        "ep": 11,
+        "arquivo": "episodios/11/yuji-capuz.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/11-10.jpg"
+      },
+      {
+        "ep": 12,
+        "arquivo": "episodios/12/yuji-uniforme.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/12-7.jpg"
+      },
+      {
+        "ep": 13,
+        "arquivo": "episodios/13/yuji-ferido.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/13-2.jpg"
+      },
+      {
+        "ep": 14,
+        "arquivo": "episodios/14/yuji-capuz.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/14-1.jpg"
+      },
+      {
+        "ep": 15,
+        "arquivo": "episodios/15/yuji-capuz.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/15-5.jpg"
+      },
+      {
+        "ep": 16,
+        "arquivo": "episodios/16/yuji-uniforme.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/16-5.jpg"
+      },
+      {
+        "ep": 19,
+        "arquivo": "episodios/19/yuji-capuz.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/19-9.jpg"
+      },
+      {
+        "ep": 19,
+        "arquivo": "episodios/19/yuji-hanami.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/19-10.jpg"
+      },
+      {
+        "ep": 20,
+        "arquivo": "episodios/20/yuji-combate.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/20-2.jpg"
+      },
+      {
+        "ep": 20,
+        "arquivo": "episodios/20/yuji-perfil.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/20-4.jpg"
+      },
+      {
+        "ep": 21,
+        "arquivo": "episodios/21/megumi-inumaki-yuji-uniformes.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/21-4.jpg"
+      },
+      {
+        "ep": 21,
+        "arquivo": "episodios/21/yuji-sorteio.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/21-6.jpg"
+      },
+      {
+        "ep": 22,
+        "arquivo": "episodios/22/yuji-megumi-nobara-uniformes.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/22-1.jpg"
+      },
+      {
+        "ep": 22,
+        "arquivo": "episodios/22/megumi-yuji-uniformes.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/22-3.jpg"
+      },
+      {
+        "ep": 22,
+        "arquivo": "episodios/22/nobara-yuji-uniformes.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/22-6.jpg"
+      },
+      {
+        "ep": 23,
+        "arquivo": "episodios/23/yuji-capuz.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/23-2.jpg"
+      },
+      {
+        "ep": 24,
+        "arquivo": "episodios/24/yuji-marcas.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/24-1.jpg"
+      }
+    ]
+  },
+  "megumi": {
+    "roupa": "uniforme-gola-alta",
+    "avatar": "personagens/megumi/uniforme-gola-alta/avatar.png",
+    "corpo": "personagens/megumi/uniforme-gola-alta/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 14,
+        "arquivo": "episodios/14/maki-megumi-inumaki-panda-nobara.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/14-2.jpg"
+      },
+      {
+        "ep": 15,
+        "arquivo": "episodios/15/megumi-uniforme.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/15-10.jpg"
+      },
+      {
+        "ep": 18,
+        "arquivo": "episodios/18/megumi-uniforme.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/18-3.jpg"
+      },
+      {
+        "ep": 18,
+        "arquivo": "episodios/18/megumi-perfil.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/18-10.jpg"
+      },
+      {
+        "ep": 19,
+        "arquivo": "episodios/19/megumi-uniforme.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/19-6.jpg"
+      },
+      {
+        "ep": 21,
+        "arquivo": "episodios/21/megumi-inumaki-yuji-uniformes.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/21-4.jpg"
+      },
+      {
+        "ep": 22,
+        "arquivo": "episodios/22/yuji-megumi-nobara-uniformes.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/22-1.jpg"
+      },
+      {
+        "ep": 22,
+        "arquivo": "episodios/22/megumi-yuji-uniformes.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/22-3.jpg"
+      },
+      {
+        "ep": 22,
+        "arquivo": "episodios/22/megumi-perfil.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/22-5.jpg"
+      },
+      {
+        "ep": 23,
+        "arquivo": "episodios/23/megumi-uniforme.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/23-6.jpg"
+      },
+      {
+        "ep": 23,
+        "arquivo": "episodios/23/megumi-casual.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/23-8.jpg"
+      }
+    ]
+  },
+  "nobara": {
+    "roupa": "uniforme-saia",
+    "avatar": "personagens/nobara/uniforme-saia/avatar.png",
+    "corpo": "personagens/nobara/uniforme-saia/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 14,
+        "arquivo": "episodios/14/maki-megumi-inumaki-panda-nobara.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/14-2.jpg"
+      },
+      {
+        "ep": 17,
+        "arquivo": "episodios/17/nobara-rosto.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/17-1.jpg"
+      },
+      {
+        "ep": 17,
+        "arquivo": "episodios/17/nobara-uniforme.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/17-8.jpg"
+      },
+      {
+        "ep": 21,
+        "arquivo": "episodios/21/nobara-beisebol.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/21-2.jpg"
+      },
+      {
+        "ep": 22,
+        "arquivo": "episodios/22/yuji-megumi-nobara-uniformes.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/22-1.jpg"
+      },
+      {
+        "ep": 22,
+        "arquivo": "episodios/22/nobara-yuji-uniformes.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/22-6.jpg"
+      },
+      {
+        "ep": 23,
+        "arquivo": "episodios/23/nobara-perfil.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/23-3.jpg"
+      },
+      {
+        "ep": 23,
+        "arquivo": "episodios/23/nobara-martelo.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/23-7.jpg"
+      },
+      {
+        "ep": 24,
+        "arquivo": "episodios/24/nobara-marcas.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/24-2.jpg"
+      }
+    ]
+  },
+  "gojo": {
+    "roupa": "uniforme-venda",
+    "avatar": "personagens/gojo/uniforme-venda/avatar.png",
+    "corpo": "personagens/gojo/uniforme-venda/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 23,
+        "arquivo": "episodios/23/gojo-oculos.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/23-9.jpg"
+      }
+    ]
+  },
+  "sukuna": {
+    "roupa": "quimono",
+    "avatar": "personagens/sukuna/quimono/avatar.png",
+    "corpo": "personagens/sukuna/quimono/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 13,
+        "arquivo": "episodios/13/sukuna-marcas.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/13-10.jpg"
+      }
+    ]
+  },
+  "maki": {
+    "roupa": "uniforme-oculos",
+    "avatar": "personagens/maki/uniforme-oculos/avatar.png",
+    "corpo": "personagens/maki/uniforme-oculos/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 14,
+        "arquivo": "episodios/14/maki-megumi-inumaki-panda-nobara.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/14-2.jpg"
+      },
+      {
+        "ep": 17,
+        "arquivo": "episodios/17/maki-oculos.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/17-2.jpg"
+      }
+    ]
+  },
+  "inumaki": {
+    "roupa": "uniforme-gola-alta",
+    "avatar": "personagens/inumaki/uniforme-gola-alta/avatar.png",
+    "corpo": "personagens/inumaki/uniforme-gola-alta/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 14,
+        "arquivo": "episodios/14/maki-megumi-inumaki-panda-nobara.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/14-2.jpg"
+      },
+      {
+        "ep": 18,
+        "arquivo": "episodios/18/inumaki-gola.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/18-4.jpg"
+      },
+      {
+        "ep": 19,
+        "arquivo": "episodios/19/inumaki-gola-baixa.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/19-3.jpg"
+      },
+      {
+        "ep": 21,
+        "arquivo": "episodios/21/megumi-inumaki-yuji-uniformes.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/21-4.jpg"
+      }
+    ]
+  },
+  "panda": {
+    "roupa": "padrao",
+    "avatar": "personagens/panda/padrao/avatar.png",
+    "corpo": "personagens/panda/padrao/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 14,
+        "arquivo": "episodios/14/maki-megumi-inumaki-panda-nobara.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/14-2.jpg"
+      },
+      {
+        "ep": 16,
+        "arquivo": "episodios/16/panda-combate.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/16-3.jpg"
+      },
+      {
+        "ep": 21,
+        "arquivo": "episodios/21/panda-beisebol.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/21-8.jpg"
+      }
+    ]
+  },
+  "nanami": {
+    "roupa": "terno-bege",
+    "avatar": "personagens/nanami/terno-bege/avatar.png",
+    "corpo": "personagens/nanami/terno-bege/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 10,
+        "arquivo": "episodios/10/nanami-oculos.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/10-8.jpg"
+      },
+      {
+        "ep": 11,
+        "arquivo": "episodios/11/nanami-terno.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/11-1.jpg"
+      },
+      {
+        "ep": 12,
+        "arquivo": "episodios/12/nanami-terno.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/12-4.jpg"
+      },
+      {
+        "ep": 13,
+        "arquivo": "episodios/13/nanami-terno.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/13-3.jpg"
+      }
+    ]
+  },
+  "ijichi": {
+    "roupa": "terno-preto",
+    "avatar": "personagens/ijichi/terno-preto/avatar.png",
+    "corpo": "personagens/ijichi/terno-preto/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 10,
+        "arquivo": "episodios/10/ijichi-yuji.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/10-6.jpg"
+      }
+    ]
+  },
+  "shoko": {
+    "roupa": "jaleco",
+    "avatar": "personagens/shoko/jaleco/avatar.png",
+    "corpo": "personagens/shoko/jaleco/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": []
+  },
+  "yaga": {
+    "roupa": "preto",
+    "avatar": "personagens/yaga/preto/avatar.png",
+    "corpo": "personagens/yaga/preto/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": []
+  },
+  "todo": {
+    "roupa": "sem-camisa",
+    "avatar": "personagens/todo/sem-camisa/avatar.png",
+    "corpo": "personagens/todo/sem-camisa/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 15,
+        "arquivo": "episodios/15/todo-sem-camisa.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/15-1.jpg"
+      },
+      {
+        "ep": 16,
+        "arquivo": "episodios/16/todo-sem-camisa.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/16-6.jpg"
+      },
+      {
+        "ep": 20,
+        "arquivo": "episodios/20/todo-combate.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/20-1.jpg"
+      },
+      {
+        "ep": 21,
+        "arquivo": "episodios/21/todo-beisebol.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/21-9.jpg"
+      }
+    ]
+  },
+  "mai": {
+    "roupa": "uniforme",
+    "avatar": "personagens/mai/uniforme/avatar.png",
+    "corpo": "personagens/mai/uniforme/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 14,
+        "arquivo": "episodios/14/mai-uniforme.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/14-5.jpg"
+      },
+      {
+        "ep": 17,
+        "arquivo": "episodios/17/mai-uniforme.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/17-4.jpg"
+      },
+      {
+        "ep": 17,
+        "arquivo": "episodios/17/mai-combate.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/17-10.jpg"
+      }
+    ]
+  },
+  "miwa": {
+    "roupa": "terno",
+    "avatar": "personagens/miwa/terno/avatar.png",
+    "corpo": "personagens/miwa/terno/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 14,
+        "arquivo": "episodios/14/miwa-terno.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/14-9.jpg"
+      },
+      {
+        "ep": 15,
+        "arquivo": "episodios/15/miwa-terno.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/15-7.jpg"
+      },
+      {
+        "ep": 17,
+        "arquivo": "episodios/17/miwa-perfil.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/17-6.jpg"
+      },
+      {
+        "ep": 21,
+        "arquivo": "episodios/21/miwa-beisebol.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/21-10.jpg"
+      }
+    ]
+  },
+  "gakuganji": {
+    "roupa": "traje-tradicional",
+    "avatar": "personagens/gakuganji/traje-tradicional/avatar.png",
+    "corpo": "personagens/gakuganji/traje-tradicional/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": []
+  },
+  "geto": {
+    "roupa": "traje-monastico",
+    "avatar": "personagens/geto/traje-monastico/avatar.png",
+    "corpo": "personagens/geto/traje-monastico/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": []
+  },
+  "jogo": {
+    "roupa": "manto",
+    "avatar": "personagens/jogo/manto/avatar.png",
+    "corpo": "personagens/jogo/manto/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": []
+  },
+  "hanami": {
+    "roupa": "padrao",
+    "avatar": "personagens/hanami/padrao/avatar.png",
+    "corpo": "personagens/hanami/padrao/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 19,
+        "arquivo": "episodios/19/hanami-combate.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/19-1.jpg"
+      },
+      {
+        "ep": 19,
+        "arquivo": "episodios/19/yuji-hanami.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/19-10.jpg"
+      }
+    ]
+  },
+  "dagon": {
+    "roupa": "padrao",
+    "avatar": "personagens/dagon/padrao/avatar.png",
+    "corpo": "personagens/dagon/padrao/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": []
+  },
+  "junpei": {
+    "roupa": "camiseta-listrada",
+    "avatar": "personagens/junpei/camiseta-listrada/avatar.png",
+    "corpo": "personagens/junpei/camiseta-listrada/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 10,
+        "arquivo": "episodios/10/junpei-camisa.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/10-2.jpg"
+      },
+      {
+        "ep": 11,
+        "arquivo": "episodios/11/yuji-junpei.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/11-3.jpg"
+      },
+      {
+        "ep": 12,
+        "arquivo": "episodios/12/junpei-preto.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/12-2.jpg"
+      }
+    ]
+  },
+  "mahito": {
+    "roupa": "blusa-preta",
+    "avatar": "personagens/mahito/blusa-preta/avatar.png",
+    "corpo": "personagens/mahito/blusa-preta/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 10,
+        "arquivo": "episodios/10/mahito-blusa.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/10-1.jpg"
+      },
+      {
+        "ep": 11,
+        "arquivo": "episodios/11/mahito-blusa.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/11-2.jpg"
+      },
+      {
+        "ep": 12,
+        "arquivo": "episodios/12/mahito-combate.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/12-3.jpg"
+      },
+      {
+        "ep": 13,
+        "arquivo": "episodios/13/mahito-rosto.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/13-1.jpg"
+      }
+    ]
+  },
+  "kamo": {
+    "roupa": "uniforme",
+    "avatar": "personagens/kamo/uniforme/avatar.png",
+    "corpo": "personagens/kamo/uniforme/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 18,
+        "arquivo": "episodios/18/kamo-arco.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/18-2.jpg"
+      }
+    ]
+  },
+  "utahime": {
+    "roupa": "traje-tradicional",
+    "avatar": "personagens/utahime/traje-tradicional/avatar.png",
+    "corpo": "personagens/utahime/traje-tradicional/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 14,
+        "arquivo": "episodios/14/utahime-tradicional.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/14-10.jpg"
+      }
+    ]
+  },
+  "mechamaru": {
+    "roupa": "uniforme",
+    "avatar": "personagens/mechamaru/uniforme/avatar.png",
+    "corpo": "personagens/mechamaru/uniforme/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 15,
+        "arquivo": "episodios/15/mechamaru-combate.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/15-8.jpg"
+      },
+      {
+        "ep": 16,
+        "arquivo": "episodios/16/mechamaru-combate.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/16-8.jpg"
+      }
+    ]
+  },
+  "momo": {
+    "roupa": "vestido",
+    "avatar": "personagens/momo/vestido/avatar.png",
+    "corpo": "personagens/momo/vestido/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 14,
+        "arquivo": "episodios/14/momo-uniforme.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/14-6.jpg"
+      },
+      {
+        "ep": 15,
+        "arquivo": "episodios/15/momo-vestido.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/15-3.jpg"
+      }
+    ]
+  },
+  "mei-mei": {
+    "roupa": "vestido",
+    "avatar": "personagens/mei-mei/vestido/avatar.png",
+    "corpo": "personagens/mei-mei/vestido/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": []
+  },
+  "naobito": {
+    "roupa": "quimono",
+    "avatar": "personagens/naobito/quimono/avatar.png",
+    "corpo": "personagens/naobito/quimono/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": []
+  },
+  "choso": {
+    "roupa": "traje-roxo",
+    "avatar": "personagens/choso/traje-roxo/avatar.png",
+    "corpo": "personagens/choso/traje-roxo/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": []
+  },
+  "eso": {
+    "roupa": "combate",
+    "avatar": "personagens/eso/combate/avatar.png",
+    "corpo": "personagens/eso/combate/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 24,
+        "arquivo": "episodios/24/eso-combate.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/24-3.jpg"
+      }
+    ]
+  },
+  "kechizu": {
+    "roupa": "padrao",
+    "avatar": "personagens/kechizu/padrao/avatar.png",
+    "corpo": "personagens/kechizu/padrao/full-body.png",
+    "fonte": "https://jujutsukaisen.jp/character/index_1st.php",
+    "cenas": [
+      {
+        "ep": 24,
+        "arquivo": "episodios/24/kechizu-combate.jpg",
+        "fonte": "https://jujutsukaisen.jp/images/episodes/24-4.jpg"
+      }
+    ]
+  }
+}
