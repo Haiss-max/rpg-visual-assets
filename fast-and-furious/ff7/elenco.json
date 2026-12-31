@@ -1,0 +1,12 @@
+{
+  "filme": "Furious 7 (2015)",
+  "personagens": [
+    {
+      "nome": "Ana Hobbs",
+      "origem": "Personagem original da campanha, filha de Luke Hobbs",
+      "idade": 19,
+      "corpo_inteiro": "../ff6/ana-hobbs/corpo-inteiro.jpg",
+      "avatar": "../ff6/ana-hobbs/avatar.png"
+    }
+  ]
+}
