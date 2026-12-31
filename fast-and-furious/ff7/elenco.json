@@ -7,6 +7,101 @@
       "idade": 19,
       "corpo_inteiro": "../ff6/ana-hobbs/corpo-inteiro.jpg",
       "avatar": "../ff6/ana-hobbs/avatar.png"
+    },
+    {
+      "nome": "Brian O’Conner",
+      "avatar": "brian-oconner/avatar.png",
+      "corpo_inteiro": "brian-oconner/corpo-inteiro.jpg"
+    },
+    {
+      "nome": "Letty Ortiz",
+      "avatar": "letty-ortiz/avatar.png",
+      "corpo_inteiro": "letty-ortiz/corpo-inteiro.jpg"
+    },
+    {
+      "nome": "Dominic Toretto",
+      "avatar": "dominic-toretto/avatar.png",
+      "corpo_inteiro": "dominic-toretto/corpo-inteiro.jpg"
+    },
+    {
+      "nome": "Roman Pearce",
+      "avatar": "roman-pearce/avatar.png",
+      "corpo_inteiro": "roman-pearce/corpo-inteiro.jpg"
+    },
+    {
+      "nome": "Deckard Shaw",
+      "avatar": "deckard-shaw/avatar.png",
+      "corpo_inteiro": "deckard-shaw/corpo-inteiro.jpg"
+    },
+    {
+      "nome": "Mia Toretto",
+      "avatar": "mia-toretto/avatar.png",
+      "corpo_inteiro": "mia-toretto/corpo-inteiro.jpg"
+    },
+    {
+      "nome": "Jack O’Conner",
+      "avatar": "jack-oconner/avatar.png",
+      "corpo_inteiro": "jack-oconner/corpo-inteiro.jpg"
+    },
+    {
+      "nome": "Luke Hobbs",
+      "avatar": "luke-hobbs/avatar.png",
+      "corpo_inteiro": null
+    },
+    {
+      "nome": "Ramsey",
+      "avatar": "ramsey/avatar.png",
+      "corpo_inteiro": "ramsey/corpo-inteiro.jpg"
+    },
+    {
+      "nome": "Sr. Ninguém",
+      "avatar": "sr-ninguem/avatar.png",
+      "corpo_inteiro": null
+    },
+    {
+      "nome": "Kiet",
+      "avatar": "kiet/avatar.png",
+      "corpo_inteiro": null
+    },
+    {
+      "nome": "Kara",
+      "avatar": "kara/avatar.png",
+      "corpo_inteiro": null
+    },
+    {
+      "nome": "Tej Parker",
+      "avatar": "tej-parker/avatar.png",
+      "corpo_inteiro": "tej-parker/corpo-inteiro.jpg"
+    },
+    {
+      "nome": "Mose Jakande",
+      "avatar": "mose-jakande/avatar.png",
+      "corpo_inteiro": null
+    },
+    {
+      "nome": "Safar",
+      "avatar": "safar/avatar.png",
+      "corpo_inteiro": null
+    },
+    {
+      "nome": "Sheppard",
+      "avatar": "sheppard/avatar.png",
+      "corpo_inteiro": null
+    },
+    {
+      "nome": "Sean Boswell",
+      "avatar": "sean-boswell/avatar.png",
+      "corpo_inteiro": null
+    },
+    {
+      "nome": "Samantha Hobbs",
+      "avatar": "samantha-hobbs/avatar.png",
+      "corpo_inteiro": null
+    },
+    {
+      "nome": "Mando",
+      "avatar": "mando/avatar.png",
+      "corpo_inteiro": null
     }
   ]
 }
