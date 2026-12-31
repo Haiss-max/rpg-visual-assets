@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="798" viewBox="0 0 800 798" role="img" aria-labelledby="title desc">
+<title id="title">Referência de diálogo cinematográfico — V2.2</title><desc id="desc">Ação e som em texto grande, cartão roxo com retrato à esquerda, nome lilás e fala em negrito com gesto lilás em itálico na mesma linha, seguida de ação e cartão de grito.</desc>
+<rect width="800" height="798" rx="18" fill="#171717"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f2f1f5">
+<text x="30" y="42" font-size="13" fill="#b8b5c4" letter-spacing="2">CINEMATIC RPG · REFERÊNCIA DE FALA</text>
+<text x="30" y="79" font-size="22" font-weight="700">👣 Toc... Toc...</text>
+<text x="30" y="117" font-size="20"><tspan font-weight="700">Maki para junto à porta</tspan><tspan>, mantendo a mão direita no cabo da</tspan></text>
+<text x="30" y="144" font-size="20">arma. Ela vira o rosto para os colegas, sem sair do lugar.</text>
+<rect x="28" y="170" width="744" height="248" rx="16" fill="#282842"/>
+<rect x="46" y="188" width="112" height="112" rx="12" fill="#55655e"/>
+<g transform="translate(102 245)">
+<path d="M-45 55 L-29 23 0 13 28 23 45 55" fill="#25344a"/>
+<path d="M16 -31 Q45 -38 39 -4 L50 37 34 42 24 -8Z" fill="#314d41"/>
+<path d="M-24 -22 Q-23 -43 5 -43 Q32 -38 29 -11 L24 14 8 28 -10 27 -24 13Z" fill="#e8c1a6"/>
+<path d="M-26 -9 Q-36 -42 -7 -48 Q24 -55 35 -30 L29 -7 16 -29 3 -15 -9 -30 -19 -9Z" fill="#385747"/>
+<path d="M-22 -6 H-2 V7 H-22Z M3 -6 H24 V7 H3Z M-2 -1 H3" fill="none" stroke="#bca2db" stroke-width="2"/>
+<path d="M-19 -1 H-7 M8 -1 H20" stroke="#4d4a43" stroke-width="2"/>
+<path d="M-6 17 Q3 20 13 14" stroke="#a16e60" stroke-width="1.6" fill="none"/>
+<path d="M-16 24 H20 L27 40 0 47 -25 40Z" fill="#25344a"/>
+</g>
+<text x="178" y="220" fill="#dba6e8" font-size="26" font-weight="700">Maki Zen'in</text>
+<text x="178" y="247" fill="#c1bed1" font-size="14">Fala • 4,6 segundos</text>
+<text x="178" y="276" fill="#dba6e8" font-size="20" font-style="italic">(Provocativa, segurando uma risada.)</text>
+<text x="46" y="334" font-size="20"><tspan font-weight="700">“Hã...? Já tá cansado?” </tspan><tspan fill="#dba6e8" font-style="italic">Inclina a cabeça, apertando o cabo.</tspan></text>
+<text x="46" y="362" font-size="20" font-weight="700">“A gente nem começou direito, seu idiota.”</text>
+<text x="46" y="393" font-size="12" fill="#bcb8cf">Fala e gesto pertencem ao mesmo bloco; não há travessão nem rótulo de ação.</text>
+<text x="30" y="458" font-size="20"><tspan font-weight="700">Nobara recua um passo</tspan><tspan> quando a haste passa perto de seu braço.</tspan></text>
+<text x="30" y="485" font-size="20">Ela contrai as sobrancelhas e aponta para a arma.</text>
+<text x="30" y="524" font-size="22" font-weight="700">⚔ FWOOSH!</text>
+<rect x="28" y="549" width="744" height="196" rx="16" fill="#282842"/>
+<rect x="46" y="567" width="112" height="112" rx="12" fill="#7d7161"/>
+<g transform="translate(102 624)">
+<path d="M-43 55 L-27 23 0 13 28 23 45 55" fill="#29394d"/>
+<path d="M-25 29 Q-40 -10 -31 -32 Q-9 -58 19 -44 Q40 -31 34 23 L19 34 -20 34Z" fill="#b47a4f"/>
+<ellipse rx="25" ry="34" fill="#edc5a8"/>
+<path d="M-26 -8 Q-38 -34 -12 -46 Q18 -53 32 -28 L33 -9 16 -29 6 -36 -8 -16 -18 -29Z" fill="#c68e60"/>
+<path d="M-21 -7 L-5 -1 M5 -1 L21 -7" stroke="#87543c" stroke-width="2.2"/>
+<ellipse cx="-11" cy="5" rx="3" ry="4" fill="#936444"/><ellipse cx="13" cy="5" rx="3" ry="4" fill="#936444"/>
+<path d="M-12 17 Q0 13 13 17 L9 28 -8 28Z" fill="#955e53"/><path d="M-10 17 H11 V20 H-10Z" fill="#fff0df"/>
+<path d="M-18 28 H20 L28 43 0 49 -26 41Z" fill="#29394d"/>
+</g>
+<text x="178" y="599" font-size="26" fill="#dba6e8" font-weight="700">Nobara Kugisaki</text>
+<text x="178" y="626" font-size="14" fill="#c1bed1">Fala • 2,4 segundos</text>
+<text x="178" y="655" font-size="20" fill="#dba6e8" font-style="italic">(Exaltada, levantando a voz.)</text>
+<text x="46" y="718" font-size="26" font-weight="700">“EI! CUIDADO COM ESSA MERDA AÍ!”</text>
+<text x="30" y="776" font-size="12" fill="#b8b5c4">Retratos vetoriais demonstrativos; na narração, usar a referência correta de cada personagem.</text>
+</g></svg>
