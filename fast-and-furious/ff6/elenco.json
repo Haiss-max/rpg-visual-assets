@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ana-hobbs",
+    "nome": "Ana Hobbs",
+    "grupo": "Legacy",
+    "avatar": "ana-hobbs/avatar.png",
+    "corpo": "ana-hobbs/corpo-inteiro.jpg"
+  },
+  {
+    "id": "dominic-toretto",
+    "nome": "Dominic Toretto",
+    "grupo": "Elenco",
+    "avatar": "dominic-toretto/avatar.png",
+    "corpo": "dominic-toretto/corpo-inteiro.jpg"
+  },
+  {
+    "id": "brian-oconner",
+    "nome": "Brian O'Conner",
+    "grupo": "Elenco",
+    "avatar": "brian-oconner/avatar.png",
+    "corpo": "brian-oconner/corpo-inteiro.jpg"
+  },
+  {
+    "id": "luke-hobbs",
+    "nome": "Luke Hobbs",
+    "grupo": "Elenco",
+    "avatar": "luke-hobbs/avatar.png",
+    "corpo": "luke-hobbs/corpo-inteiro.jpg"
+  },
+  {
+    "id": "letty-ortiz",
+    "nome": "Letty Ortiz",
+    "grupo": "Elenco",
+    "avatar": "letty-ortiz/avatar.png",
+    "corpo": "letty-ortiz/corpo-inteiro.jpg"
+  },
+  {
+    "id": "mia-toretto",
+    "nome": "Mia Toretto",
+    "grupo": "Elenco",
+    "avatar": "mia-toretto/avatar.png",
+    "corpo": "mia-toretto/corpo-inteiro.jpg"
+  },
+  {
+    "id": "gisele-yashar",
+    "nome": "Gisele Yashar",
+    "grupo": "Elenco",
+    "avatar": "gisele-yashar/avatar.png",
+    "corpo": "gisele-yashar/corpo-inteiro.jpg"
+  },
+  {
+    "id": "elena-neves",
+    "nome": "Elena Neves",
+    "grupo": "Elenco",
+    "avatar": "elena-neves/avatar.png",
+    "corpo": "elena-neves/corpo-inteiro.jpg"
+  },
+  {
+    "id": "roman-pearce",
+    "nome": "Roman Pearce",
+    "grupo": "Elenco",
+    "avatar": "roman-pearce/avatar.png",
+    "corpo": "roman-pearce/corpo-inteiro.jpg"
+  },
+  {
+    "id": "tej-parker",
+    "nome": "Tej Parker",
+    "grupo": "Elenco",
+    "avatar": "tej-parker/avatar.png",
+    "corpo": "tej-parker/corpo-inteiro.jpg"
+  },
+  {
+    "id": "han-lue",
+    "nome": "Han Lue",
+    "grupo": "Elenco",
+    "avatar": "han-lue/avatar.png",
+    "corpo": "han-lue/corpo-inteiro.jpg"
+  },
+  {
+    "id": "riley-hicks",
+    "nome": "Riley Hicks",
+    "grupo": "Elenco",
+    "avatar": "riley-hicks/avatar.png",
+    "corpo": "riley-hicks/corpo-inteiro.jpg"
+  },
+  {
+    "id": "owen-shaw",
+    "nome": "Owen Shaw",
+    "grupo": "Equipe de Owen Shaw",
+    "avatar": "owen-shaw/avatar.png",
+    "corpo": "owen-shaw/corpo-inteiro.jpg"
+  },
+  {
+    "id": "deckard-shaw",
+    "nome": "Deckard Shaw",
+    "grupo": "Participações e cenas breves",
+    "avatar": "deckard-shaw/avatar.png",
+    "corpo": "deckard-shaw/corpo-inteiro.jpg"
+  },
+  {
+    "id": "vegh",
+    "nome": "Vegh",
+    "grupo": "Equipe de Owen Shaw",
+    "avatar": "vegh/avatar.png",
+    "corpo": "vegh/corpo-inteiro.jpg"
+  },
+  {
+    "id": "klaus",
+    "nome": "Klaus",
+    "grupo": "Equipe de Owen Shaw",
+    "avatar": "klaus/avatar.png",
+    "corpo": "klaus/corpo-inteiro.jpg"
+  },
+  {
+    "id": "jah",
+    "nome": "Jah",
+    "grupo": "Equipe de Owen Shaw",
+    "avatar": "jah/avatar.png",
+    "corpo": "jah/corpo-inteiro.jpg"
+  },
+  {
+    "id": "ivory",
+    "nome": "Ivory",
+    "grupo": "Equipe de Owen Shaw",
+    "avatar": "ivory/avatar.png",
+    "corpo": "ivory/corpo-inteiro.jpg"
+  },
+  {
+    "id": "firuz",
+    "nome": "Firuz",
+    "grupo": "Equipe de Owen Shaw",
+    "avatar": "firuz/avatar.png",
+    "corpo": "firuz/corpo-inteiro.jpg"
+  },
+  {
+    "id": "denlinger",
+    "nome": "Denlinger",
+    "grupo": "Equipe de Owen Shaw",
+    "avatar": "denlinger/avatar.png",
+    "corpo": "denlinger/corpo-inteiro.jpg"
+  },
+  {
+    "id": "adolfson",
+    "nome": "Adolfson",
+    "grupo": "Equipe de Owen Shaw",
+    "avatar": "adolfson/avatar.png",
+    "corpo": "adolfson/corpo-inteiro.jpg"
+  },
+  {
+    "id": "oakes",
+    "nome": "Oakes",
+    "grupo": "Equipe de Owen Shaw",
+    "avatar": "oakes/avatar.png",
+    "corpo": "oakes/corpo-inteiro.jpg"
+  },
+  {
+    "id": "arturo-braga",
+    "nome": "Arturo Braga",
+    "grupo": "Elenco",
+    "avatar": "arturo-braga/avatar.png",
+    "corpo": "arturo-braga/corpo-inteiro.jpg"
+  },
+  {
+    "id": "michael-stasiak",
+    "nome": "Michael Stasiak",
+    "grupo": "Elenco",
+    "avatar": "michael-stasiak/avatar.png",
+    "corpo": "michael-stasiak/corpo-inteiro.jpg"
+  },
+  {
+    "id": "davies",
+    "nome": "Davies",
+    "grupo": "Participações e cenas breves",
+    "avatar": "davies/avatar.png",
+    "corpo": "davies/corpo-inteiro.jpg"
+  },
+  {
+    "id": "terry",
+    "nome": "Terry",
+    "grupo": "Participações e cenas breves",
+    "avatar": "terry/avatar.png",
+    "corpo": "terry/corpo-inteiro.jpg"
+  },
+  {
+    "id": "fenix-calderon",
+    "nome": "Fenix Calderon",
+    "grupo": "Participações e cenas breves",
+    "avatar": "fenix-calderon/avatar.png",
+    "corpo": "fenix-calderon/corpo-inteiro.jpg"
+  },
+  {
+    "id": "largadora-de-londres",
+    "nome": "Largadora de Londres",
+    "grupo": "Participações e cenas breves",
+    "avatar": "largadora-de-londres/avatar.png",
+    "corpo": "largadora-de-londres/corpo-inteiro.jpg"
+  },
+  {
+    "id": "benito",
+    "nome": "Benito",
+    "grupo": "Participações e cenas breves",
+    "avatar": "benito/avatar.png",
+    "corpo": "benito/corpo-inteiro.jpg"
+  },
+  {
+    "id": "santiago",
+    "nome": "Santiago",
+    "grupo": "Participações e cenas breves",
+    "avatar": "santiago/avatar.png",
+    "corpo": "santiago/corpo-inteiro.jpg"
+  },
+  {
+    "id": "sgt-sheldern",
+    "nome": "Sgt. Sheldern",
+    "grupo": "Participações e cenas breves",
+    "avatar": "sgt-sheldern/avatar.png",
+    "corpo": "sgt-sheldern/corpo-inteiro.jpg"
+  },
+  {
+    "id": "constable-michaels",
+    "nome": "Constable Michaels",
+    "grupo": "Participações e cenas breves",
+    "avatar": "constable-michaels/avatar.png",
+    "corpo": "constable-michaels/corpo-inteiro.jpg"
+  }
+]
