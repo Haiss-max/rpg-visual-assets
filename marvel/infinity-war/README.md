@@ -4,7 +4,7 @@
 
 ## Cobertura
 
-Inventário em preparação. São 47 identidades visuais individuais (Hulk separado de Bruce, Gamora adulta e criança agrupadas), cinco coletivos e 99 entradas de continuidade. Uma entrada pode representar mudança de figurino, forma, equipamento, ferimento ou situação visual. A contagem não equivale a 99 figurinos distintos. O registro inclui o pós-créditos, duas participações de voz fora da contagem e dez itens de divulgação da galeria Disney. Todos os pares de imagem estão pendentes.
+Inventário em preparação. São 47 identidades visuais individuais (Hulk separado de Bruce, Gamora adulta e criança agrupadas), cinco coletivos e 99 entradas de continuidade. Uma entrada pode representar mudança de figurino, forma, equipamento, ferimento ou situação visual. A contagem não equivale a 99 figurinos distintos. O registro inclui o pós-créditos, duas participações de voz fora da contagem e dez itens de divulgação da galeria Disney. Tony civil tem um par provisório de reconstruções por IA. [Corpo inteiro](characters/tony-stark/roupa-esportiva-escura/full-body.png) e [cartão quadrado](characters/tony-stark/roupa-esportiva-escura/portrait.svg). A barra da calça diverge da referência. O cartão usa a mesma imagem incorporada em SVG. Nenhum par tem aprovação definitiva.
 
 ## Consulta
 
@@ -26,4 +26,4 @@ Antes de aprovar, decodifique o arquivo publicado, verifique dimensões e examin
 
 ## Lacunas
 
-Faltam os arquivos de corpo inteiro, os cartões de fala e os detalhes individuais de todas as entradas. Também faltam revisão plano a plano das mudanças de dano e desintegração, confirmação individual dos figurantes identificáveis, vistas traseiras, medidas de escala e descrição técnica completa de cada figurino. As contagens de elenco e variantes são parciais.
+Faltam 98 pares e todos os detalhes individuais. Também faltam revisão plano a plano das mudanças de dano e desintegração, confirmação individual dos figurantes identificáveis, vistas traseiras, medidas de escala e descrição técnica completa de cada figurino. As contagens de elenco e variantes são parciais.
