@@ -27,3 +27,20 @@ Pending variants: Tony civilian full-body, Mark L open helmet/closed helmet/dama
 
 ## QA
 Check same time/geometry, scale from bar, sightlines, hands/feet support, costume version, enemy count, background and effects, speech timing, actual portrait status, no player action invented. Technical tests are outside campaign; no game-state changes.
+
+
+## Approved direction addendum — V1.2
+- GM owns all cameras, editing, parallel plot strands, pacing, setting and other characters. Player owns only Apollo Achamenid's voluntary actions and speech. "Continuar" authorizes a director-led advance, not a choice of route; do not invent voluntary player action.
+- Preserve major film outcomes by established circumstances and predeclared limits; resolve conflicts with canon before committing an incompatible action, never secretly alter rolls or invent a convenient nerf. Use original scene extensions and concise canon transitions; do not reproduce the full screenplay or shot sequence verbatim.
+- Three persistent spatial scales: neighborhood/roughly four blocks or wider when appropriate, combat area (previous overview scale), close proximity. Actual location geography or clearly labeled reconstruction; no repeating cloned quadrants. Parks, streets, buildings, obstacles, usable objects and tree dimensions must be independently placed. Use only relevant map information, distinguish audience view from Apollo's perception.
+- Keep dialogue cards with timed speech, breath, pauses and gestures, avoid repetitive action narration. Inline frames for charging effects as well as impacts, transformations and arrivals. Maintain soundtrack cues as text, not a claim of audio playback.
+- Intelligent Wiki gives substantial contextual reasoning available to Apollo: identification, source of prior knowledge, mechanism, observations, uncertainty and possible applications, without choosing his actions or granting omniscience. Gancho Vivo remains essential.
+- Start in Infinity War (2018); Apollo is on Earth, near Edinburgh, with no prior personal contacts among Avengers. No new original film. Assets can be catalogued in small batches as needed, no dependency on a complete archive before starting.
+
+## Additional source candidates
+These are contextual references only, not saved image binaries or validated paired portraits.
+- Official Disney film gallery and cast: https://movies.disney.com/avengers-infinity-war
+- Official Disney promotional stills: https://news.disney.com/new-photos-marvel-studios-avengers-infinity-war
+- Statesman opening, Black Order group costume/context: https://images.everyeye.it/img-singole/articolo-146996.jpg (group frame, not individual full-body or portrait)
+- Statesman interior costume and environment: https://img2.looper.com/img/gallery/mistakes-that-are-hard-to-ignore-in-avengers-movies/a-shifting-spear-in-avengers-infinity-war-1572892202.jpg (context, not individual portrait)
+- Thanos opening costume side view: https://imgix.ranker.com/user_node_img/50132/1002625498/original/1002625498-photo-u-715675903?auto=format&dpr=2&fit=crop&fm=pjpg&q=60&w=650 (cropped, not approved full-body).
